@@ -2,7 +2,7 @@
 
 ```
 
-{{ "nombre formulario" | print_form: "Mensaje", "Botón", "req", "placeholder" }}
+{% "nombre formulario" | print_form: "Mensaje", "Botón", "req", "placeholder" %}
 
 ```
 * **Nombre del formulario**: nombre que tiene el formulario en el sistema.
@@ -17,12 +17,21 @@
 1. Formulario **con label**
 ```
 
-{{ "contactanos" | print_form: "Gracias por contactarnos", "Enviar", "", "false" }}
+{% "contactanos" | print_form: "Gracias por contactarnos", "Enviar", "", "false" %}
 
 ```
-1. Formulario **sin label**
+2. Formulario **sin label**
 ```
 
-{{ "contactanos" | print_form: "Gracias por contactarnos", "Enviar", "", "true" }}
+{% "contactanos" | print_form: "Gracias por contactarnos", "Enviar", "", "true" }}
 
 ```
+3. Formulario **Botón con icono**
+
+Icono en base a [[fontawesome.com | https://fontawesome.com/v4.7.0/icon/envelope/]]
+```
+
+{% "contactanos" | print_form: "Gracias por contactarnos", "<i class="fa fa-envelope" aria-hidden="true"></i>", "", "true" %}
+
+```
+
