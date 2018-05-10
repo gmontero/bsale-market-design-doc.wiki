@@ -3,11 +3,17 @@ Bienvenido a la wiki de liquid para sitios bsale
 #Estructuras Básicas
 
 ## Inserción de texto 
+```
+
 {{ tag de texto }}
+
+```
 Inserta el texto siempre que este exista
 
 ## Inserción de contenido con condiciones 
+
 ```
+
 {% if contenido %}
    {{ contenido }}
 {% end if %}
