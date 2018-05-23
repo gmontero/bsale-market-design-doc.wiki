@@ -142,15 +142,15 @@ Se utiliza:
 
 Donde: 
 
-{{descripcion.descriptionName}}: es el **nombre de la descripción**.
+* {{descripcion.descriptionName}}: es el **nombre de la descripción**.
 
-{{descripcion.id}}: Corresponde al **id de la descripción**.
+* {{descripcion.id}}: Corresponde al **id de la descripción**.
 
-{{descripcion.html}}: es el **contenido de la descripción**.
+* {{descripcion.html}}: es el **contenido de la descripción**.
 
-{{descripcion.order}}: Corresponde al **orden de la descripción en la base de datos**.
+* {{descripcion.order}}: Corresponde al **orden de la descripción en la base de datos**.
 
-{{descripcion.default}}: **define si corresponde a la descripción predeterminada**.
+* {{descripcion.default}}: **define si corresponde a la descripción predeterminada**.
 
 
 
