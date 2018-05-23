@@ -1,11 +1,1 @@
-# Productos
-
-url: /product/[nombre producto]
-
-Corresponde a los elementos en venta 
-
-## Variables Liquid
-
-### Title: 
-Corresponde al nombre del producto
-	Se utiliza {{product.title}}
+Archivos para manejo de variables “liquid” en plantillas de Tienda en Línea.
