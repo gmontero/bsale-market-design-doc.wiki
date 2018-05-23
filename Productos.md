@@ -5,6 +5,8 @@ Corresponde a los elementos en venta
 
 ## Variables Liquid 
 
+***
+
 ## Title:
 Corresponde al nombre del producto.
 
@@ -15,6 +17,8 @@ Se utiliza:
 {{product.title}}
 
 ```
+
+***
 
 ## Product:
 Corresponde al detalle del producto.
@@ -116,3 +120,38 @@ Para el **precio final con descuento** se utiliza:
 {{product.finalPrice}}
 
 ```
+
+***
+
+## Description:
+Corresponde al grupo/arreglo de descripciones alternativas que presenta un producto.
+
+Se utiliza:
+```
+
+{% for descripcion in product.descriptions%}
+     {{descripcion.descriptionName}}
+     {{descripcion.id}}
+     {{descripcion.html}}
+     {{descripcion.order}}
+     {{descripcion.default}}
+{% endfor%}
+
+
+```
+
+Donde: 
+
+{{descripcion.descriptionName}}: es el **nombre de la descripción**.
+
+{{descripcion.id}}: Corresponde al **id de la descripción**.
+
+{{descripcion.html}}: es el **contenido de la descripción**.
+
+{{descripcion.order}}: Corresponde al **orden de la descripción en la base de datos**.
+
+{{descripcion.default}}: **define si corresponde a la descripción predeterminada**.
+
+
+
+***
