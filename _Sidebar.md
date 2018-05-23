@@ -39,4 +39,7 @@
 * [[Formularios | formularios]]
 * [[Estructuras| estructuras]]
   * [[Productos| productos]]
-    * [[Título|productos#wiki-titulo]]
+    * [[Title|productos#wiki-title]]
+    * [[Product|productos#wiki-product]]
+    * [[Description|productos#wiki-description]]
+    * [[Brand|productos#wiki-brand]]
