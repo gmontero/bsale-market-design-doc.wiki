@@ -226,3 +226,48 @@ Donde:
 * {{variante.finalPrice}}: Corresponde al **precio con descuento**.
 * {{variante.hasDecimal}}: Corresponde al valor con decimal
 * {{variante.sku}}: Corresponde al **sku (código)**.
+* {{variante.unlimitedStock}}: Definir límite del stock,
+* {{variante.allowNegativeStock}}: Permitir vender con stock negativo,
+* {{variante.taxes}}: Impuestos asociados a la variante.
+
+
+***
+
+## Stock:
+Corresponde a la cantidad de productos disponibles para la venta.
+
+Se utiliza:
+```
+
+{{stock}}
+
+```
+
+
+***
+
+
+## Imágenes:
+Corresponde a un grupo/arreglo de imágenes del producto.
+
+Se utiliza:
+```
+
+{% for image in product.images%}
+	{{image.id}}
+	{{image.legendImage}}
+	{{image.href}}
+{%endfor%}
+
+
+```
+
+Donde:
+
+* {{image.id}}: Corresponde al **id de la imagen**.
+* {{image.legendImage}}: Corresponde al **título/alt de la imagen**.
+* {{image.href}}: Corresponde a la **url de la imagen**.
+
+
+***
+
