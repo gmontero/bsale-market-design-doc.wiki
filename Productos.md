@@ -155,3 +155,40 @@ Donde:
 
 
 ***
+
+
+## Brand:
+Corresponde al detalle de la marca del producto.
+
+Para el **nombre de la marca** se utiliza:
+```
+
+{{brand.name}}
+
+```
+
+Para la **url del logo de la marca** se utiliza:
+```
+
+{{brand.logoImg}}
+
+```
+
+Para el **id de la marca** se utiliza:
+```
+
+{{brand.id}}
+
+```
+
+Para la **url de la marca** se utiliza:
+```
+
+{{brand.link}}
+
+```
+
+
+***
+
+
