@@ -54,16 +54,65 @@ Para la **imagen por defecto del producto** se utiliza:
 
 ```
 
-
+Para el **id de la lista de precio utilizada para el producto** se utiliza:
+```
 
 {{product.priceList}}
-{{product.variant}}
+
+```
+
+Para el **link del video de uso del producto** se utiliza:
+```
+
 {{product.videoUrl}}
+
+```
+
+Para la **url del producto (/product/[nombre producto])** se utiliza:
+```
+
 {{product.link}}
+
+```
+
+Para la **descripción General del producto** se utiliza:
+```
+
 {{product.description}}
+
+```
+
+Para la **cantidad en decimal** se utiliza:
+```
+
 {{product.hasDecimal}}
+
+```
+
+Para el **% de descuento** se utiliza:
+```
+
 {{product.discountRate}}
+
+```
+
+Para el **nombre del descuento** se utiliza:
+```
+
 {{product.discountName}}
+
+```
+
+Para el **número de elementos en que rige el descuentonombre del descuento** se utiliza:
+```
+
 {{product.discountCant}}
+
+```
+
+Para el **precio final con descuento** se utiliza:
+```
+
 {{product.finalPrice}}
-{{product.attributes}}
+
+```
