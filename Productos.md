@@ -143,13 +143,9 @@ Se utiliza:
 Donde: 
 
 * {{descripcion.descriptionName}}: es el **nombre de la descripción**.
-
 * {{descripcion.id}}: Corresponde al **id de la descripción**.
-
 * {{descripcion.html}}: es el **contenido de la descripción**.
-
 * {{descripcion.order}}: Corresponde al **orden de la descripción en la base de datos**.
-
 * {{descripcion.default}}: **define si corresponde a la descripción predeterminada**.
 
 
@@ -192,3 +188,41 @@ Para la **url de la marca** se utiliza:
 ***
 
 
+## Variant:
+Corresponde a las variantes del grupo/arreglo del producto.
+
+Se utiliza:
+```
+
+{% for variante in product.variant%}
+	{{variante.title}}
+	{{variante.price}}
+	{{variante.id}}
+	{{variante.discountName}}
+	{{variante.discountRate}}
+	{{variante.discountCant}}
+	{{variante.finalPrice}}
+	{{variante.hasDecimal}}
+	{{variante.sku}}
+	{{variante.attributes}}
+	{{variante.stock}}
+	{{variante.unlimitedStock}}
+	{{variante.allowNegativeStock}}
+	{{variante.taxes}}
+	{{variante.shipping}}
+    {%endfor%}
+
+
+```
+
+Donde: 
+
+* {{variante.title}}: Corresponde al **título de la variante**.
+* {{variante.price}}: Corresponde al **precio de la variante** (sin descuento).
+* {{variante.id}}: Corresponde al **id de la variante**.
+* {{variante.discountName}}: Corresponde al **nombre del descuento**.
+* {{variante.discountRate}}: Corresponde al** % de descuento**.
+* {{variante.discountCant}}: Corresponde a la **cantidad de descuento**.
+* {{variante.finalPrice}}: Corresponde al **precio con descuento**.
+* {{variante.hasDecimal}}: Corresponde al valor con decimal
+* {{variante.sku}}: Corresponde al **sku (código)**.
