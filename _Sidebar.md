@@ -46,3 +46,6 @@
     * [[Variant|productos#wiki-variant]]
     * [[Stock|productos#wiki-stock]]
     * [[Imágenes|productos#wiki-imágenes]]
+  * [[Paginación| paginación]]
+  * [[Colecciones| colecciones]]
+    * [[Title|colecciones#wiki-title]]
