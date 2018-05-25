@@ -27,7 +27,7 @@
   * [[POST un checkout|checkout#wiki-post-un-checkout]]
   * [[PUT un checkout|checkout#wiki-put-un-checkout]]
   * [[DELETE un checkout|checkout#wiki-delete-un-checkout]]
-* [[Carro GET]]
+* [[Carro]]
   * [[Estructura JSON|carro#wiki-estructura-json]]
   * [[GET lista de carro|carro#wiki-get-lista-de-carro]]
   * [[GET un carro|carro#wiki-get-un-carro]]
