@@ -271,3 +271,66 @@ Donde:
 
 ***
 
+## Accessories:
+Corresponde a un grupo/arreglo de accesorios de un producto.
+
+Se utiliza:
+```
+
+{% for product in accessories%}
+	{{product.title}}
+	{{product.id}}
+	{{product.id_producto}}
+	{{product.notice}}
+	{{product.variant_price}}
+	{{product.variant_id}}
+	{{product.default_image}}
+	{{product.price_list}}
+	{{product.video_url}}
+	{{product.link}}
+	{{product.description}}
+	{{product.has_decimal}}
+	{{product.discount_rate}}
+	{{product.discount_name}}
+	{{product.discount_cant}}
+	{{product.final_price}}
+{% endfor%}
+
+
+
+```
+
+
+***
+
+## Related:
+Corresponde al grupo/arreglo relacionados a un producto.
+
+Se utiliza:
+```
+
+{% for product in related%}
+	{{product.title}}
+	{{product.id}}
+	{{product.id_producto}}
+	{{product.notice}}
+	{{product.variant_price}}
+	{{product.variant_id}}
+	{{product.default_image}}
+	{{product.price_list}}
+	{{product.video_url}}
+	{{product.link}}
+	{{product.description}}
+	{{product.has_decimal}}
+	{{product.discount_rate}}
+	{{product.discount_name}}
+	{{product.discount_cant}}
+	{{product.final_price}}
+{% endfor%}
+
+
+
+```
+
+
+***
