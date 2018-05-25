@@ -19,7 +19,7 @@ Se utiliza:
 Donde:
 
 * {{collection.title}} : Corresponde al **Nombre de la Colección**.
-* {{collection.link}} : Corresponde al **Link de la Colección.
+* {{collection.link}} : Corresponde al **Link** de la Colección.
 * {{collection.size}} : Corresponde a la **Cantidad de ítem** en la Colección.
 * {{collection.limitPrice}} : Corresponde al **Mínimo y máximo precio** en la Colección.
 * {{collection.attributes}} : **Atributos asociados a los productos asociados** en la Colección.
