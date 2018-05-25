@@ -74,6 +74,19 @@ Se utiliza:
 
 ```
 
+{{items}}
+
+```
+
+***
+
+## Url_checkout:
+Corresponde a la url de la compra.
+
+Se utiliza:
+
+```
+
 {{url_checkout}}
 
 ```
