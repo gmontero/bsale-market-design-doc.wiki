@@ -63,22 +63,6 @@ Se utiliza:
 
 ***
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Total_Page:
 Corresponde a la cantidad de páginas que se imprimirán.
 
@@ -93,7 +77,7 @@ Se utiliza:
 ***
 
 ## Total_item:
-Corresponde a la cantidad de productos existentes en la marca.
+Corresponde a la cantidad de productos existentes en la búsqueda.
 
 Se utiliza:
 
@@ -117,3 +101,4 @@ Se utiliza:
 ```
 
 ***
+
