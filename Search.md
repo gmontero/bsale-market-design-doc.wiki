@@ -77,7 +77,7 @@ Se utiliza:
 ***
 
 ## Total_item:
-Corresponde a la cantidad de productos existentes en la búsqueda.
+Corresponde a la cantidad de elementos que arroja la búsqueda.
 
 Se utiliza:
 
@@ -90,7 +90,7 @@ Se utiliza:
 ***
 
 ## Item_per_page:
-Corresponde a la cantidad de productos que se muestran por página.
+Corresponde a la cantidad de elementos que se muestran por página.
 
 Se utiliza:
 
