@@ -21,7 +21,7 @@ Se utiliza:
 ***
 
 ## Collection:
-Corresponde al grupo/arreglo de productos buscados.
+Corresponde al grupo/arreglo de elementos buscados.
 
 Se utiliza "for". Ejemplo:
 ```
@@ -51,7 +51,7 @@ Se utiliza "for". Ejemplo:
 ***
 
 ## Link:
-Corresponde a url de search(/search?search_text=[busqueda]).
+Corresponde a url de búsqueda (/search?search_text=[busqueda]).
 
 Se utiliza:
 
