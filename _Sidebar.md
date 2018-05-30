@@ -68,7 +68,7 @@
     * [[Title|hoja/#wiki-title]]
     * [[Link|hoja/#wiki-link]]
   * [[Inicio| inicio]]
-    * [[Title|inicio/#wiki-title]]
+    * [[Title|inicio#wiki-title]]
 
 * Administración
   * [[Usuarios|administrador-de-usuario]]
