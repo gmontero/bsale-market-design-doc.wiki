@@ -1,6 +1,6 @@
-* [[Home]]
-* [[Formularios | formularios]]
-* [[Estructuras| estructuras]]
+* [[HOME]]
+* [[FORMULARIOS| formularios]]
+* [[ESTRUCTURAS| estructuras]]
   * [[Productos| productos]]
     * [[Title|productos#wiki-title]]
     * [[Product|productos#wiki-product]]
@@ -70,7 +70,7 @@
   * [[Inicio| inicio]]
     * [[Title|inicio#wiki-title]]
 
-* Administración
+* ADMINISTRACIÓN
   * [[Usuarios|administrador-de-usuario]]
     * [[Estructura JSON|administrador-de-usuario#wiki-estructura-json]]
     * [[GET lista de usuarios|administrador-de-usuario#wiki-get-lista-de-usuarios]]
