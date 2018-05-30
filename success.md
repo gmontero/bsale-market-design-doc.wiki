@@ -234,6 +234,39 @@ Para definir si **es depacho por cobrar** se utiliza:
 ```
 
 
+Para el **id del medio de pago** se utiliza:
+```
+
+{{checkout.pay.id}}
+
+```
+
+
+Para el **nombre del medio de pago** se utiliza:
+```
+
+{{checkout.pay.name}}
+
+```
+
+
+Para la **imagen del medio de pago** se utiliza:
+```
+
+{{checkout.pay.image}}
+
+```
+
+
+Para los **datos comunes hash** se utiliza:
+```
+
+{{checkout.pay.commonData}}
+
+```
+
+***
+
 Para el **número del documento tributario** se utiliza:
 ```
 
@@ -258,6 +291,196 @@ Para el **nombre de la persona que retira** se utiliza:
 ```
 
 
+Para el **rut de la persona que retira** se utiliza:
+```
+
+{{item.co_pick_code}}
+
+```
+
+
+Para los **datos de facturación del usuario (en formato JSON)** se utiliza:
+```
+
+{{item.co_extras_user_data}}
+
+```
+
+
+Para el **nombre del comprador** se utiliza:
+```
+
+{{checkout.co_name}}
+
+```
+
+
+Para el **apellido del comprador** se utiliza:
+```
+
+{{checkout.co_last_name}}
+
+```
+
+
+Para el **teléfono del comprador** se utiliza:
+```
+
+{{checkout.co_phone}}
+
+```
+
+
+Para el **país del comprador** se utiliza:
+```
+
+{{checkout.co_country}}
+
+```
+
+
+Para el **estado del comprador** se utiliza:
+```
+
+{{checkout.co_state}}
+
+```
+
+
+Para la **ciudad del comprador** se utiliza:
+```
+
+{{checkout.co_city}}
+
+```
+
+
+Para la **dirección despacho del comprador** se utiliza:
+```
+
+{{checkout.co_street}}
+
+```
+
+
+Para el **número del domicilio de despacho** se utiliza:
+```
+
+{{checkout.co_number}}
+
+```
+
+
+Para el **código postal del despacho** se utiliza:
+```
+
+{{checkout.co_postcode}}
+
+```
+
+
+Para el **código del edificio** se utiliza:
+```
+
+{{checkout.co_building_num}}
+
+```
+
+
+Para el **costo del del despacho** se utiliza:
+```
+
+{{checkout.co_shipping_cost}}
+
+```
+
+
+Para el **comentario agregado al despacho** se utiliza:
+```
+
+{{checkout.co_shipping_comment}}
+
+```
+
+
+Para la **fecha de la compra** se utiliza:
+```
+
+{{checkout.co_created_at}}
+
+```
+
+
+Para el **valor total de la compra** se utiliza:
+```
+
+{{checkout.co_total_cart}}
+
+```
+
+
+Para la **información del medio de pago** se utiliza:
+```
+
+{{checkout.pay}}
+
+```
+
+
+***
+
+
+## Cart:
+Corresponde al detalle del carro (arreglo). Se mantiene estructura de Cart_d.
+
+Se utiliza "for". Ejemplo:
+```
+
+{% for item in cart%}
+     {{item.quantity}}
+     {{item.value}}
+     {{item.discount}}
+     {{item.name}}
+     {{item.subTotal}}
+     {{item.id}}
+     {{item.discountId}}
+     {{item.image}}
+     {{item.variantId}}
+     {{item.sku}}
+     {{item.link}}
+     {{item.description}}
+{% endfor%}
+
+```
+
+
+***
+
+## Pay_detail:
+Corresponde al detalle del sistema de pago.
+
+Se utiliza:
+```
+
+(ESTO ESTÁ PENDIENTE)
+
+
+```
+
+
+***
+
+
+## Url_home:
+Corresponde a la url del inicio del sitio.
+
+Se utiliza:
+```
+
+{{url_home}}
+
+
+```
 
 
 ***
