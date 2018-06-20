@@ -26,7 +26,7 @@ Ej.:
 Ej.:
 
 ```html
-	<meta name="description" content="{{ site.description }}" />
+<meta name="description" content="{{ site.description }}" />
 ```
 
 ## Redes Sociales
@@ -35,12 +35,16 @@ Ej.:
 Ej.:
 
 ```html
-	<ul class="nav nav-bar">
-	{% for element in site.social_networks %}
-		{% assign social_network = element[1] %}
-		<li><a href="{{ social_network.value }}">{{ social_network.title }}</a></li>
-	{% endfor %}
-	</ul>
+<ul class="nav nav-bar">
+   {% for element in site.social_networks %}
+   {% assign social_network = element[1] %}
+      <li>
+         <a href="{{ social_network.value }}">
+            {{ social_network.title }}
+         </a>
+      </li>
+   {% endfor %}
+</ul>
 ```
 
 ## Numeros de Contacto
