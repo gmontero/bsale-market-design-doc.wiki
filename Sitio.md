@@ -18,10 +18,13 @@ Ej.:
 ```html
 <link rel="icon" type="image/png" href="{{ site.favicon }}" />
 ```
-## Descripción del Sitio (260 max)
-**{{ site.description }}**
+## Descripciones
+* {{ collection.description }}
+* {{ product.description}}
+* {{ site.description }}
 
-	Ej.:
+Ej.:
+
 ```html
 	<meta name="description" content="{{ site.description }}" />
 ```
@@ -81,8 +84,6 @@ Ej.:
 ## Facebook Pixel ID
 	**{{ site.facebook_pixel_id }}**
 
-## Descripción Colección
 
-* {{ collection.description }}
-* {{product.description}}
+
 
