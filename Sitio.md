@@ -36,11 +36,11 @@ Ej.:
 
 ```html
 <ul class="nav nav-bar">
-   {% for element in site.social_networks %}
+   {% for rrss in site.social_networks %}
    {% assign social_network = element[1] %}
       <li>
-         <a href="{{ social_network.value }}">
-            {{ social_network.title }}
+         <a href="{{ rrss.value }}">
+            {{ rrss.title }}
          </a>
       </li>
    {% endfor %}
