@@ -1,7 +1,7 @@
 * [[HOME]]
 * [[FORMULARIOS| formularios]]
 * [[ESTRUCTURAS| estructuras]]
-  * [[Sitio | sitio ]]
+  * [[Sitio (NUEVO) | sitio ]]
   * [[Productos| productos]]
   * [[Paginación| paginación]]
   * [[Colecciones| colecciones]]
