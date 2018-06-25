@@ -147,7 +147,7 @@ estructura que dibuja el **metadata** en todas las paginas, debe ir en el header
 {%else%}
 <!-- meta home -->
         <meta property="og:type" content="website">
-        <title>{{ 'name' | site }} | cámaras y sistemas de seguridad</title>
+        <title>{{ 'name' | site }}</title>
         <meta name="twitter:title" content="{{ 'name' | site }}"/>
         <meta property="og:title" content="{{ 'name' | site }}"/>
         <!--url-->
