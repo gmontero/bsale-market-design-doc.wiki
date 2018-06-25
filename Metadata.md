@@ -1,6 +1,3 @@
-estructura que dibuja el **metadata** en todas las paginas, debe ir en el header de todas las páginas
-
-```html
 <meta name="theme-color" content="#c4c4c4"><!-- color de barra de chrome, por defecto gris-->
 
 {% assign twitter_user = 'name' | site %}{% for rrss in site.social_networks %}{% if rrss.value contains 'https://twitter.com/' %}{% assign twitter_user = rrss.value | replace: 'https://twitter.com/', '@' %}{%elsif rrss.value contains 'http://twitter.com/' %}{% assign twitter_user = rrss.value | replace: 'http://twitter.com/', '@' %}{% endif %}{% endfor %}
@@ -147,7 +144,7 @@ estructura que dibuja el **metadata** en todas las paginas, debe ir en el header
 {%else%}
 <!-- meta home -->
         <meta property="og:type" content="website">
-        <title>{{ 'name' | site }}</title>
+        <title>{{ 'name' | site }} </title>
         <meta name="twitter:title" content="{{ 'name' | site }}"/>
         <meta property="og:title" content="{{ 'name' | site }}"/>
         <!--url-->
@@ -156,11 +153,10 @@ estructura que dibuja el **metadata** en todas las paginas, debe ir en el header
         <meta name="robots" content="index, follow" />
         <!--description-->
         <meta name="description" content="{{site.description}}">
-        <meta name="twitter:description" content="{{description_seo}}">
-        <meta property="og:description" content="{{description_seo}}">
+        <meta name="twitter:description" content="{{site.description}}">
+        <meta property="og:description" content="{{site.description}}">
         <!-- img -->
         <meta name="twitter:image" content="{{site.logo}}">
         <meta property="og:image" content="{{site.logo}}">
 <!-- end meta home -->
 {%endif%}
-```
