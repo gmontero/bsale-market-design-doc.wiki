@@ -1,4 +1,4 @@
-<meta name="theme-color" content="#c4c4c4"><!-- color de barra de chrome, por defecto gris-->
+> <meta name="theme-color" content="#c4c4c4"><!-- color de barra de chrome, por defecto gris-->
 
 {% assign twitter_user = 'name' | site %}{% for rrss in site.social_networks %}{% if rrss.value contains 'https://twitter.com/' %}{% assign twitter_user = rrss.value | replace: 'https://twitter.com/', '@' %}{%elsif rrss.value contains 'http://twitter.com/' %}{% assign twitter_user = rrss.value | replace: 'http://twitter.com/', '@' %}{% endif %}{% endfor %}
 {% capture collection_description %}{{title}}: {%for product in collection%}{{product.tg_display_name}}{% if forloop.last%}.{%else%}, {%endif%}{%endfor%}{%endcapture%}
