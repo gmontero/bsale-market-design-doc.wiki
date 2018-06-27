@@ -20,7 +20,7 @@
     <meta name="twitter:card" content="summary">
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="autor" content="Imaginex" />
-    <meta name="generator" content="BsaleMarket" />``
+    <meta name="generator" content="BsaleMarket" />
     <meta property="og:site_name" content="{%if current_url contains 'https://' %}https://{%else%}http://{%endif%}{{ 'url' | site}}" />
     <meta name="twitter:site" content="{{twitter_user}}">
 <!-- end meta generico -->
