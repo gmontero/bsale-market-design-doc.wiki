@@ -16,3 +16,4 @@
   * [[Form Message| form message]]
   * [[Hoja/| hoja/]]
   * [[Inicio| inicio]]
+* [[compartir en redes sociales| social_share]]
