@@ -7,7 +7,7 @@ Cada sitio tiene variables generales que puedes se llamadas para generar algunas
 Ej.:
 ```html
 <a href="/">
-   <img src="{{ site.logo }}" alt="{{ site.name }}" />
+   <img src="{{ site.logo | image_url }}" alt="{{ site.name }}"  title="{{ site.name }}"/>
 </a>
 ```
 
@@ -85,7 +85,7 @@ Ej.:
 
 	**{{ site.track_manager_id }}**
 
-### tag manager header
+### tag manager header (julio - 2018)
 
 ``` js
 {%if site.track_manager_id.size > 0 %}
