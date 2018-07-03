@@ -94,7 +94,7 @@ Ej.:
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','{{site.track_manager_id}}';</script>
+})(window,document,'script','dataLayer','{{site.track_manager_id | upcase | strip}}');</script>
 <!-- End Google Tag Manager -->
 {%else%}
 <!-- no tiene codigo tag manager -->
@@ -106,11 +106,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 ```html
 {%if site.track_manager_id.size > 0 %}
 <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{site.track_manager_id}}"
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{site.track_manager_id | upcase | strip}}"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 {%else%}
-<!-- no tiene codigo tag manager -->
+<script>console.log('no tiene codigo tag manager EJEMPLO = "GTM-WMNXPGP"');</script>
+<!-- 
+no tiene codigo tag manager EJEMPLO = "GTM-WMNXPGP" 
+-->
 {%endif%}
 ```
 
