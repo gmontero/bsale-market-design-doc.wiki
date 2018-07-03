@@ -14,6 +14,5 @@
   * [[Success| success]]
   * [[Form| form]]
   * [[Form Message| form message]]
-  * [[Hoja/| hoja/]]
-  * [[Inicio| inicio]]
+  * [[Hoja| hoja/]]
 * [[compartir en redes sociales| social_share]]
