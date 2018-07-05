@@ -194,7 +194,7 @@ Corresponde a las variantes del grupo/arreglo del producto.
 Se utiliza:
 ```
 
-{% for variante in product.variant%}
+{% for variante in variant %}
 	{{variante.title}}
 	{{variante.price}}
 	{{variante.id}}
@@ -210,7 +210,7 @@ Se utiliza:
 	{{variante.allowNegativeStock}}
 	{{variante.taxes}}
 	{{variante.shipping}}
-    {%endfor%}
+    {% endfor %}
 
 
 ```
