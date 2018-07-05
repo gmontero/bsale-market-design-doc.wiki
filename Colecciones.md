@@ -53,7 +53,7 @@ Corresponde al grupo/arreglo de productos.
 Se utiliza "for". Ejemplo:
 ```
 
-{% for product in collection.products%}
+{% for product in collection %}
      {{product.title}}
      {{product.id}}
      {{product.id_producto}}
