@@ -35,7 +35,7 @@ Ej.:
 Ej.:
 
 ```html
-<ul class="nav nav-bar">
+<ul>
    {% for rrss in site.social_networks %}
    {% assign social_network = element[1] %}
       <li>
@@ -46,6 +46,24 @@ Ej.:
    {% endfor %}
 </ul>
 ```
+
+Con iconos [font awesome](https://fontawesome.com/v4.7.0/)
+
+```html
+<ul>
+   {% for rrss in site.social_networks %}
+   {% assign social_network = element[1] %}
+      <li>
+         <a href="{{ rrss.value }}">
+            <i class="fa fa-{{ rrss.title }}" aria-hidden="true"></i>
+         </a>
+      </li>
+   {% endfor %}
+</ul>
+```
+
+
+
 
 ## Numeros de Contacto
 
