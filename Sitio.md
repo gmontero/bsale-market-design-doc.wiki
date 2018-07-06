@@ -71,21 +71,12 @@ Ej.:
 <address>{{ site.shop_address }}</address>
 ```
 
-## ID Google Analytics
+## Google Tag Manager
 
-	**{{ site.google_analytics_id }}**
+Se deben crear 2 componentes, uno que se paga dentro de `<head>` y otro para el pegar dentro de `<body>`
 
-	Ej.:
 
-```html
-	<script type="text/javscript"> var ga_id = '{{ site.google_analytics_id }}';</script>
-```
-	
-## TrackManager ID
-
-	**{{ site.track_manager_id }}**
-
-### tag manager header (julio - 2018)
+### TagManager-Head (julio - 2018)
 
 ``` js
 {%if site.track_manager_id.size > 0 %}
@@ -101,7 +92,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 {%endif%}
 ```
 
-### tag manager body
+Para insertarlo en `head`
+
+```html
+{{ 'TagManager-Head' | get_component }}
+```
+
+### TagManager-Body
 
 ```html
 {%if site.track_manager_id.size > 0 %}
@@ -116,6 +113,23 @@ no tiene codigo tag manager EJEMPLO = "GTM-WMNXPGP"
 -->
 {%endif%}
 ```
+
+Para insertarlo en `body`
+
+```html
+{{ 'TagManager-Body' | get_component }}
+```
+
+## ID Google Analytics
+
+	**{{ site.google_analytics_id }}**
+
+	Ej.:
+
+```html
+	<script type="text/javscript"> var ga_id = '{{ site.google_analytics_id }}';</script>
+```
+	
 
 ## Facebook Pixel ID
 	**{{ site.facebook_pixel_id }}**
