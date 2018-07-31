@@ -184,15 +184,13 @@ antiguo modelo
 ```
 
 Donde:
-<table>
-<tr>
-<th>Variable Antiagua</th><th>Variable nueva</th><th>Descripción</th>
-</tr>
-<tr><td>{{image.id}}</td><td>{{image.id_imagen}}</td><td>Corresponde al ID de la imagen.</td></tr>
-<tr><td>{{image.imagen_leyenda}} </td><td>{{image.legendImage}}</td><td>Nombre de la variable asociada a la imagen</td></tr>
-<tr><td>{{image.imagen_url}} </td><td> {{image.href}}</td><td>Corresponde a la URL de la imagen.</td></tr>
-<tr><td></td><td>{{image.state}}</td><td></td></tr>
-</table>
+
+| Variable Antigua | Variable Nueva | Descripción |
+| ---------------- | -------------- | ----------- |
+| {{image.id}} | {{image.id_imagen}} | Corresponde al ID de la imagen.|
+| {{image.imagen_leyenda}} | {{image.legendImage}} | Nombre de la variable asociada a la imagen|
+| {{image.imagen_url}} | {{image.href}} | Corresponde a la URL de la imagen.|
+||{{image.state}}| test |
 
 
 
