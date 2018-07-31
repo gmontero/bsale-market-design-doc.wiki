@@ -1,132 +1,47 @@
-url: /product/[nombre producto]
+Cada producto tiene una página particular dentro del sitio que puedes encontrar como:
 
-Corresponde a los elementos en venta 
-
+```
+www.tusitio.cl/product/[nombre producto]
+```
 
 ## Variables Liquid 
 
-***
+<table>
+    <tr>
+        <td>{{ product.title }} </td>
+        <td>Nombre del Producto</td>
+    </tr>
+    <tr><td>{{ product.id }} </td><td>ID del producto dentro de tu ecommerce</td></tr>
+    <tr><td>{{ product.productId }} </td><td>ID del producto dentro de *Bsale*</td></tr>
+    <tr><td>{{ product.notice }} </td><td>Texto a destacar </td></tr>
+    <tr><td>{{ product.defaultImage }}</td><td>url de la Imagen por defecto</td></tr>
+    <tr><td>{{ product.priceList }} </td><td>ID de la lista de precio</td></tr>
+    <tr><td>{{ product.link }}</td><td>url del producto (/product/[nombre-producto])</td></tr>
+    <tr><td>{{ product.videoUrl }}</td><td>link del video de uso del producto</td></tr>
+    <tr><td>{{ product.description }}</td><td>Descripción general del producto</td></tr>
+    <tr><td>{{ product.hasDecimal }}</td><td>Cantidad de Decimales que utiliza</td></tr>
+</table>
 
-## Title:
-Corresponde al nombre del producto.
+### Descuentos
 
-Se utiliza:
+<table>
+    <tr><td>{{product.discountRate}}</td><td>Porcentaje de ***Descuento***</td></tr>
+<tr><td>{{product.discountName}}</td><td>Nombre del ***Descuento***</td></tr>
+<tr><td>{{product.discountCant}}</td><td>Unidades desde las cuales se aplica el descuento ***Descuento*** ej: desde 2 productos</td></tr>
+</table>
 
-```
+### Precio
 
-{{product.title}}
-
-```
-
-***
-
-## Product:
-Corresponde al detalle del producto.
-
-Para el **nombre del producto** se utiliza:
-```
-
-{{product.title}}
-
-```
-
-Para el **id del producto en el market** se utiliza:
-```
-
-{{product.id}}
-
-```
-
-Para el **id del producto en bsale** se utiliza:
-```
-
-{{product.productId}}
-
-```
-
-Para el **texto a destacar del producto** se utiliza:
-```
-
-{{product.notice}}
-
-```
-
-Para la **imagen por defecto del producto** se utiliza:
-```
-
-{{product.defaultImage}}
-
-```
-
-Para el **id de la lista de precio utilizada para el producto** se utiliza:
-```
-
-{{product.priceList}}
-
-```
-
-Para el **link del video de uso del producto** se utiliza:
-```
-
-{{product.videoUrl}}
-
-```
-
-Para la **url del producto (/product/[nombre producto])** se utiliza:
-```
-
-{{product.link}}
-
-```
-
-Para la **descripción General del producto** se utiliza:
-```
-
-{{product.description}}
-
-```
-
-Para la **cantidad en decimal** se utiliza:
-```
-
-{{product.hasDecimal}}
-
-```
-
-Para el **% de descuento** se utiliza:
-```
-
-{{product.discountRate}}
-
-```
-
-Para el **nombre del descuento** se utiliza:
-```
-
-{{product.discountName}}
-
-```
-
-Para el **número de elementos en que rige el descuentonombre del descuento** se utiliza:
-```
-
-{{product.discountCant}}
-
-```
-
-Para el **precio final con descuento** se utiliza:
-```
-
-{{product.finalPrice}}
-
-```
+<table>
+<tr><td>{{product.finalPrice}}</td><td>Precio final del producto aplicando descuentos</td></tr>
+</table>
 
 ***
 
-## Description:
-Corresponde al grupo/arreglo de descripciones alternativas que presenta un producto.
+## Otras Descripciones:
+Un producto puede tener más de una sola descripción general como por ejemplo la ficha técnica para traer esta información a pantalla es necesario realizar un arreglo ``{%for%}`` 
 
-Se utiliza:
+**Se utiliza:**
 ```
 
 {% for descripcion in product.descriptions%}
@@ -137,18 +52,15 @@ Se utiliza:
      {{descripcion.default}}
 {% endfor%}
 
-
 ```
 
-Donde: 
+**Donde:**
 
 * {{descripcion.descriptionName}}: es el **nombre de la descripción**.
 * {{descripcion.id}}: Corresponde al **id de la descripción**.
 * {{descripcion.html}}: es el **contenido de la descripción**.
 * {{descripcion.order}}: Corresponde al **orden de la descripción en la base de datos**.
 * {{descripcion.default}}: **define si corresponde a la descripción predeterminada**.
-
-
 
 ***
 
@@ -189,9 +101,10 @@ Para la **url de la marca** se utiliza:
 
 
 ## Variant:
-Corresponde a las variantes del grupo/arreglo del producto.
+Los Productos se pueden separar en variantes por ejemplo un vendo unos zapatos y tengo un zapata rojo y otro azul cada uno de ellos es una variante. 
+Para imprimir las variantes dentro de la página producto debo usar en arreglo {%for%}
 
-Se utiliza:
+**Se utiliza:**
 ```
 
 {% for variante in variant %}
@@ -212,10 +125,9 @@ Se utiliza:
 	{{variante.shipping}}
     {% endfor %}
 
-
 ```
 
-Donde: 
+**Donde: **
 
 * {{variante.title}}: Corresponde al **título de la variante**.
 * {{variante.price}}: Corresponde al **precio de la variante** (sin descuento).
