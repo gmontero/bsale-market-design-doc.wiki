@@ -163,22 +163,37 @@ Se utiliza:
 Corresponde a un grupo/arreglo de imágenes del producto.
 
 Se utiliza:
+
+antiguo modelo
+```
+{% for image in product.images%}
+        {{image.id_imagen}}
+	{{image.imagen_leyenda}}
+	{{image.imagen_url}}
+{%endfor%}
 ```
 
+antiguo modelo
+```
 {% for image in product.images%}
-	{{image.id}}
-	{{image.legendImage}}
+        {{image.id}}
+	{{image.LegendImage}}
 	{{image.href}}
+        {{image.state}}
 {%endfor%}
-
-
 ```
 
 Donde:
+<table>
+<tr>
+<th>Variable Antiagua</th><th>Variable nueva</th><th>Descripción</th>
+</tr>
+<tr><td>{{image.id}}</td><td>{{image.id_imagen}}</td><td>Corresponde al ID de la imagen.</td></tr>
+<tr><td>{{image.imagen_leyenda}} </td><td>{{image.legendImage}}</td><td>Nombre de la variable asociada a la imagen</td></tr>
+<tr><td>{{image.imagen_url}} </td><td> {{image.href}}</td><td>Corresponde a la URL de la imagen.</td></tr>
+<tr><td></td><td>{{image.state}}</td><td></td></tr>
+</table>
 
-* {{image.id}}: Corresponde al **id de la imagen**.
-* {{image.legendImage}}: Corresponde al **título/alt de la imagen**.
-* {{image.href}}: Corresponde a la **url de la imagen**.
 
 
 ***
