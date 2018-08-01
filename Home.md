@@ -23,8 +23,10 @@ Para más información ver [[ Componentes ]]
 
 ## Archivos
 
-Los archivos son todos los documentos necesarios para darle funcionalidad y estilos a tu template, en este menú se deben alojar todos los archivos `js`, `css` e imagenes<sup>1</sup>  que utilices en la construcción de tu template
+Los archivos son todos los documentos necesarios para darle funcionalidad y estilos a tu template, en este menú se deben alojar todos los archivos `js`, `css` e imagenes<sup>1</sup>  que utilices en la construcción de tu template.
+
+Para cargos los archivos de tu template debes ir al menú `diseño > archivos`
 
 Para más información ver [[ Archivos ]]
 
-<small>[1]: Las imágenes de los productos y logotipos de cargan desde sus propias configuraciones.</small>
+[1]: _Las imágenes de los productos y logotipos de cargan desde sus propias configuraciones._
