@@ -1,10 +1,8 @@
 Bienvenido a la wiki de liquid para sitios Bsale
 * [Inserción de variables](#Inserción-de-variables)
-
-
-# Estructuras Básicas
-
-
+* [Inserción de variables](#Inserción-de-variables)
+* [Inserción de variables](#Inserción-de-variables)
+* [Inserción de contenido con condiciones](#Inserción-de-contenido-con-condiciones)
 
 ## Inserción de variables
 ```js
