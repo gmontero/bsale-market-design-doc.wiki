@@ -1,3 +1,5 @@
+<sub><sup>[[Home]] > [[Componentes]] > [[Componentes SEO]] > Schema</sup></sub>
+
 ```liquid
 
 {%comment%}
