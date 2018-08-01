@@ -1,6 +1,11 @@
+`Tienda en Linea > Diseño > Componentes`
+
 ## Funcionamiento Básico
 
-**Definición del Componente**
+#### Definición del Componente
+
+Para crear un nuevo componente, debes hacer clic en el símbolo (+), darle un **nombre** y definirlo como **get_component**
+
 ```html
 <div class="row">
    <div class="col">
@@ -9,14 +14,18 @@
 </div>
 ```
 
-**Utilización del Componente**
+#### Utilización del Componente
+
+Un componente puede ser usado dentro de otro componente o directamente dentro de la [[plantilla | Plantillas]]
+
 ```html
 <div class="container">
    {{ 'componente' | get_component }}
 </div>
 ```
 
-**Resultado**
+#### Resultado
+
 ```html
 <div class="container">
    <div class="row">
