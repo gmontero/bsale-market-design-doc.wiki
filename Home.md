@@ -1,52 +1,28 @@
 Bienvenido a la wiki de liquid para sitios Bsale
-* [Inserción de variables](#Inserción-de-variables)
-* [Inserción de variables](#Inserción-de-variables)
-* [Inserción de variables](#Inserción-de-variables)
-* [Inserción de contenido con condiciones](#Inserción-de-contenido-con-condiciones)
 
-## Inserción de variables
-```js
-//title = hola mundo
-{{ title }}
+# Liquid 
 
-```
-Resultado
-```js
-//Inserta el texto siempre que este exista
-hola mundo
-```
-
-Para más información revisa [[Variables]]
-## Filtros
-
-Existen muchos filtros de liquid que te permite personalizar el resultado de la variable todos estos filtros se aplican con un slach o barra vertical `|` seguido del nombre del filtro.
-
-```js
-//nombre = Juan
-{{ nombre | upcase }}
-```
-Resultado
-```
-JUAN
-```
-Para más información revisa [[Filtros]]
-
-## Inserción de contenido con condiciones 
-
-Las estructuras lógicas te permite agregar dinamismo a tu template condicionando cuando y cómo se dibujan las variables.
-
-```js
-//product.discount = 10
-//dibuja el descuento sólo si es mayor a 0
-{% if product.discount > 0 %}
-   {{ product.discount }}
-{% endif %}
-
-```
-Resultado
-``` js
-10
-```
-Para más información revisa [[Estructuras Lógicas | Estructuras-Lógicas ]] 
+Para más información ver [[Liquid Bsale]]
 
 
+
+## Plantillas
+Cada template de bsale se construye en base diferentes tipos de plantillas, cada una de estas representa una tipo de página dentro de tu sitio, como por ejemplo: _Colección, Marca, Producto_
+Para crear una plantilla debes ir al menú `diseño > plantillas` y definir el tipo de plantilla que es.
+
+Para más información [[Plantillas]]
+
+## Componentes
+
+Los componentes son estructuras `html` que construyen las diferentes partes de una plantilla. Por ejemplo la **Cabecera** o **Pie de Página** que deben ir en la mayoría de las plantillas.
+Para construir un componente deber ir al menú `diseño > componentes`
+
+Para más información ver [[ Componentes ]]
+
+## Archivos
+
+Los archivos son todos los documentos necesarios para darle funcionalidad y estilos a tu template, en este menú se deben alojar todos los archivos `js`, `css` e imagenes<sup>1</sup>  que utilices en la construcción de tu template
+
+Para más información ver [[ Archivos ]]
+
+<small>[1]: Las imágenes de los productos y logotipos de cargan desde sus propias configuraciones.</small>
