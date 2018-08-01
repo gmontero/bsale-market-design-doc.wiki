@@ -14,20 +14,7 @@ Resultado
 hola mundo
 ```
 
-### Definir una nueva variable
-
-También puedes definir una nueva variable con valor **x** y llamarla
-
-```js
-// definir una variable de valor 10
-{% assign nueva_variable = 10 %}
-// llamar a esa variable
-{{nueva_variable}}
-```
-Resultado
-```js
-10
-```
+Para más información revisa [[Variables]]
 ## Filtros
 
 Existen muchos filtros de liquid que te permite personalizar el resultado de la variable todos estos filtros se aplican con un slach o barra vertical `|` seguido del nombre del filtro.
