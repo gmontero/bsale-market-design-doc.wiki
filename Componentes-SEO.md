@@ -2,3 +2,4 @@
 
 * [[Google Tag Manager]]
 * [[Schema | schema]]
+* [[Metadata]]
