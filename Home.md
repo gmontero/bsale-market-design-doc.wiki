@@ -1,6 +1,8 @@
-Bienvenido a la wiki de liquid para sitios Bsale
+Bienvenido a la wiki  para sitios Bsale. 
+En Bsale todos los sitios se estructuran en base a los 4 conceptos descritos a continuación:  
 
-# Liquid 
+## Liquid 
+Liquid es un motor de template utilizado por los principales ecommerce a nivel mundial, en Bsale trabajamos con un liquid personalizado que permite imprimir en el template la información de tus productos, colecciones y configuraciones. 
 
 Para más información ver [[Liquid Bsale]]
 
