@@ -31,7 +31,7 @@ Resultado
 
 ## Inserción de contenido con condiciones 
 
-Las estructuras lógicas te permite agregar dinamismo a tu template con condicionar cuando y cómo se dibujan las variables
-puedes revisar todas las estructuras en [[Estructuras-Lógicas]] 
+Las estructuras lógicas te permite agregar dinamismo a tu template condicionando cuando y cómo se dibujan las variables.
+Puedes revisar todas las estructuras en [[Estructuras Lógicas | Estructuras-Lógicas ]] 
 
 
