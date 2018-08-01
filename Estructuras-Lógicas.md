@@ -2,9 +2,11 @@ Dentro de liquid puedes emplear estructuras lógicas para dar dinamismo a tu tem
 
 ### Definir una nueva variable
 
-Definir una nueva variable con valor 10 y llamarla
+Definir una nueva variable con valor x y llamarla
 ```js
+// definir una variable de valor 10
 {% assign nueva_variable = 10 %}
+// llamar a esa variable
 {{nueva_variable}}
 ```
 Resultado
@@ -51,4 +53,18 @@ Permite definir una alternativa si no se cumple la condición dentro del **IF** 
 {% else %}
    No hay descuento
 {% endunless %}
+```
+
+### ELSIF compuestos, IF compuestos
+```js
+// dibujar del descuento si es mayor a 0, 
+// si es mayor a 50 escribe super descuento
+// de lo contrario escribe _"no hay descuento"_
+{% if product.discountRate > 0 %}
+   {{ product.discountRate }}
+{% elsif product.discountRate > 50 %}
+   Super Descuento {{ product.discountRate }}
+{% else %}
+   No hay descuento
+{% endif %}
 ```
