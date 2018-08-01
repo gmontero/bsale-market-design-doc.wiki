@@ -1,6 +1,6 @@
-Bienvenido a la wiki de liquid para sitios bsale
+Bienvenido a la wiki de liquid para sitios Bsale
 
-#Estructuras Básicas
+# Estructuras Básicas
 
 ## Inserción de variables
 ```js
@@ -14,16 +14,24 @@ hola mundo
 ```
 Inserta el texto siempre que este exista
 
+### Definir una nueva variable
+
+También puedes definir una nueva variable con valor **x** y llamarla
+
+```js
+// definir una variable de valor 10
+{% assign nueva_variable = 10 %}
+// llamar a esa variable
+{{nueva_variable}}
+```
+Resultado
+```js
+10
+```
+
 ## Inserción de contenido con condiciones 
 
-```
-
-{% if contenido %}
-   {{ contenido }}
-{% end if %}
-
-```
-
-Sólo inserta el contenido si se cumple la condición lógica
+Las estructuras lógicas te permite agregar dinamismo a tu template con condicionar cuando y cómo se dibujan las variables
+puedes revisar todas las estructuras en [[Estructuras-Lógicas]] 
 
 
