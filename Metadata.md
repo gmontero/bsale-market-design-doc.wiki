@@ -1,3 +1,4 @@
+<sub><sup>[[Home]] > [[Componentes]] > [[Componentes SEO]] > Metadata</sup></sub>
 ```html
 <meta name="theme-color" content="#c4c4c4"><!-- color de barra de chrome, por defecto gris-->
 
