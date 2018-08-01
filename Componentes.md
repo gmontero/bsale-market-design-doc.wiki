@@ -1,4 +1,4 @@
-[[Home]] > Componentes
+<sub><sup>[[Home]] > Componentes </sup></sub>
 
 ## Indice
 * [[Funcionamiento Básico | Componente - Funcionamiento Básico]]
