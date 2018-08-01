@@ -2,11 +2,15 @@ Bienvenido a la wiki de liquid para sitios bsale
 
 #Estructuras Básicas
 
-## Inserción de texto 
+## Inserción de variables
+```js
+//title = hola mundo
+{{ title }}
+
 ```
-
-{{ tag de texto }}
-
+Resultado
+```js
+hola mundo
 ```
 Inserta el texto siempre que este exista
 
