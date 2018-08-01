@@ -27,6 +27,7 @@ Resultado
 ```
 JUAN
 ```
+Para más información revisa [[Filtros]]
 
 ## Inserción de contenido con condiciones 
 
@@ -44,6 +45,6 @@ Resultado
 ``` js
 10
 ```
-Puedes revisar todas las estructuras en [[Estructuras Lógicas | Estructuras-Lógicas ]] 
+Para más información revisa [[Estructuras Lógicas | Estructuras-Lógicas ]] 
 
 
