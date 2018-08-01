@@ -1,18 +1,5 @@
 Dentro de liquid puedes emplear estructuras lógicas para dar dinamismo a tu template. 
 
-### Definir una nueva variable
-
-Definir una nueva variable con valor x y llamarla
-```js
-// definir una variable de valor 10
-{% assign nueva_variable = 10 %}
-// llamar a esa variable
-{{nueva_variable}}
-```
-Resultado
-```js
-10
-```
 ### Secuencia lógica IF
 
 Imprime el dato sólo si se cumple la condición dentro del **IF**
