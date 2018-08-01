@@ -1,4 +1,5 @@
 * [[HOME]]
+* [[Estructuras lógicas | Estructuras logicas]]
 * [[FORMULARIOS| formularios]]
 * [[ESTRUCTURAS| estructuras]]
   * [[Sitio (NUEVO) | sitio ]]
