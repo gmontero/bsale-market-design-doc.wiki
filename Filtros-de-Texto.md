@@ -8,7 +8,7 @@
 ```
 Resultado
 ```js
-Productos
+"Productos"
 ```
 
 ### Minúsculas 
@@ -18,7 +18,7 @@ Productos
 ```
 Resultado
 ```js
-productos
+"productos"
 ```
 ### Mayúsculas  
 ```js
@@ -27,7 +27,7 @@ productos
 ```
 Resultado
 ```js
-PRODUCTOS
+"PRODUCTOS"
 ```
 ### Tamaño del String
 Devuelve el numero de letras de una palabra
