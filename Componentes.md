@@ -2,9 +2,12 @@
 
 ## Indice
 * [[Funcionamiento Básico | Componente - Funcionamiento Básico]]
-* Componente - Tipos
-  * [[Componente de Menú]]
-  * [[Componente de Colección]]
-  * [[Componente de Carro]]
-  * [[Componente de Formulario]]
+#### Tipos de Componentes
+* [[Componente de Menú]]
+* [[Componente de Colección]]
+* [[Componente de Carro]]
+* [[Componente de Formulario]]
+#### Componentes Necesarios
 * [[Componentes SEO  | Componentes SEO ]]
+* [[Componente HEAD]]
+* [[Componente BODY]]
