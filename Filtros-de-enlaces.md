@@ -1,27 +1,21 @@
-Los filtros de enlace retornan estructuras url según archivos o imagenes
+Los filtros de enlace retornan estructuras `url` según [archivos](#Archivos) o [imágenes](#Imágenes)
 
 ## Archivos
 si tienes un archivo llamado "estilos.css" dentro de los [[archivos]] de tu e-commerce debes usar el siguiente filtro
 
-#### CSS
+#### CSS y JS
 ```
 {{ 'estilos.css' | asset_url}}
+{{ 'script.js' | asset_url}}
 ```
 Utilización 
 ```html
 <link rel="stylesheet" href="{{ 'estilos.css' | asset_url}}" media="screen">
-```
 
-#### JS
-```
-{{'script.js' | asset_url}}
-```
-Utilización
-```html
 <script src="{{ 'script.js' | asset_url }}"></script>
 ```
 
-## Imagenes
+## Imágenes
 ```
 {{'nombre-de-image.jpg' | image_url }}
 ```
