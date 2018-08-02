@@ -3,6 +3,9 @@ Este componente depende de los Menús de navegación que son configurados en `Ti
 ## Definir Componente Menú
 Debe crear un componente nuevo con `filtro a usar: get_component` dentro de este componente debe utilizar la siguiente estructura
 
+**Menú**
+* Camisetas
+* Pantalones
 #### Estructura Básica
 ```js
 {% for link in menu %}
@@ -19,9 +22,57 @@ Debe crear un componente nuevo con `filtro a usar: get_component` dentro de este
 </ul>
 ```
 
+#### Resultado
+```html
+<ul>
+      <li><a href="/collection/camisetas">Camisetas</a></li>
+      <li><a href="/collection/Pantalones">Pantalones</a></li> 
+</ul>
+```
 
+## Menú de más de un nivel
 
+**Menú**
+* Camisetas
+* Pantalones
+  * pantalones de hombre
+  * pantalones de mujer
 
+```html
+<ul>
+   {% for item in menu %}
+      <li>
+          {% if submenu.size > 0 %}
+          <a>{{item.ml_name}}</a>
+             <ul>
+                {% for subitem in submenu %}
+                   <li>
+                       <a href="{{subitem.ml_link}}">{{subitem.ml_name}}</a>
+                   </li>
+                {% endfor%}
+             </ul>
+          {% else %}
+             <a href="{{item.ml_link}}">{{item.ml_name}}</a>
+          {% endif%}
+      </li> 
+   {% endfor %}
+</ul>
+```
+#### Resultado
+```html
+<ul>
+      <li><a href="/collection/camisetas">Camisetas</a></li>
+      <li>
+          <a href="/collection/Pantalones">Pantalones</a>
+          <ul>
+              <li><a href="/product/camisetas-de-hombre">Camisetas de Hombre</a></li>
+              <li><a href="/product/camisetas-de-mujer">Camisetas de Mujer</a></li>
+          </ul>
+     </li> 
+</ul>
+```
+
+## Implementación Componente Menú
 ```
 {{ 'Nombre del Menú' | get_menu: 'Componente del menu' }}
 ```
