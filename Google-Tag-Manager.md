@@ -1,6 +1,6 @@
 <sub><sup>[[Home]] > [[Componentes]] > [[Componentes SEO]] > Google Tag Manager</sup></sub>
 
-Se deben crear 2 componentes, uno que se paga dentro de `<head>` y otro para el pegar dentro de `<body>`
+Se deben crear 2 componentes, uno que se paga dentro de [[Componente HEAD]] y otro para el pegar dentro de [[Componente BODY]]
 
 
 ### TagManager-Head (julio - 2018)
@@ -19,7 +19,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 {%endif%}
 ```
 
-Para insertarlo en `head`
+Para insertarlo en [[Componente HEAD]]
 
 ```html
 {{ 'TagManager-Head' | get_component }}
@@ -41,7 +41,7 @@ no tiene codigo tag manager EJEMPLO = "GTM-WMNXPGP"
 {%endif%}
 ```
 
-Para insertarlo en `body`
+Para insertarlo en [[Componente BODY]]
 
 ```html
 {{ 'TagManager-Body' | get_component }}
