@@ -7,7 +7,8 @@
 * [[Componente de Colección]]
 * [[Componente de Carro]]
 * [[Componente de Formulario]]
-#### Componentes Necesarios
+#### Componentes Básicos
 * [[Componentes SEO  | Componentes SEO ]]
 * [[Componente HEAD]]
 * [[Componente BODY]]
+* [[Componente Formulario]]
