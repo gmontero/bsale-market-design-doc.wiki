@@ -9,7 +9,7 @@
   * [[Sitio (NUEVO) | sitio ]]
   * [[Productos| productos]]
   * [[Paginación| paginación]]
-  * [[Colecciones| colecciones]]
+  * [[Colecciones| Variables de Plantilla Colección]]
   * [[Marca| marca]]
   * [[Search| search]]
   * [[Artículo| artículo]]
