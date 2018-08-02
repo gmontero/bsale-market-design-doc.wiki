@@ -12,7 +12,7 @@ Es la plantilla donde se carga el [[componente formulario | Componente Formulari
       {{ 'head' | get_component }}
    </head>
    <body>
-      {{ 'head' | get_component }}
+      {{ 'body' | get_component }}
       {{ 'Cabecera' | get_component }}
       {{ 'Formulario' | get_component }}
       {{ 'Pie de Página' | get_component }}
