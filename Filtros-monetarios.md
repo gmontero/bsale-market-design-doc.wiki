@@ -1,7 +1,7 @@
 ```
 {{ 1000 | money_filter}}
 ```
-## Resultados
+#### Resultados
 
 Chile
 ```
