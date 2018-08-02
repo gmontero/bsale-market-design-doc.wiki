@@ -14,6 +14,7 @@ Menú
 * [Resta](#resta)
 * [Multiplicación](#multiplicación)
 * [División](#división)
+* [Redondear](#redondear)
 * [Combinación de operaciones](#combinación-de-operaciones)
 * [Combinación de variables](#combinación-de-variables)
 * [Combinación de variables y operaciones](#combinación-de-variables-y-operaciones)
@@ -64,6 +65,16 @@ Menú
 ```js
 //(10000 / 2)=
 5000
+```
+### Redondear
+```js
+//product.final_price = 100,5
+{{ product.final_price | round }}
+
+```
+##### Resultado
+```js
+101
 ```
 
 ### Combinación de operaciones
