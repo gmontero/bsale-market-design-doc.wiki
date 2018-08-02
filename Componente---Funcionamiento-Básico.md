@@ -33,3 +33,8 @@ Un componente puede ser usado dentro de otro componente o directamente dentro de
    </div>
 </div>
 ```
+
+## Ver también 
+
+* [[Tipo de Componentes | Componentes#tipos-de-componentes]]
+* [[Componentes Básicos | Componentes#componentes-básicos]]
