@@ -1,3 +1,5 @@
+<sub><sup>[[Home]] > [[Liquid Bsale]] > [[Filtros | Filtros Bsale Liquid]] > Filtros  de Enlaces</sup></sub>
+
 Los filtros de enlace retornan estructuras `url` según [archivos](#archivos) o [imágenes](#imágenes)
 
 ## Archivos
