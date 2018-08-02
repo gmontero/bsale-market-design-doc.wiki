@@ -1,3 +1,5 @@
+<sub><sup>[[Home]] > [[Liquid Bsale]] > [[Filtros | Filtros Bsale Liquid]] > Filtros Matemáticos</sup></sub>
+
 Son aplicables siempre que la variable retorne un número, por ejemplo:
 ```js
 {{ product.final_price}} 
