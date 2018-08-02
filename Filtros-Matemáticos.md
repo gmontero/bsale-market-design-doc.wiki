@@ -8,13 +8,15 @@ Son aplicables siempre que la variable retorne un número, por ejemplo:
 ```js
 10000
 ```
+
+Menú
 * [Suma](#suma)
 * [Resta](#resta)
 * [Multiplicación](#multiplicación)
 * [División](#división)
-* [Combinación de operaciones](#Combinación de operaciones)
-* [Combinación de variables](#Combinación de variables)
-* [Combinación de variables y operaciones](#Combinación de variables y operaciones)
+* [Combinación de operaciones](#combinación-de-operaciones)
+* [Combinación de variables](#combinación-de-variables)
+* [Combinación de variables y operaciones](#combinación-de-variables-y-operaciones)
 
 ### Suma
 ```js
