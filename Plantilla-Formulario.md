@@ -21,5 +21,5 @@ Es la plantilla donde se carga el [[componente formulario | Componente Formulari
 ```
 
 ## Ver también 
-* [[Plantilla Formulario ok]]
-* [[Plantilla Formulario error]]
+* [[Plantilla Formulario Error]]
+* [[Plantilla Formulario Ok]]
