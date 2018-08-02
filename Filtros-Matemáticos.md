@@ -8,8 +8,15 @@ Son aplicables siempre que la variable retorne un número, por ejemplo:
 ```js
 10000
 ```
+* [Suma](#suma)
+* [Resta](#resta)
+* [Multiplicación](#multiplicación)
+* [División](#división)
+* [Combinación de operaciones](#Combinación de operaciones)
+* [Combinación de variables](#Combinación de variables)
+* [Combinación de variables y operaciones](#Combinación de variables y operaciones)
 
-### 1. Suma
+### Suma
 ```js
 // product.final_price = 10000
 {{ product.final_price | plus: 500}} 
@@ -21,7 +28,7 @@ Son aplicables siempre que la variable retorne un número, por ejemplo:
 10500
 ```
 
-### 2. Resta
+### Resta
 ```js
 // product.final_price = 10000
 {{ product.final_price | minus: 500}}
@@ -33,7 +40,7 @@ Son aplicables siempre que la variable retorne un número, por ejemplo:
 9500
 ```
 
-### 3. Multiplicación
+### Multiplicación
 ```js
 //product.final_price = 10000
 {{ product.final_price | times: 2}} 
@@ -45,7 +52,7 @@ Son aplicables siempre que la variable retorne un número, por ejemplo:
 20000
 ```
 
-### 4. División
+### División
 ```js
 //product.final_price = 10000
 {{ product.final_price | divided_by: 2}}
@@ -57,7 +64,7 @@ Son aplicables siempre que la variable retorne un número, por ejemplo:
 5000
 ```
 
-### 5. Combinación de operaciones
+### Combinación de operaciones
 ```js
 //product.final_price = 10000
 {{ product.final_price | divided_by: 2 | plus: 500}}
@@ -68,7 +75,7 @@ Son aplicables siempre que la variable retorne un número, por ejemplo:
 //(10000 / 2) + 500 =
 5500
 ```
-### 6. Combinación de variables
+### Combinación de variables
 En las operaciones puedes llamar a otras variables 
 ```js
 //product.final_price = 10000
@@ -81,7 +88,7 @@ En las operaciones puedes llamar a otras variables
 20000
 ```
 
-### 7. Combinación de variables y operaciones
+### Combinación de variables y operaciones
 En las operaciones puedes llamar a otras variables 
 ```js
 //product.final_price = 10000
