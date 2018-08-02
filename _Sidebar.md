@@ -4,7 +4,7 @@
   * [[Componentes]]
   * [[Archivos]]
 * [[Estructuras Lógicas]]
-* [[FORMULARIOS| formularios]]
+* [[FORMULARIOS| Componente Formulario]]
 * [[ESTRUCTURAS| estructuras]]
   * [[Sitio (NUEVO) | sitio ]]
   * [[Productos| productos]]
