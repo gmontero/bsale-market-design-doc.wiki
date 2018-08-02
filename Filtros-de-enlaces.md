@@ -1,4 +1,4 @@
-Los filtros de enlace retornan estructuras `url` según [archivos](#Archivos) o [imágenes](#Imágenes)
+Los filtros de enlace retornan estructuras `url` según [archivos](#archivos) o [imágenes](#imágenes)
 
 ## Archivos
 si tienes un archivo llamado "estilos.css" dentro de los [[archivos]] de tu e-commerce debes usar el siguiente filtro
