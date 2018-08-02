@@ -80,5 +80,5 @@ Debe crear un componente nuevo con `filtro a usar: get_component` dentro de este
 
 ## Implementación Componente Menú
 ```
-{{ 'Nombre del Menú' | get_menu: 'Componente del menu' }}
+{{ 'Nombre del Menú' | get_menu: 'Nombre del Componente del menú' }}
 ```
