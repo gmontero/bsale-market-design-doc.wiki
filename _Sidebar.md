@@ -1,4 +1,8 @@
 * [[HOME]]
+  * [[Liquid Bsale]]
+  * [[Plantillas]]
+  * [[Componentes]]
+  * [[Archivos]]
 * [[Estructuras Lógicas]]
 * [[FORMULARIOS| formularios]]
 * [[ESTRUCTURAS| estructuras]]
