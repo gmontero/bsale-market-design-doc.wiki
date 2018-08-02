@@ -9,7 +9,7 @@ Dentro del componente **head** debes llamar a los siguientes componentes
 ```
 
 Donde poner el componente **head** dentro de una [[Plantilla | Plantillas]]
-```
+```html
 <!DOCTYPE html>
 <html lang="es">
    <head>
