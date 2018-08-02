@@ -1,13 +1,13 @@
 ```
 {{ 1000 | money_filter}}
 ```
-Resultados
+## Resultados
 
 Chile
 ```
  $1.000
 ```
-Peru
+Perú
 ```
  S/ 1.000
 ```
