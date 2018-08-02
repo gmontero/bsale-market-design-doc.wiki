@@ -1,4 +1,4 @@
-Bienvenido a la wiki  para sitios Bsale. 
+Bienvenido a la wiki  para **e-commerce Bsale**. 
 En Bsale todos los sitios se estructuran en base a los 4 conceptos descritos a continuación:  
 
 ## Liquid 
