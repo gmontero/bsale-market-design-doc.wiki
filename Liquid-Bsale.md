@@ -1,3 +1,4 @@
+<sub><sup>[[Home]] > Liquid Bsale</sup></sub>
 ## Variables
 ```js
 //title = hola mundo
