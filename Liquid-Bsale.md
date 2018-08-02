@@ -24,7 +24,7 @@ Resultado
 ```
 JUAN
 ```
-Para más información revisa [[Filtros]]
+Para más información revisa [[Filtros | Filtros Bsale Liquid]]
 
 ## Lógica 
 
