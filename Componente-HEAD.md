@@ -1,4 +1,4 @@
-Es un componente básico que debe ir dentro de la etiqueta `<head>`, dentro de el debe llamar a las "[[Google Tag Manager]]", "[[Metadata]]", "[[script js]]" y "[[estilos css]]"
+Es un componente básico que debe ir dentro de la etiqueta `<head>`, dentro de el debe llamar a las "[[TagManager-Head | Google Tag Manager]]", "[[Metadata]]", "[[script js]]" y "[[estilos css]]"
 
 Dentro del componente **head** debes llamar a los siguientes componentes
 ```
