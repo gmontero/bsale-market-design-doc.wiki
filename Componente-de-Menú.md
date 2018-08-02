@@ -1,3 +1,5 @@
+<sub><sup>[[Home]] > [[Componentes]] > Menú </sup></sub>
+
 Este componente depende de los Menús de navegación que son configurados en `Tienda en Linea > Navegación` para más información [clic aquí](https://bsalehelp.zendesk.com/hc/es/articles/360004530854-CONFIGURACI%C3%93N-NAVEGACI%C3%93N)
 
 ## Definir Componente Menú
@@ -8,16 +10,16 @@ Debe crear un componente nuevo con `filtro a usar: get_component` dentro de este
 * Pantalones
 #### Estructura Básica
 ```js
-{% for link in menu %}
-   {{link.ml_name}}
-   {{link.ml_link}}
+{% for item in menu %}
+   {{item.ml_name}}
+   {{item.ml_link}}
 {% endfor %}
 ```
 #### Estructura en html
 ```html
 <ul>
-   {% for link in menu %}
-      <li><a href="{{link.ml_link}}">{{link.ml_name}}</a></li> 
+   {% for item in menu %}
+      <li><a href="{{item.ml_link}}">{{item.ml_name}}</a></li> 
    {% endfor %}
 </ul>
 ```
@@ -25,8 +27,12 @@ Debe crear un componente nuevo con `filtro a usar: get_component` dentro de este
 #### Resultado
 ```html
 <ul>
-      <li><a href="/collection/camisetas">Camisetas</a></li>
-      <li><a href="/collection/Pantalones">Pantalones</a></li> 
+    <li>
+        <a href="/collection/camisetas">Camisetas</a>
+    </li>
+    <li>
+        <a href="/collection/Pantalones">Pantalones</a>
+    </li> 
 </ul>
 ```
 
