@@ -1,4 +1,4 @@
-<sub><sup>[[Home]] > [[Liquid Bsale]] > [[Filtros | Filtros Bsale Liquid]] > Filtros Matemáticos</sup></sub>
+<sub><sup>[[Home]] > [[Liquid Bsale]] > [[Filtros | Filtros Bsale Liquid]] > Filtros de Stock</sup></sub>
 
 Dentro de las plantillas de `Colección`, `Marca`,`Búsqueda` y `Producto` es posible obtener el stock de un producto. Para esto es necesario emplear un filtro get_stock
 
