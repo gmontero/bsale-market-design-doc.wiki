@@ -1,10 +1,6 @@
 <sub><sup>[[Home]] > [[Liquid Bsale]] > [[Variables | Variables#tipos-de-variables-en-bsale]] > Productos </sup></sub>
 
-Cada producto tiene una página particular dentro del sitio que puedes encontrar como:
-
-```
-www.tusitio.cl/product/[nombre producto]
-```
+Cada producto tiene una página particular dentro del sitio que puedes encontrar en la url `www.tusitio.cl/product/[nombre producto]` esta se genera en base a la [[Plantilla de Producto | Plantilla Producto]]
 
 ## Información del Producto
 | Código | Descripción |
