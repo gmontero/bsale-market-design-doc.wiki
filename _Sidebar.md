@@ -7,7 +7,7 @@
 * [[FORMULARIOS| Componente Formulario]]
 * [[ESTRUCTURAS| estructuras]]
   * [[Sitio (NUEVO) | sitio ]]
-  * [[Productos| productos]]
+  * [[Productos| Variables para Productos]]
   * [[Paginación| paginación]]
   * [[Colecciones| Variables de Plantilla Colección]]
   * [[Marca| marca]]
