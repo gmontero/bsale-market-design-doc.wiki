@@ -1,7 +1,7 @@
 * [[Bsale wiki | Home]]
   * [[Liquid Bsale]]
   * [[Plantillas]]
-  * [[Componentes]]
+  * [[Componentes | Componente]]
   * [[Archivos]]
 * [[Estructuras Lógicas]]
 * [[FORMULARIOS| Componente Formulario]]
