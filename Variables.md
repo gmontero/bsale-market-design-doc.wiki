@@ -24,3 +24,4 @@ Resultado
 ```js
 10
 ```
+* [[Lista de Variables]]
