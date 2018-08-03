@@ -54,11 +54,11 @@ Un producto puede tener más de una sola descripción general como por ejemplo l
 
 | Código | Descripción |
 | --------------------- | ------------------- |
-| `{{descripcion.descriptionName}}`` | es el **nombre de la descripción**|
-| `{{descripcion.id}}` | Corresponde al **id de la descripción**|
-| `{{descripcion.html}}` | es el **contenido de la descripción**|
-| `{{descripcion.order}}` | Corresponde al **orden de la descripción en la base de datos**|
-| `{{descripcion.default}}` | Define si corresponde a la descripción predeterminada**|
+| `{{descripcion.descriptionName}}` | Es el nombre de la descripción|
+| `{{descripcion.id}}` | Corresponde al id de la descripción|
+| `{{descripcion.html}}` | Es el contenido de la descripción|
+| `{{descripcion.order}}` | Corresponde al **orden de la descripción en la base de datos|
+| `{{descripcion.default}}` | Define si corresponde a la descripción predeterminada|
 
 
 ## Variant:
@@ -105,13 +105,16 @@ Para imprimir las variantes dentro de la página producto debo usar en arreglo {
 |   | `{{variante.shipping.lenght}}` | Largo de la caja del producto|
 |  | `{{variante.shipping.deph}}` | Profundidad de la caja del producto |
 
-
-
-
-***
-
 ## Stock:
-Una forma de obtener el stock de cada variante es emplear el filtro `get_stock_variant`  [[ver link | Filtros-de-stock]], si por el contrario necesitas información más detalla del stock como las tiendas en las que esta puedes utilizar la siguiente estructura. 
+Una forma de obtener el stock de cada variante es emplear el filtro `get_stock_variant`  [[ver link | Filtros-de-stock]]
+```css
+/* variante 1 = 20, variante 2 = 7 */
+{% for v on variant %}
+   {% assign variant_stock = v.id | get_stock_variant %}
+   {{stock_variant}}
+{% endfor %}
+```
+Si por el contrario necesitas información más detalla del stock como las tiendas en las que esta puedes utilizar la siguiente estructura. 
 
 ```css
 {% for variante in variant %}
@@ -155,13 +158,10 @@ Donde:
 
 | Variable Antiguo | Codigo | Descripción |
 | ---------------- | -------------- | ----------- |
-| {{image.id_imagen}} | {{image.id}} | Corresponde al ID de la imagen.|
-| {{image.imagen_leyenda}} | {{image.legendImage}} | Nombre de la variable asociada a la imagen |
-| {{image.imagen_url}} | {{image.href}} | Corresponde a la URL de la imagen.|
+| `{{image.id_imagen}}` | `{{image.id}}` | Corresponde al ID de la imagen.|
+| `{{image.imagen_leyenda}}` | `{{image.legendImage}}` | Nombre de la variable asociada a la imagen |
+| `{{image.imagen_url}}` | `{{image.href}}` | Corresponde a la URL de la imagen.|
 
-
-
-***
 
 ## Accessories:
 Corresponde a un grupo/arreglo de accesorios de un producto.
