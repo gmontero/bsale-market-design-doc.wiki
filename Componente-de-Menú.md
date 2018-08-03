@@ -4,9 +4,9 @@ Este componente depende de los Menús de navegación que son configurados en
 
  `Tienda en Linea > Navegación` para más información [clic aquí](https://bsalehelp.zendesk.com/hc/es/articles/360004530854-CONFIGURACI%C3%93N-NAVEGACI%C3%93N)
 
-* [Definir Componente Menú](definir-componente-menú)
-* [Menú de más de un nivel](menú-de-más-de-un-nivel)
-* [Implementación Componente Menú](implementación-componente-menú)
+* [Definir Componente Menú](#definir-componente-menú)
+* [Menú de más de un nivel](#menú-de-más-de-un-nivel)
+* [Implementación Componente Menú](#implementación-componente-menú)
 
 ## Definir Componente Menú
 Debe crear un componente nuevo con `filtro a usar: get_component` dentro de este componente debe utilizar la siguiente estructura
