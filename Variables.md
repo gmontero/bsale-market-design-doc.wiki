@@ -67,7 +67,7 @@ Resultado
 
 ## Tipos de variables en Bsale
 * [[Sitio]]
-* [[Productos]]
+* [[Productos | Variables para Productos]]
 * [[Colecciones]]
 * [[Articulo]]
 * [[Carro]]
