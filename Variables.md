@@ -1,5 +1,5 @@
 * [Inserción de Variables](Variables#inserción-de-variables)
-* [Definir una nueva Variable](Variables#Definir-una-nueva-Variable)
+* [Definir una nueva Variable](Variables#definir-una-nueva-Variable)
 * [Capturar una nueva Variable](Variables#capturar-una-nueva-variable)
 * [Tipos de variables en Bsale](Variables#tipos-de-variables-en-bsale)
 
@@ -63,10 +63,10 @@ Resultado
 
 ```
 
-## Tipos de variable en Bsale
-[[Sitio]]
-[[Productos]]
-[[Colecciones]]
-[[Articulo]]
-[[Carro]]
-[[Formulario]]
+## Tipos de variables en Bsale
+* [[Sitio]]
+* [[Productos]]
+* [[Colecciones]]
+* [[Articulo]]
+* [[Carro]]
+* [[Formulario]]
