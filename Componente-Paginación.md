@@ -1,3 +1,5 @@
+<sub><sup>[[Home]] > [[Componente]] > Componente paginación </sup></sub>
+
 Se puede utilizar en las colecciones, búsquedas, marcas, blog
 
 Para el **filtro utilizado** se utiliza:
@@ -41,7 +43,7 @@ Para el **filtro utilizado** se utiliza:
       <span class="actual">2</span>
    </li>
    <li>
-      <a href"...">3</a>
+      <a href="...">3</a>
    </li>
    <li>
       <a class="pagination next" href="...">Siguiente</a>
