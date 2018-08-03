@@ -90,11 +90,10 @@ Para implementar el menú en cualquier componente o plantilla debes llamar de la
 ```
 {{ 'Nombre del Menú' | get_menu: 'Nombre del Componente del menú' }}
 ```
-
-Una buena practica es nombrar al menú con el mismo nombre del componente que lo va a utilizar de esta forma puedes tener un **Menú Cabecera** que se cargue en el componente **Menú Cabecera** 
+Ejemplo: 
 
 ```
-{{ 'Menú Cabecera' | get_menu: 'Menú Cabecera' }}
+{{ 'Menú Cabecera' | get_menu: 'Cabecera - Menu' }}
 ```
 
 ## Ver tambien
