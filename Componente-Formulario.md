@@ -1,4 +1,4 @@
-<sub><sup>[[Home]] > [[Componentes]] > Formulario </sup></sub>
+<sub><sup>[[Home]] > [[Componente]] > Formulario </sup></sub>
 
 ## Inserción de formularios
 
