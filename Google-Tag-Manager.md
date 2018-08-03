@@ -1,4 +1,4 @@
-<sub><sup>[[Home]] > [[Componentes]] > [[Componentes SEO]] > Google Tag Manager</sup></sub>
+<sub><sup>[[Home]] > [[Componente]] > [[Componentes SEO]] > Google Tag Manager</sup></sub>
 
 Se deben crear 2 componentes, uno que se paga dentro de [[Componente HEAD]] y otro para el pegar dentro de [[Componente BODY]]
 
