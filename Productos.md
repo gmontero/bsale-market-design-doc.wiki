@@ -91,14 +91,14 @@ Para imprimir las variantes dentro de la página producto debo usar en arreglo {
 ```
  Código Antiguo | Código | Descripción |
 | -------------- | --------------------- | ------------------- |
-| `{{variante.descripcion_variante}}` | `{{variante.title}}` | Nombre de la variante |
-|   `{{variante.valor_variante}}` | `{{variante.price}}` | `número` Precio de la variante |
-|  `{{variante.id_variante_producto}}` |  `{{variante.id}}` | `número` id de la variante |
-|  `{{variante.discount_name}}` |  `{{variant.discount.name}}` | Nombre del Descuento |
-|  `{{variante.discount_rate}}` |  `{{variant.discount.percent}}` | `número` Porcentaje de Descuento |
-|   `{{variante.discount_cant}}` | `{{variant.discount.minimumQuantity}}` | Cantidad Mínima de productos para que se aplique el descuento |
-|     `{{variante.final_price}}` |  `{{variante.finalPrice}}` | `numero`Precio con Descuento |
-|     `{{variante.permite_decimal}}` |  `{{variante.hasDecimal}}` |  |
+| <sup>`{{variante.descripcion_variante}}`</sup> | `{{variante.title}}` | Nombre de la variante |
+| <sup>`{{variante.valor_variante}}`</sup> | `{{variante.price}}` | `número` Precio de la variante |
+| <sup>`{{variante.id_variante_producto}}`</sup> |  `{{variante.id}}` | `número` id de la variante |
+| <sup>`{{variante.discount_name}}`</sup> |  `{{variant.discount.name}}` | Nombre del Descuento |
+| <sup>`{{variante.discount_rate}}`</sup> |  `{{variant.discount.percent}}` | `número` Porcentaje de Descuento |
+| <sup>`{{variante.discount_cant}}`</sup> | `{{variant.discount.minimumQuantity}}` | Cantidad Mínima de productos para que se aplique el descuento |
+| <sup>`{{variante.final_price}}`</sup> |  `{{variante.finalPrice}}` | `numero`Precio con Descuento |
+| <sup>`{{variante.permite_decimal}}`</sup> |  `{{variante.hasDecimal}}` |  |
 |      | `{{variante.sku}}` | Sku de la variante |
 |     | `{{variante.unlimitedStock}}` | `boolean`  |
 |     | `{{variante.allowNegativeStock}}` | `boolean` |
