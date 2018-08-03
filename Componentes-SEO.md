@@ -1,4 +1,4 @@
-<sub><sup>[[Home]] > [[Componentes]] > Componentes SEO </sup></sub>
+<sub><sup>[[Home]] > [[Componente]] > Componentes SEO </sup></sub>
 
 * [[Google Tag Manager]]
 * [[Schema | schema]]
