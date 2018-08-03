@@ -1,4 +1,4 @@
-* [[Inicio | Bsale wiki]]
+* [[Bsale wiki | Home]]
   * [[Liquid Bsale]]
   * [[Plantillas]]
   * [[Componentes]]
