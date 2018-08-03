@@ -1,10 +1,9 @@
 <sub><sup>[[Home]] > [[Componentes]] > [[Componentes SEO]] > Schema</sup></sub>
 
-```liquid
+Este componente permite que google pueda gestionar la información de tu sitio web, debe ir dentro del [[Componente Body]] 
 
-{%comment%}
-    <!--metadata para todas las paginas, debe agregarse en el footer     -->
-{%endcomment%}
+
+```html
 {% capture collection_description %} {{title}}: {%for product in collection%}{{product.tg_display_name}}{% if forloop.last%}.{%else%}, {%endif%}{%endfor%}{%endcapture%}
 
 <script type="application/ld+json">
