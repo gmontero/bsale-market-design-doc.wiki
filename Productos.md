@@ -88,37 +88,37 @@ Para imprimir las variantes dentro de la página producto debo usar en arreglo {
 ```
  Código Antiguo | Código | Descripción |
 | -------------- | --------------------- | ------------------- |
-| <sup>`{{variante.descripcion_variante}}`</sup> | `{{variante.title}}` | Nombre de la variante |
-| <sup>`{{variante.valor_variante}}`</sup> | `{{variante.price}}` | `número` Precio de la variante |
-| <sup>`{{variante.id_variante_producto}}`</sup> |  `{{variante.id}}` | `número` id de la variante |
-| <sup>`{{variante.discount_name}}`</sup> |  `{{variant.discount.name}}` | Nombre del Descuento |
-| <sup>`{{variante.discount_rate}}`</sup> |  `{{variant.discount.percent}}` | `número` Porcentaje de Descuento |
-| <sup>`{{variante.discount_cant}}`</sup> | `{{variant.discount.minimumQuantity}}` | Cantidad Mínima de productos para que se aplique el descuento |
-| <sup>`{{variante.final_price}}`</sup> |  `{{variante.finalPrice}}` | `numero`Precio con Descuento |
-| <sup>`{{variante.permite_decimal}}`</sup> |  `{{variante.hasDecimal}}` |  |
-|      | `{{variante.sku}}` | Sku de la variante |
-|     | `{{variante.unlimitedStock}}` | `boolean`  |
-|     | `{{variante.allowNegativeStock}}` | `boolean` |
-|     | `{{variante.taxes}}` | Impuestos totales aplicados a un producto |
-|   | `{{variante.shipping.weight}}` | Peso del producto|
-|   | `{{variante.shipping.width}}` | Ancho de la caja producto|
-|   | `{{variante.shipping.lenght}}` | Largo de la caja del producto|
-|  | `{{variante.shipping.deph}}` | Profundidad de la caja del producto |
+| <sup>`{{var.descripcion_variante}}`</sup> | `{{var.title}}` | Nombre de la variante |
+| <sup>`{{var.valor_variante}}`</sup> | `{{var.price}}` | `número` Precio de la variante |
+| <sup>`{{var.id_variante_producto}}`</sup> |  `{{var.id}}` | `número` id de la variante |
+| <sup>`{{var.discount_name}}`</sup> |  `{{var.discount.name}}` | Nombre del Descuento |
+| <sup>`{{var.discount_rate}}`</sup> |  `{{var.discount.percent}}` | `número` Porcentaje de Descuento |
+| <sup>`{{var.discount_cant}}`</sup> | `{{var.discount.minimumQuantity}}` | Cantidad Mínima de productos para que se aplique el descuento |
+| <sup>`{{var.final_price}}`</sup> |  `{{var.finalPrice}}` | `numero`Precio con Descuento |
+| <sup>`{{var.permite_decimal}}`</sup> |  `{{var.hasDecimal}}` |  |
+|      | `{{var.sku}}` | Sku de la variante |
+|     | `{{var.unlimitedStock}}` | `boolean`  |
+|     | `{{var.allowNegativeStock}}` | `boolean` |
+|     | `{{var.taxes}}` | Impuestos totales aplicados a un producto |
+|   | `{{var.shipping.weight}}` | Peso del producto|
+|   | `{{var.shipping.width}}` | Ancho de la caja producto|
+|   | `{{var.shipping.lenght}}` | Largo de la caja del producto|
+|  | `{{var.shipping.deph}}` | Profundidad de la caja del producto |
 
-## Stock:
+### Stock de la Variante:
 Una forma de obtener el stock de cada variante es emplear el filtro `get_stock_variant`  [[ver link | Filtros-de-stock]]
 ```css
 /* variante 1 = 20, variante 2 = 7 */
-{% for v on variant %}
-   {% assign variant_stock = v.id | get_stock_variant %}
+{% for var on variant %}
+   {% assign variant_stock = var.id | get_stock_variant %}
    {{stock_variant}}
 {% endfor %}
 ```
 Si por el contrario necesitas información más detalla del stock como las tiendas en las que esta puedes utilizar la siguiente estructura. 
 
 ```css
-{% for variante in variant %}
-   {% for st in variante.stock %}
+{% for var in variant %}
+   {% for st in var.stock %}
       {{st.officeId}}
       {{st.office}}
       {{st.quantity}}
@@ -161,6 +161,7 @@ Donde:
 | `{{image.id_imagen}}` | `{{image.id}}` | Corresponde al ID de la imagen.|
 | `{{image.imagen_leyenda}}` | `{{image.legendImage}}` | Nombre de la variable asociada a la imagen |
 | `{{image.imagen_url}}` | `{{image.href}}` | Corresponde a la URL de la imagen.|
+||{{image.state}}||
 
 
 ## Accessories:
