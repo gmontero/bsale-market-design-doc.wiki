@@ -89,24 +89,24 @@ Para imprimir las variantes dentro de la página producto debo usar en arreglo {
    {{variante.shipping.deph}}
 {% endfor %}
 ```
-|  Tipo   | Código Antiguo | Código | Descripción |
-| --- | -------------- | --------------------- | ------------------- |
-|   | `{{variante.descripcion_variante}}` | `{{variante.title}}` | Nombre de la variante |
-|   | `{{variante.valor_variante}}` | `{{variante.price}}` | `número` Precio de la variante |
-|   | `{{variante.id_variante_producto}}` |  `{{variante.id}}` | `número` id de la variante |
-| Descuento  | `{{variante.discount_name}}` |  `{{variant.discount.name}}` | Nombre del Descuento |
-| Descuento | `{{variante.discount_rate}}` |  `{{variant.discount.percent}}` | `número` Porcentaje de Descuento |
-|  Descuento | `{{variante.discount_cant}}` | `{{variant.discount.minimumQuantity}}` | Cantidad Mínima de productos para que se aplique el descuento |
-|    | `{{variante.final_price}}` |  `{{variante.finalPrice}}` | `numero`Precio con Descuento |
-|    | `{{variante.permite_decimal}}` |  `{{variante.hasDecimal}}` |  |
-|    |  | `{{variante.sku}}` | Sku de la variante |
-|   |  | `{{variante.unlimitedStock}}` | `boolean`  |
-|   |  | `{{variante.allowNegativeStock}}` | `boolean` |
-|   |  | `{{variante.taxes}}` | Impuestos totales aplicados a un producto |
-| Shipping  |  | `{{variante.shipping.weight}}` | Peso del producto|
-| Shipping  |  | `{{variante.shipping.width}}` | Ancho de la caja producto|
-| Shipping  |  | `{{variante.shipping.lenght}}` | Largo de la caja del producto|
-| Shipping  |  | `{{variante.shipping.deph}}` | Profundidad de la caja del producto |
+ Código Antiguo | Código | Descripción |
+| -------------- | --------------------- | ------------------- |
+| `{{variante.descripcion_variante}}` | `{{variante.title}}` | Nombre de la variante |
+|   `{{variante.valor_variante}}` | `{{variante.price}}` | `número` Precio de la variante |
+|  `{{variante.id_variante_producto}}` |  `{{variante.id}}` | `número` id de la variante |
+|  `{{variante.discount_name}}` |  `{{variant.discount.name}}` | Nombre del Descuento |
+|  `{{variante.discount_rate}}` |  `{{variant.discount.percent}}` | `número` Porcentaje de Descuento |
+|   `{{variante.discount_cant}}` | `{{variant.discount.minimumQuantity}}` | Cantidad Mínima de productos para que se aplique el descuento |
+|     `{{variante.final_price}}` |  `{{variante.finalPrice}}` | `numero`Precio con Descuento |
+|     `{{variante.permite_decimal}}` |  `{{variante.hasDecimal}}` |  |
+|      | `{{variante.sku}}` | Sku de la variante |
+|     | `{{variante.unlimitedStock}}` | `boolean`  |
+|     | `{{variante.allowNegativeStock}}` | `boolean` |
+|     | `{{variante.taxes}}` | Impuestos totales aplicados a un producto |
+|   | `{{variante.shipping.weight}}` | Peso del producto|
+|   | `{{variante.shipping.width}}` | Ancho de la caja producto|
+|   | `{{variante.shipping.lenght}}` | Largo de la caja del producto|
+|  | `{{variante.shipping.deph}}` | Profundidad de la caja del producto |
 
 
 
