@@ -9,6 +9,8 @@
 * [[Componente de Formulario]]
 #### Componentes Básicos
 * [[Componentes SEO  | Componentes SEO ]]
-* [[Componente HEAD]]
-* [[Componente BODY]]
-* [[Componente Formulario]]
+* [[Head | Componente HEAD]]
+* [[Body | Componente BODY]]
+* [[Cabecera | Componente Cabecera]]
+* [[Formulario | Componente Formulario]]
+* [[Pie de página | Componente Pie de Página]]
