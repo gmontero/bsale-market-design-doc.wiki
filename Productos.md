@@ -41,8 +41,7 @@ www.tusitio.cl/product/[nombre producto]
 Un producto puede tener más de una sola descripción general como por ejemplo la ficha técnica para traer esta información a pantalla es necesario realizar un arreglo ``{%for%}`` 
 
 **Se utiliza:**
-```
-
+```css
 {% for descripcion in product.descriptions%}
      {{descripcion.descriptionName}}
      {{descripcion.id}}
@@ -53,15 +52,13 @@ Un producto puede tener más de una sola descripción general como por ejemplo l
 
 ```
 
-**Donde:**
-
-* {{descripcion.descriptionName}}: es el **nombre de la descripción**.
-* {{descripcion.id}}: Corresponde al **id de la descripción**.
-* {{descripcion.html}}: es el **contenido de la descripción**.
-* {{descripcion.order}}: Corresponde al **orden de la descripción en la base de datos**.
-* {{descripcion.default}}: **define si corresponde a la descripción predeterminada**.
-
-
+| Código | Descripción |
+| --------------------- | ------------------- |
+| `{{descripcion.descriptionName}}`` | es el **nombre de la descripción**|
+| `{{descripcion.id}}` | Corresponde al **id de la descripción**|
+| `{{descripcion.html}}` | es el **contenido de la descripción**|
+| `{{descripcion.order}}` | Corresponde al **orden de la descripción en la base de datos**|
+| `{{descripcion.default}}` | Define si corresponde a la descripción predeterminada**|
 
 
 ## Variant:
@@ -69,7 +66,7 @@ Los Productos se pueden separar en variantes por ejemplo un vendo unos zapatos y
 Para imprimir las variantes dentro de la página producto debo usar en arreglo {%for%}
 
 **Se utiliza:**
-```js
+```css
 {% for variante in variant %}
    {{variante.title}}
    {{variante.price}}
@@ -114,17 +111,29 @@ Para imprimir las variantes dentro de la página producto debo usar en arreglo {
 ***
 
 ## Stock:
-Corresponde a la cantidad de productos disponibles para la venta.
+Una forma de obtener el stock de cada variante es emplear el filtro `get_stock_variant`  [[ver link | Filtros-de-stock]], si por el contrario necesitas información más detalla del stock como las tiendas en las que esta puedes utilizar la siguiente estructura. 
 
-Se utiliza:
+```css
+{% for variante in variant %}
+   {% for st in variante.stock %}
+      {{st.officeId}}
+      {{st.office}}
+      {{st.quantity}}
+      {{st.quantityReserved}}
+      {{st.quantityAvilibrable}}
+   {% endfor %}
+{% endfor %}
+
 ```
+| Código | Descripción |
+| --------------------- | ------------------- |
+| `{{st.officeId}}` | ID de la Sucursal |
+| `{{st.office}}` | Nombre de la Sucursal |
+| `{{st.quantity}}` | Stock en la Sucursal |
+| `{{st.quantityReserved}}` | Stock reservados, en carros pero no comprados |
+| `{{st.quantityAvilibrable}}` | Stock habiliados |
 
-{{stock}}
 
-```
-
-
-***
 
 
 ## Imágenes:
@@ -133,7 +142,7 @@ Corresponde a un grupo/arreglo de imágenes del producto.
 Se utiliza:
 
 antiguo modelo
-```
+```css
 {% for image in product.images%}
         {{image.id_imagen}}
 	{{image.imagen_leyenda}}
