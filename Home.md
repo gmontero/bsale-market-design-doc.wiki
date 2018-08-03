@@ -26,7 +26,7 @@ Para más información [[Plantillas]]
 
 Los componentes son estructuras `html` que construyen las diferentes partes de una plantilla. Por ejemplo la **Cabecera** o **Pie de Página** que deben ir en la mayoría de las plantillas.
 
-Para más información ver [[ Componentes ]]
+Para más información ver [[ Componente ]]
 
 ## Archivos
 
