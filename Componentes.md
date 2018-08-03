@@ -6,7 +6,6 @@
 * [[Componente de Menú]]
 * [[Componente de Colección]]
 * [[Componente de Carro]]
-* [[Componente de Formulario | Componente Formulario]]
 #### Componentes Básicos
 * [[Componentes SEO  | Componentes SEO ]]
 * [[Head | Componente HEAD]]
