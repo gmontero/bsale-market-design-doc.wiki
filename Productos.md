@@ -4,39 +4,32 @@ Cada producto tiene una página particular dentro del sitio que puedes encontrar
 www.tusitio.cl/product/[nombre producto]
 ```
 
-## Variables Liquid 
+## Información del Producto
+| Código | Descripción |
+| --------------------- | ------------------- |
+| `{{ product.title }}` | Nombre del Producto |
+| `{{ product.description }}` | Descripción general del producto |
+| `{{ product.link }}` | url del producto `/product/[nombre-producto]` |
+| `{{ product.id }}` | ID del producto dentro de tu ecommerce |
+| `{{ product.productId }}` | ID del producto dentro de **Bsale**  |
+| `{{ product.notice }}` | Texto a destacar |
+| `{{ product.defaultImage }}` | url de la Imagen por defecto |
+| `{{ product.videoUrl }}` | link del video de uso del producto |
+| `{{ product.hasDecimal }}` | Cantidad de Decimales que utiliza |
 
-<table>
-    <tr>
-        <td>{{ product.title }} </td>
-        <td>Nombre del Producto</td>
-    </tr>
-    <tr><td>{{ product.id }} </td><td>ID del producto dentro de tu ecommerce</td></tr>
-    <tr><td>{{ product.productId }} </td><td>ID del producto dentro de *Bsale*</td></tr>
-    <tr><td>{{ product.notice }} </td><td>Texto a destacar </td></tr>
-    <tr><td>{{ product.defaultImage }}</td><td>url de la Imagen por defecto</td></tr>
-    <tr><td>{{ product.priceList }} </td><td>ID de la lista de precio</td></tr>
-    <tr><td>{{ product.link }}</td><td>url del producto (/product/[nombre-producto])</td></tr>
-    <tr><td>{{ product.videoUrl }}</td><td>link del video de uso del producto</td></tr>
-    <tr><td>{{ product.description }}</td><td>Descripción general del producto</td></tr>
-    <tr><td>{{ product.hasDecimal }}</td><td>Cantidad de Decimales que utiliza</td></tr>
-</table>
-
-### Descuentos
-
-<table>
-    <tr><td>{{product.discountRate}}</td><td>Porcentaje de ***Descuento***</td></tr>
-<tr><td>{{product.discountName}}</td><td>Nombre del ***Descuento***</td></tr>
-<tr><td>{{product.discountCant}}</td><td>Unidades desde las cuales se aplica el descuento ***Descuento*** ej: desde 2 productos</td></tr>
-</table>
-
+### Descuento
+| Código | Descripción |
+| --------------------- | ------------------- |
+| `{{product.discountRate}}` | Porcentaje de **Descuento** |
+| `{{product.discountName}}` | Nombre del **Descuento** |
+| `{{product.discountCant}}` | Número de unidades sobre las que se aplica el descuento **Descuento** ej: desde 2 productos |
 ### Precio
+| Código | Descripción |
+| --------------------- | ------------------- |
+| `{{ product.priceList }}` | ID de la lista de precio |
+| `{{product.variantPrice}}` | Precio del producto sin descuentos |
+| `{{product.final_price}}` | Precio final del producto aplicando descuentos |
 
-<table>
-<tr><td>{{product.finalPrice}}</td><td>Precio final del producto aplicando descuentos</td></tr>
-</table>
-
-***
 
 ## Otras Descripciones:
 Un producto puede tener más de una sola descripción general como por ejemplo la ficha técnica para traer esta información a pantalla es necesario realizar un arreglo ``{%for%}`` 
