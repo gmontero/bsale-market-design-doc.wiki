@@ -143,16 +143,7 @@ Se utiliza:
 
 antiguo modelo
 ```css
-{% for image in product.images%}
-        {{image.id_imagen}}
-	{{image.imagen_leyenda}}
-	{{image.imagen_url}}
-{%endfor%}
-```
-
-antiguo modelo
-```
-{% for image in product.images%}
+{% for image in product.images %}
         {{image.id}}
 	{{image.LegendImage}}
 	{{image.href}}
@@ -162,12 +153,11 @@ antiguo modelo
 
 Donde:
 
-| Variable Antigua | Variable Nueva | Descripción |
+| Variable Antiguo | Codigo | Descripción |
 | ---------------- | -------------- | ----------- |
-| {{image.id}} | {{image.id_imagen}} | Corresponde al ID de la imagen.|
-| {{image.imagen_leyenda}} | {{image.legendImage}} | Nombre de la variable asociada a la imagen|
+| {{image.id_imagen}} | {{image.id}} | Corresponde al ID de la imagen.|
+| {{image.imagen_leyenda}} | {{image.legendImage}} | Nombre de la variable asociada a la imagen |
 | {{image.imagen_url}} | {{image.href}} | Corresponde a la URL de la imagen.|
-||{{image.state}}| test |
 
 
 
