@@ -1,4 +1,4 @@
-<sub><sup>[[Home]] > [[Componentes]] > Componente BODY </sup></sub>
+<sub><sup>[[Home]] > [[Componente]] > Componente BODY </sup></sub>
 
 Es un componente básico que debe ir dentro de la etiqueta `<head>`, dentro de él debe poner los componentes "[[TagManager-Body | Google Tag Manager]]" y "[[Schema]]".
 
