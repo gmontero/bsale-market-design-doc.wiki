@@ -1,6 +1,6 @@
 <sub><sup>[[Home]] > [[Componente]] > Componente Cabecera </sup></sub>
 
-La Cabecera o Header de la parte superior de tu e-commerce, por lo general en ella encuentras el logo de tu e-commerce, el [[menú | componente de menú]] de navegación principal del sitio y el [[carro de compras | Plantilla Carro]]. 
+La Cabecera o Header de la parte superior de tu e-commerce, por lo general en ella encuentras el logo de tu e-commerce, el [[menú | componente de menú]] de navegación principal del sitio, [[Buscador | componente buscador ]] y el [[carro de compras | Plantilla Carro]]. 
 
 ## Estructura Básica
 ```html
