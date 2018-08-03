@@ -13,4 +13,5 @@
 * [[Cabecera | Componente Cabecera]]
 * [[Formulario | Componente Formulario]]
 * [[Paginación | Componente Paginación]]
+* [[Buscador | Componente Buscador]]
 * [[Pie de página | Componente Pie de Página]]
