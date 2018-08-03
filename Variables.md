@@ -1,3 +1,5 @@
+<sub><sup>[[Home]] > [[Liquid Bsale]] > Variables </sup></sub>
+
 * [Inserción de Variables](Variables#inserción-de-variables)
 * [Definir una nueva Variable](Variables#definir-una-nueva-Variable)
 * [Capturar una nueva Variable](Variables#capturar-una-nueva-variable)
