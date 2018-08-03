@@ -1,3 +1,9 @@
+* [Inserción de Variables](Variables#inserción-de-variables)
+* [Definir una nueva Variable](Variables#Definir-una-nueva-Variable)
+* [Capturar una nueva Variable](Variables#capturar-una-nueva-variable)
+* [Tipos de variables en Bsale](Variables#tipos-de-variables-en-bsale)
+
+
 ## Inserción de variables
 ```js
 //title = hola mundo
