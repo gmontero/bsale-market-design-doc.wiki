@@ -12,4 +12,5 @@
 * [[Body | Componente BODY]]
 * [[Cabecera | Componente Cabecera]]
 * [[Formulario | Componente Formulario]]
+* [[Paginación | Componente Paginación]]
 * [[Pie de página | Componente Pie de Página]]
