@@ -1,4 +1,7 @@
-<sub><sup>[[Home]] > [[Componentes]] > [[Componentes SEO]] > Metadata</sup></sub>
+<sub><sup>[[Home]] > [[Componente]] > [[Componentes SEO]] > Metadata</sup></sub>
+
+Este componente debe ponerlo dentro del [[Componente Head]], en el están todas las descripciones necesarias para que tu sitio sea encontrado por **google** y compartido en **redes sociales**.
+
 ```html
 <meta name="theme-color" content="#c4c4c4"><!-- color de barra de chrome, por defecto gris-->
 
