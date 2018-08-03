@@ -96,3 +96,7 @@ Una buena practica es nombrar al menú con el mismo nombre del componente que lo
 ```
 {{ 'Menú Cabecera' | get_menu: 'Menú Cabecera' }}
 ```
+
+## Ver tambien
+* [[Cabecera | Componente Cabecera]]
+* [[Pie de Página | Componente Pie de Página]]
