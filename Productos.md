@@ -30,6 +30,12 @@ www.tusitio.cl/product/[nombre producto]
 | `{{product.variantPrice}}` | Precio del producto sin descuentos |
 | `{{product.final_price}}` | Precio final del producto aplicando descuentos |
 
+### Marca
+| Código | Descripción |
+| --------------------- | ------------------- |
+| `{{ product.brand.name }}` | Nombre de la marca |
+| `{{product.brand.logoImg}}` | Logo de la marca |
+| `{{product.brand.link}}` | url `misitio.com/brand/[nombre marca]` |
 
 ## Otras Descripciones:
 Un producto puede tener más de una sola descripción general como por ejemplo la ficha técnica para traer esta información a pantalla es necesario realizar un arreglo ``{%for%}`` 
@@ -55,42 +61,7 @@ Un producto puede tener más de una sola descripción general como por ejemplo l
 * {{descripcion.order}}: Corresponde al **orden de la descripción en la base de datos**.
 * {{descripcion.default}}: **define si corresponde a la descripción predeterminada**.
 
-***
 
-
-## Brand:
-Corresponde al detalle de la marca del producto.
-
-Para el **nombre de la marca** se utiliza:
-```
-
-{{brand.name}}
-
-```
-
-Para la **url del logo de la marca** se utiliza:
-```
-
-{{brand.logoImg}}
-
-```
-
-Para el **id de la marca** se utiliza:
-```
-
-{{brand.id}}
-
-```
-
-Para la **url de la marca** se utiliza:
-```
-
-{{brand.link}}
-
-```
-
-
-***
 
 
 ## Variant:
@@ -98,42 +69,46 @@ Los Productos se pueden separar en variantes por ejemplo un vendo unos zapatos y
 Para imprimir las variantes dentro de la página producto debo usar en arreglo {%for%}
 
 **Se utiliza:**
-```
-
+```js
 {% for variante in variant %}
-	{{variante.title}}
-	{{variante.price}}
-	{{variante.id}}
-	{{variante.discountName}}
-	{{variante.discountRate}}
-	{{variante.discountCant}}
-	{{variante.finalPrice}}
-	{{variante.hasDecimal}}
-	{{variante.sku}}
-	{{variante.attributes}}
-	{{variante.stock}}
-	{{variante.unlimitedStock}}
-	{{variante.allowNegativeStock}}
-	{{variante.taxes}}
-	{{variante.shipping}}
-    {% endfor %}
-
+   {{variante.title}}
+   {{variante.price}}
+   {{variante.id}}
+   {{variant.discount.name}}
+   {{variant.discount.percent}}
+   {{variant.discount.minimumQuantity}}
+   {{variante.finalPrice}}
+   {{variante.hasDecimal}}
+   {{variante.sku}}
+   {{variante.unlimitedStock}}
+   {{variante.allowNegativeStock}}
+   {{variante.taxes}}
+   {{variante.shipping.weight}}
+   {{variante.shipping.width}}
+   {{variante.shipping.lenght}}
+   {{variante.shipping.deph}}
+{% endfor %}
 ```
+|  Tipo   | Código Antiguo | Código | Descripción |
+| --- | -------------- | --------------------- | ------------------- |
+|   | `{{variante.descripcion_variante}}` | `{{variante.title}}` | Nombre de la variante |
+|   | `{{variante.valor_variante}}` | `{{variante.price}}` | `número` Precio de la variante |
+|   | `{{variante.id_variante_producto}}` |  `{{variante.id}}` | `número` id de la variante |
+| Descuento  | `{{variante.discount_name}}` |  `{{variant.discount.name}}` | Nombre del Descuento |
+| Descuento | `{{variante.discount_rate}}` |  `{{variant.discount.percent}}` | `número` Porcentaje de Descuento |
+|  Descuento | `{{variante.discount_cant}}` | `{{variant.discount.minimumQuantity}}` | Cantidad Mínima de productos para que se aplique el descuento |
+|    | `{{variante.final_price}}` |  `{{variante.finalPrice}}` | `numero`Precio con Descuento |
+|    | `{{variante.permite_decimal}}` |  `{{variante.hasDecimal}}` |  |
+|    |  | `{{variante.sku}}` | Sku de la variante |
+|   |  | `{{variante.unlimitedStock}}` | `boolean`  |
+|   |  | `{{variante.allowNegativeStock}}` | `boolean` |
+|   |  | `{{variante.taxes}}` | Impuestos totales aplicados a un producto |
+| Shipping  |  | `{{variante.shipping.weight}}` | Peso del producto|
+| Shipping  |  | `{{variante.shipping.width}}` | Ancho de la caja producto|
+| Shipping  |  | `{{variante.shipping.lenght}}` | Largo de la caja del producto|
+| Shipping  |  | `{{variante.shipping.deph}}` | Profundidad de la caja del producto |
 
-**Donde: **
 
-* {{variante.title}}: Corresponde al **título de la variante**.
-* {{variante.price}}: Corresponde al **precio de la variante** (sin descuento).
-* {{variante.id}}: Corresponde al **id de la variante**.
-* {{variante.discountName}}: Corresponde al **nombre del descuento**.
-* {{variante.discountRate}}: Corresponde al** % de descuento**.
-* {{variante.discountCant}}: Corresponde a la **cantidad de descuento**.
-* {{variante.finalPrice}}: Corresponde al **precio con descuento**.
-* {{variante.hasDecimal}}: Corresponde al valor con decimal
-* {{variante.sku}}: Corresponde al **sku (código)**.
-* {{variante.unlimitedStock}}: Definir límite del stock,
-* {{variante.allowNegativeStock}}: Permitir vender con stock negativo,
-* {{variante.taxes}}: Impuestos asociados a la variante.
 
 
 ***
