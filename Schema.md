@@ -1,4 +1,4 @@
-<sub><sup>[[Home]] > [[Componentes]] > [[Componentes SEO]] > Schema</sup></sub>
+<sub><sup>[[Home]] > [[Componente]] > [[Componentes SEO]] > Schema</sup></sub>
 
 Este componente permite que google pueda gestionar la información de tu sitio web, debe ir dentro del [[Componente Body]] 
 
