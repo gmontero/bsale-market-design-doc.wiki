@@ -134,24 +134,17 @@ Si por el contrario necesitas información más detalla del stock como las tiend
 | `{{st.quantityReserved}}` | Stock reservados, en carros pero no comprados |
 | `{{st.quantityAvilibrable}}` | Stock habiliados |
 
-
-
-
 ## Imágenes:
 Corresponde a un grupo/arreglo de imágenes del producto.
 
-Se utiliza:
-
-antiguo modelo
 ```css
 {% for image in product.images %}
-        {{image.id}}
-	{{image.LegendImage}}
-	{{image.href}}
-        {{image.state}}
+   {{image.id}}
+   {{image.LegendImage}}
+   {{image.href}}
+   {{image.state}}
 {%endfor%}
 ```
-
 Donde:
 
 | Variable Antiguo | Codigo | Descripción |
@@ -219,9 +212,3 @@ Se utiliza:
 	{{product.final_price}}
 {% endfor%}
 
-
-
-```
-
-
-***
