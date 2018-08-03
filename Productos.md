@@ -1,3 +1,5 @@
+<sub><sup>[[Home]] > [[Liquid Bsale]] > [[Variables | Variables#tipos-de-variables-en-bsale]] > Productos </sup></sub>
+
 Cada producto tiene una página particular dentro del sitio que puedes encontrar como:
 
 ```
