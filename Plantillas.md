@@ -1,4 +1,6 @@
 ## Estructura Básica
+La estructura básica de una plantilla debe utilizar los componentes [[head | componente head]], [[body| componente body]], [[Cabecera | componente cabecera]] y [[Pie de Página | Componente pie de página]].
+
 ```html
 <!DOCTYPE html>
 <html lang="es">
