@@ -85,6 +85,14 @@ Debe crear un componente nuevo con `filtro a usar: get_component` dentro de este
 ```
 
 ## Implementación Componente Menú
+Para implementar el menú en cualquier componente o plantilla debes llamar de la siguiente forma
+
 ```
 {{ 'Nombre del Menú' | get_menu: 'Nombre del Componente del menú' }}
+```
+
+Una buena practica es nombrar al menú con el mismo nombre del componente que lo va a utilizar de esta forma puedes tener un **Menú Cabecera** que se cargue en el componente **Menú Cabecera** 
+
+```
+{{ 'Menú Cabecera' | get_menu: 'Menú Cabecera' }}
 ```
