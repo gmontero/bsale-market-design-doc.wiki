@@ -80,7 +80,7 @@ Resultado
 Super Descuento 60
 ```
 
-## loop FOR
+## Loop FOR
 Un loop es un evento que se repite un número definido de veces. Los loop `for` son capaces de recorrer los arreglos y objetos devolviendo los valores de estos. 
 Dentro de cada loop `for` es necesario definir una variable que ira aumentando y mercando la posición del valor en el arreglo u objeto. 
 ```js
@@ -113,9 +113,72 @@ La variante de un loop `for` puede tener cualquier nombre y no es necesario que 
    {{ product.finalPrice}}    //precio
 {% endfor %}
 ```
-### varibles especiales de FOR
+### Variables especiales de FOR
 
 | código | definición |
 | ------ | ---------- |
 |`{{forloop.first}}`| `boolean` _primera_ posición del arreglo u objeto |
 |`{{forloop.last}}`| `boolean` _ultima_ posición del arreglo u objeto |
+|`{{forloop.index}}`| `número` posición dentro del arreglo u objeto (comienza en 1) |
+
+
+Ejemplos de utilización ***forloop.first***
+```js
+{% for product in collection %}
+   {% if forloop.first %}
+      Primero
+   {% else %}
+      otro
+   {% endif %}
+{% endfor %}
+```
+
+Resultado
+```js
+Primero
+otro
+otro
+otro
+...
+```
+
+Ejemplos de utilización ***forloop.last***
+```js
+{% for product in collection %}
+   {% if forloop.last %}
+      Ultimo
+   {% else %}
+      otro
+   {% endif %}
+{% endfor %}
+```
+
+Resultado
+```js
+...
+otro
+otro
+otro
+Ultimo
+```
+
+Ejemplos de utilización ***forloop.index***
+```js
+{% for product in collection %}
+   {% if forloop.index == 2 %}
+      Segundo
+   {% else %}
+      otro
+   {% endif %}
+{% endfor %}
+```
+
+Resultado
+```js
+otro
+Segundo
+otro
+otro
+otro
+...
+```
