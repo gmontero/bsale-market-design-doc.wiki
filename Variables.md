@@ -1,7 +1,8 @@
 <sub><sup>[[Home]] > [[Liquid Bsale]] > Variables </sup></sub>
 
 * [Inserción de Variables](Variables#inserción-de-variables)
-  * [Definir una nueva Variable](Variables#definir-una-nueva-Variable)
+  * [Definir una nueva Variable](Variables#definir-una-nueva-variable)
+  * [Tipos de Variables](Variables#tipos-de-variablesariable)
   * [Capturar una nueva Variable](Variables#capturar-una-nueva-variable)
 * [Arreglos y Objetos](Variables#arreglos-y-objetos)
 * [Tipos de variables, arreglos y Objetos en Bsale](Variables#tipos-de-variables-arreglos-y-objetos-en-bsale)
@@ -34,6 +35,12 @@ Resultado
 ```js
 10
 ```
+## Tipos de Variables
+| Tipo | Descripción |
+| ---- | ----------- |
+|`string` o `texto` | Corresponde a palabras o párrafos. Cuando defines un texto debes hacerlo entre comillas de lo contrario liquid buscara una variable `{% assign variable_texto = "texto"` %} |
+|`número` | Corresponde a valor numéricos, positivos, negativos, con o sin decimales. El decimal se representa con un _punto_ `.`  | 
+| `boolean` | Son variables lógicas que sólo pueden tener 2 valores `true` _(verdadero)_ o `false` _(falso)_, liquid también tiene soporte para `1` como verdadero y `0` como falso |
 
 ## Capturar una nueva variable
 
