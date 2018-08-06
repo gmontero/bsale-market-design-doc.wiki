@@ -1,10 +1,12 @@
 Dentro de liquid puedes emplear estructuras lógicas para dar dinamismo a tu template. 
-Para los siguientes ejemplo vamos a considerar 
-```js
-product.discountRate = 60
-```
 
-### Secuencia lógica IF
+### Menú
+* [IF](Estructuras-Lógicas#secuencia-lógica-if)
+* [UNLESS](Estructuras-Lógicas#secuencia-lógica-unless)
+* [ELSE](Estructuras-Lógicas#else)
+* [ELSIF](Estructuras-Lógicas#elsif-compuestos-if-compuestos)
+* [FOR](Estructuras-Lógicas#loop-for)
+## Secuencia lógica IF
 
 Imprime el dato sólo si se cumple la condición dentro del **IF**
 
@@ -19,7 +21,7 @@ Resultado
 60
 ```
 
-### Secuencia lógica UNLESS
+## Secuencia lógica UNLESS
 
 Al contrarío de **IF**, **UNLESS** dibuja el dato si la respuesta a falsa (si no se cumple la condición)
 ```js
@@ -32,7 +34,7 @@ Resultado
 ```js
 60
 ```
-### ELSE
+## ELSE
 Permite definir una alternativa si no se cumple la condición dentro del **IF** o **UNLESS**
 
 ```js
@@ -74,7 +76,8 @@ Resultado
 {% endif %}
 ```
 Resultado
-Resultado
 ```js
 Super Descuento 60
 ```
+
+## loop FOR
