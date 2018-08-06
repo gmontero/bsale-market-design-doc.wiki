@@ -81,3 +81,34 @@ Super Descuento 60
 ```
 
 ## loop FOR
+Un loop es un evento que se repite un número definido de veces. Los loop `for` son capaces de recorrer los arreglos y objetos devolviendo los valores de estos. 
+Dentro de cada loop `for` es necesario definir una variable que ira aumentando y mercando la posición del valor en el arreglo u objeto. 
+```js
+{% for i in collection %}
+```
+* **i :** define la ___posición___ en el recorrido.
+
+En una colección de 3 productos `i` representa cada producto, de esta forma
+
+```js
+{% for i in collection %}
+   {{ i.title }}       //nombre
+   {{i.description}}   //descripcion
+   {{i.finalPrice}}    //precio
+{% endfor%}
+```
+Resulta en 
+
+0. Botas Botas de cuero con hebillas plateadas  $10.000
+1. Camisa Azul Camisa de Seda Azul $20.000
+2. Camisa Verde Camisa de tele verde $15.000
+
+La variante de un loop `for` puede tener cualquier nombre y no es necesario que se llame `i`, se recomienda que la variante tenga relación con el tipo de contenido del arreglo u objeto de esta forma
+```js
+// para 'productos' en la colección
+{% for product in collection %}
+   {{ product.title }}       //nombre
+   {{ product.description}}   //descripcion
+   {{ product.finalPrice}}    //precio
+{% endfor%}
+```
