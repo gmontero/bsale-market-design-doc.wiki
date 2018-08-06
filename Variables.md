@@ -4,7 +4,7 @@
   * [Definir una nueva Variable](Variables#definir-una-nueva-Variable)
   * [Capturar una nueva Variable](Variables#capturar-una-nueva-variable)
 * [Arreglos y Objetos](Variables#arreglos-y-objetos)
-* [Tipos de variables, arreglos y Objetos en Bsale](Variables#Tipos de variables-arreglos-y-objetos-en-Bsale)
+* [Tipos de variables, arreglos y Objetos en Bsale](Variables#tipos-de-variables-arreglos-y-objetos-en-bsale)
 
 
 
