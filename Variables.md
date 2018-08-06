@@ -4,6 +4,7 @@
 * [Definir una nueva Variable](Variables#definir-una-nueva-Variable)
 * [Capturar una nueva Variable](Variables#capturar-una-nueva-variable)
 * [Tipos de variables en Bsale](Variables#tipos-de-variables-en-bsale)
+* [Arreglos](Variables#arreglos-y-objetos)
 
 
 ## Inserción de variables
@@ -64,6 +65,45 @@ Resultado
 ```js
 
 ```
+## Arreglos y Objetos
+Un arreglo en programación y en liquid es una lista de variables, como por ejemplo los números de teléfono de una tienda
+
+```js
+ // site.contact_numbers = [ "+56 2 1111 3333", "+56 2 5555 6666", "+56 2 9999 0000"]
+```
+
+Si quiere imprimir un numero de teléfono especifico debe indicar cual es la posición que deseas imprimir, esta posición la indicas entre corchetes 
+
+```css
+arreglo[posición]
+```
+De esta forma 
+```js
+{{site.contact_numbers[1]}}
+```
+
+Resultado
+```js
++56 2 5555 6666
+```
+
+Los arreglos se enumeran desde el 0 por lo que la lista sería:
+
+0. +56 2 1111 3333
+1. +56 2 5555 6666
+2. +56 2 9999 0000
+
+Si quieres imprimir el primer teléfono debes usar 
+```js
+{{site.contact_numbers[0]}}
+```
+
+Resultado
+```js
++56 2 1111 3333
+```
+
+
 
 ## Tipos de variables en Bsale
 * [[Sitio]]
