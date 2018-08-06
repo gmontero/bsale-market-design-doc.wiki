@@ -1,10 +1,11 @@
 <sub><sup>[[Home]] > [[Liquid Bsale]] > Variables </sup></sub>
 
 * [Inserción de Variables](Variables#inserción-de-variables)
-* [Definir una nueva Variable](Variables#definir-una-nueva-Variable)
-* [Capturar una nueva Variable](Variables#capturar-una-nueva-variable)
-* [Tipos de variables en Bsale](Variables#tipos-de-variables-en-bsale)
-* [Arreglos](Variables#arreglos-y-objetos)
+  * [Definir una nueva Variable](Variables#definir-una-nueva-Variable)
+  * [Capturar una nueva Variable](Variables#capturar-una-nueva-variable)
+* [Arreglos y Objetos](Variables#arreglos-y-objetos)
+* [Tipos de variables, arreglos y Objetos en Bsale](Variables#Tipos de variables-arreglos-y-objetos-en-Bsale)
+
 
 
 ## Inserción de variables
@@ -66,6 +67,9 @@ Resultado
 
 ```
 ## Arreglos y Objetos
+
+### Arreglos
+
 Un arreglo en programación y en liquid es una lista de variables, como por ejemplo los números de teléfono de una tienda
 
 ```js
@@ -89,9 +93,9 @@ Resultado
 
 Los arreglos se enumeran desde el 0 por lo que la lista sería:
 
-0. +56 2 1111 3333
-1. +56 2 5555 6666
-2. +56 2 9999 0000
+0. **+56 2 1111 3333**
+1. **+56 2 5555 6666**
+2. **+56 2 9999 0000**
 
 Si quieres imprimir el primer teléfono debes usar 
 ```js
@@ -103,9 +107,39 @@ Resultado
 +56 2 1111 3333
 ```
 
+Para facilitar el trabajo con arreglos se emplean [[Loops | Estructuras-Lógicas#loop-for]] que permiten recorrer toda la lista y obtener sus valor
+```js
+{% for number in site.contact_numbers %}
+   {{number}}
+{% endfor %}
+```
+
+Resultado
+```js
++56 2 1111 3333
++56 2 5555 6666
++56 2 9999 0000
+```
+
+### Objetos
+Los objetos son arreglos más complejos donde cada valor tiene un nombre que lo define, por ejemplo un **producto** es un objeto donde puede obtener diferentes valores como: precio, nombre o descripción
+para obtener los datos de un objeto se utiliza el **nombre del valor** en lugar de la posición 
+
+```css
+{{product.description}}
+```
+
+También puedes emplear [[Loops | Estructuras-Lógicas#loop-for]] para obtener los valores 
+``` js
+{% for product in collection %}
+   {{product.title}}
+   {{product.finalPrice}}
+   {{product.descripction}}
+{% endfor %}
+```
 
 
-## Tipos de variables en Bsale
+## Tipos de variables, arreglos y objetos en Bsale
 * [[Sitio]]
 * [[Productos | Variables para Productos]]
 * [[Colecciones]]
