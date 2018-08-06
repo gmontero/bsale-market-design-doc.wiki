@@ -1,5 +1,8 @@
 * [[Bsale wiki | Home]]
   * [[Liquid Bsale]]
+    * [[Variables]]
+    * [[Filtros | Filtros Bsale Liquid]]
+    * [[Estructuras Lógicas]]
   * [[Plantillas]]
   * [[Componentes | Componente]]
   * [[Archivos]]
