@@ -1,11 +1,32 @@
+<sub><sup>[[Home]] > [[Liquid Bsale]] > Estructuras Lógicas</sup></sub>
+
 Dentro de liquid puedes emplear estructuras lógicas para dar dinamismo a tu template. 
 
 ### Menú
+* [Operadores Lógicos](Estructuras-Lógicas#operadores-lógicos)
 * [IF](Estructuras-Lógicas#secuencia-lógica-if)
 * [UNLESS](Estructuras-Lógicas#secuencia-lógica-unless)
 * [ELSE](Estructuras-Lógicas#else)
 * [ELSIF](Estructuras-Lógicas#elsif-compuestos-if-compuestos)
 * [FOR](Estructuras-Lógicas#loop-for)
+
+## Operadores Lógicos
+
+Los operadores lógicos sirven para comparar 2 valores dentro de secuencias `if` o `unless`
+
+| Operador | Significado |
+| -------- | ----------- |
+| `==` | igual a |
+| `!=` | diferente a |
+| `>` | Mayor a |
+| `<` | Menor a |
+| `>=` | Mayor o igual a |
+| `<=` | Menor o igual a |
+| `or` | se cumple esta condición o esta otra |
+| `and` | se cumple esta condición y esta otra |
+| `contains` | contiene el siguiente texto | 
+
+
 ## Secuencia lógica IF
 
 Imprime el dato sólo si se cumple la condición dentro del **IF**
