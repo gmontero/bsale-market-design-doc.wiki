@@ -103,12 +103,19 @@ Resulta en
 1. Camisa Azul Camisa de Seda Azul $20.000
 2. Camisa Verde Camisa de tele verde $15.000
 
-La variante de un loop `for` puede tener cualquier nombre y no es necesario que se llame `i`, se recomienda que la variante tenga relación con el tipo de contenido del arreglo u objeto de esta forma
+La variante de un loop `for` puede tener cualquier nombre y no es necesario que se llame `i`, se recomienda que el nombre de la variante tenga relación con el tipo de contenido del arreglo u objeto de esta forma:
+
 ```js
 // para 'productos' en la colección
 {% for product in collection %}
    {{ product.title }}       //nombre
    {{ product.description}}   //descripcion
    {{ product.finalPrice}}    //precio
-{% endfor%}
+{% endfor %}
 ```
+### varibles especiales de FOR
+
+| código | definición |
+| ------ | ---------- |
+|`{{forloop.first}}`| `boolean` _primera_ posición del arreglo u objeto |
+|`{{forloop.last}}`| `boolean` _ultima_ posición del arreglo u objeto |
