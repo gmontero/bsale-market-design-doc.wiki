@@ -11,7 +11,7 @@ El filtro de fecha en liquid emplea como base a los formatos de fecha de ruby
 | ------- | ----------- | ------- |
 | `%m`    | Mes  | `1` ... `12`  |
 | `%d`    | Día | `1` ... `31` |
-| `%y`    | Año abreviada | `18` |
+| `%y`    | Año abreviado | `18` |
 | `%Y`    | Año completo | `2018` |
 | `%W`    | Semana del año | `1` ... `53` |
 | `%D`    | Fecha completa en formato `%m/%d/%y` | `31/01/2018` |
