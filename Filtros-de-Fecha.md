@@ -1,9 +1,11 @@
-<sub><sup>[[Home]] > [[Liquid Bsale]] > [[Filtro]] > Filtros de Fecha</sup></sub>
+<sub><sup>[[Home]] > [[Liquid Bsale]] > [[Filtro | Filtros Bsale Liquid ]] > Filtros de Fecha</sup></sub>
 
-El filtro de fecha se realiza en base a los formatos de fecha de ruby
+El filtro de fecha en liquid emplea como base a los formatos de fecha de ruby
 ```css
 {{ fecha | date: "formato" }}
 ```
+
+### Formatos Principales 
 
 | Formato | Descripción | Ejemplo |
 | ------- | ----------- | ------- |
@@ -16,7 +18,6 @@ El filtro de fecha se realiza en base a los formatos de fecha de ruby
 | `%H`    | Hora en formato ***24h*** | `00` ... `23` |
 | `%I`    | Hora en formato ***12h*** | `1` ... `12`  |
 | `%M`    | Minutos | `00`...`59`
-
 
 ## Ejemplos
 
