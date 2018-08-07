@@ -4,55 +4,35 @@ Colección corresponde a un grupo de productos.
 
 Se utiliza:
 ```
-
      {{collection.title}} 
+     {{collection.description}}
      {{collection.link}}
      {{collection.size}}
      {{collection.limitPrice}}
+     {{collection.limitPrice.maxPrice}}
+     {{collection.limitPrice.minPrice}}
      {{collection.attributes}}
      {{collection.sorting}}
      {{collection.products}}
-
-
 ```
 
 Donde:
 
-* {{collection.title}} : Corresponde al **Nombre de la Colección**.
-* {{collection.link}} : Corresponde al **Link** de la Colección.
-* {{collection.size}} : Corresponde a la **Cantidad de ítem** en la Colección.
-* {{collection.limitPrice}} : Corresponde al **Mínimo y máximo precio** en la Colección.
-* {{collection.attributes}} : **Atributos asociados a los productos asociados** en la Colección.
-* {{collection.sorting}} : Corresponde a la **Forma de ordenar la Colección**.
-* {{collection.products}} : Corresponde a los **Productos** de la colección.
+| {{collection.title}} | Corresponde al Nombre de la Colección |
+| {{collection.link}} | Corresponde al **Link** de la Colección |
+| {{collection.size}} | Corresponde a la **Cantidad de ítem** en la Colección |
+| {{collection.limitPrice}} | `objeto` que trae el precio más alto y más bajo en un producto dentro de la colección |
+| {{collection.limitPrice.maxPrice}} | precio mas alto |
+| {{collection.limitPrice.minPrice}} | precio mas bajo |
+| {{collection.attributes}} | `objeto` Atributos de los productos asociados en la Colección. |
+| {{collection.sorting}} | ***en Beta*** |
+| {{collection.products}} | Corresponde a los **Productos** de la colección.|
 
 
-***
 
+## Mostrar los productos de una colección
 
-## Variables Liquid 
-
-***
-
-## Title:
-Corresponde al nombre de la colección.
-
-Se utiliza:
-
-```
-
-{{collection.title}}
-
-```
-
-***
-
-## Collection:
-Corresponde al grupo/arreglo de productos.
-
-Se utiliza "for". Ejemplo:
-```
-
+``` css
 {% for product in collection %}
      {{product.title}}
      {{product.id}}
