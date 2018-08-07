@@ -12,3 +12,4 @@ En Bsale puedes encontrar los siguientes filtros:
 * [[Filtros de enlaces]]
 * [[Filtros monetarios]]
 * [[Filtros de stock]]
+* [[Filtros de Fecha]]
