@@ -17,7 +17,8 @@ Se utiliza:
 ```
 
 Donde:
-
+| variable | descripción |
+| -------- | ----------- |
 | {{collection.title}} | Corresponde al Nombre de la Colección |
 | {{collection.link}} | Corresponde al **Link** de la Colección |
 | {{collection.size}} | Corresponde a la **Cantidad de ítem** en la Colección |
