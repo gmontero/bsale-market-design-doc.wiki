@@ -155,5 +155,5 @@ Para insertarlo en `body`
 
 ## Metadata
  
-[ Metadata ]
+[[ Metadata ]]
 
