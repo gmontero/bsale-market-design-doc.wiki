@@ -1,15 +1,18 @@
 * [[Bsale wiki | Home]]
-  * [[Liquid Bsale]]
+  * ***[[Liquid Bsale]]***
     * [[Variables]]
     * [[Filtros | Filtros Bsale Liquid]]
     * [[Estructuras Lógicas]]
-  * [[Plantillas]]
-  * [[Componentes | Componente]]
+  * ***[[Plantillas]]***
+  * ***[[Componentes | Componente]]***
     * [[Componentes SEO]]
-  * [[Archivos]]
+    * [[Formularios | Componente Formulario]]
+    * [[Paginación | Componente Paginación]]
+    * [[Compartir en redes sociales| social_share]]
+
+  * ***[[Archivos]]***
 * [[Estructuras Lógicas]]
-* [[Formularios | Componente Formulario]]
-* [[ESTRUCTURAS| estructuras]]
+* 
   * [[Sitio (NUEVO) | sitio ]]
   * [[Productos| Variables para Productos]]
   * [[Paginación| paginación]]
@@ -23,4 +26,3 @@
   * [[Success | success]]
   * [[Form Message| form message]]
   * [[Hoja| hoja]]
-* [[compartir en redes sociales| social_share]]
