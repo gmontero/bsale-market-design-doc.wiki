@@ -15,8 +15,7 @@
 * 
   * [[Sitio (NUEVO) | sitio ]]
   * [[Productos| Variables para Productos]]
-  * [[Paginación| paginación]]
-  * [[Colecciones| Variables de Plantilla Colección]]
+  * [[Colecciones| Variables de Colección]]
   * [[Marca| marca]]
   * [[Search| search]]
   * [[Artículo| artículo]]
