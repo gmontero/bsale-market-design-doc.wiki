@@ -5,6 +5,7 @@
     * [[Estructuras Lógicas]]
   * [[Plantillas]]
   * [[Componentes | Componente]]
+    * [[Componentes SEO]]
   * [[Archivos]]
 * [[Estructuras Lógicas]]
 * [[Formularios | Componente Formulario]]
