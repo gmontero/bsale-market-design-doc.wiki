@@ -9,6 +9,7 @@ Cada producto tiene una página particular dentro del sitio que puedes encontrar
 | `{{ product.description }}` | Descripción general del producto |
 | `{{ product.link }}` | url del producto `/product/[nombre-producto]` |
 | `{{ product.id }}` | ID del producto dentro de tu ecommerce |
+| `{{ product.variantId }}` | ID de la variante por defecto | 
 | `{{ product.productId }}` | ID del producto dentro de **Bsale**  |
 | `{{ product.notice }}` | Texto a destacar |
 | `{{ product.defaultImage }}` | url de la Imagen por defecto |
