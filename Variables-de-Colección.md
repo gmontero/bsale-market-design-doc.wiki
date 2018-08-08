@@ -114,7 +114,7 @@ En bsale puedes obtener el numero de productos por cada página de la colección
 | `{{item_per_page}}` | número de productos por pagina definido por el cliente | 
 | `{{total_item}}` | número total de productos en la colección | 
 
-Sin embargo para definir el número de productos que esta mostrando la pagina de la colección debe crear una nueva variable 
+Sin embargo, para definir el número de productos que esta mostrando la pagina de la colección debe crear una nueva variable 
 `{{item_in_page}}`
 
 
