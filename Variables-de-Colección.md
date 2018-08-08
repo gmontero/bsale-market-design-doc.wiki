@@ -1,9 +1,7 @@
-url: /collection/[nombre colección]
-
-Colección corresponde a un grupo de productos.
+>Las variables de colección las puedes usar en 4 tipos de páginas [[Colección | Plantilla Colección]], [[Marca | Plantilla Marca]], [[Búsqueda | Plantilla Búsqueda ]] e [[Inicio | Plantilla Inicio]]
 
 Se utiliza:
-```
+```css
      {{collection.title}} 
      {{collection.description}}
      {{collection.link}}
@@ -82,20 +80,6 @@ Se utiliza:
 |`{{product.brand.link}}`| url de la marca del producto `/brand/[nombre marca]` |
 |`{{product.descriptions}}`| `objeto` otras descripciones del producto |
 
-***
-
-## Link:
-Corresponde a url de la colección (/collection/[nombre colección]).
-
-Se utiliza:
-
-```
-
-{{link}}
-
-```
-
-***
 ## Stock de un producto
 
 Para obtener el stock del producto debes definir una nueva variable dentro del arreglo {%for%}
@@ -107,41 +91,49 @@ Para obtener el stock del producto debes definir una nueva variable dentro del a
 {% endfor %}
 ```
 
-## Total_Page:
-Corresponde a la cantidad de páginas que se imprimirán.
-
-Se utiliza:
+## Otras descripciones del producto
+```
+{% for product in collection.products %}
+   {% for des in product.descriptions %}
+      {{des.id}}
+      {{des.descriptionName}}
+      {{des.html}}
+      {{des.default}}
+      {{des.order}}
+   {% endfor %}
+{% endfor %}
 
 ```
 
-{{total_page}}
+## Productos por página:
 
+En bsale puedes obtener el numero de productos por cada página de la colección, para esto existen 2 variables
+
+| variable | descripción |
+| -------- | ----------- |
+| `{{item_per_page}}` | número de productos por pagina definido por el cliente | 
+| `{{total_item}}` | número total de productos en la colección | 
+
+Sin embargo para definir el número de productos que esta mostrando la pagina de la colección debe crear una nueva variable 
+`{{item_in_page}}`
+
+
+
+```js
+{% assign item_in_page = item_per_page %}
+{% for i in collection %}
+   {%if forloop.last %}
+      {% if forloop.index < item_per_page %}
+         {% assign item_in_page = forloop.index %}
+      {%endif%}
+   {%endif%}
+{% endfor %}
+{%if total_item == 0%}
+   {% assign item_in_page = 0 %}
+{% endif %}
 ```
 
-***
-
-## Total_item:
-Corresponde a la cantidad de productos existentes en la colección.
-
-Se utiliza:
-
+Utilización 
+```html
+<span>{{item_in_page}}</span> de <span>{{total_item}}</small>
 ```
-
-{{total_item}}
-
-```
-
-***
-
-## Item_per_page:
-Corresponde a la cantidad de productos que se muestran por página.
-
-Se utiliza:
-
-```
-
-{{item_per_page}}
-
-```
-
-***
