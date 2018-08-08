@@ -34,31 +34,53 @@ Se utiliza:
 
 ``` css
 {% for product in collection.products %}
-     {{product.title}}
      {{product.id}}
-     {{product.id_producto}}
-     {{product.notice}}
-     {{product.variant_price}}
-     {{product.variant_id}}
-     {{product.default_image}}
-     {{product.price_list}}
-     {{product.video_url}}
+     {{product.productId}}
+     {{product.title}}
      {{product.link}}
+     {{product.notice}}
+     {{product.variantPrice}}
+     {{product.defaultImage}}
+     {{product.priceList}}
+     {{product.videoUrl}}
      {{product.description}}
-     {{product.has_decimal}}
-     {{product.discount_rate}}
-     {{product.discount_name}}
-     {{product.discount_cant}}
-     {{product.final_price}}
+     {{product.variantId}}
+     {{product.discountRate}}
+     {{product.discountName}}
+     {{product.discountCant}}
+     {{product.finalPrice}}
+     {{product.hasDecimal}}
      {{product.brand.id}}
      {{product.brand.name}}
      {{product.brand.LogoImg}}
      {{product.brand.link}}
+     {{product.descriptions}}
 {% endfor%}
-
-
 ```
 
+| variable | descripción |
+| -------- | ----------- |
+|`{{product.id}}`|ID del producto en el e-commerce|
+|`{{product.productId}}`| ID del producto en Bsale |
+|`{{product.title}}`| Nombre del producto |
+|`{{product.link}}`| `url` de la página del producto `/product/[nombre producto]`
+|`{{product.notice}}`| texto destacado producto |
+|`{{product.variantPrice}}`| |
+|`{{product.defaultImage}}`| Imagen por defecto del producto |
+|`{{product.priceList}}`| Lista de precio del producto | 
+|`{{product.videoUrl}}`| `url` del video del producto
+|`{{product.description}}`| Descripción del producto | 
+|`{{product.variantId}}`| ID de la __variante por defecto__ del producto|
+|`{{product.discountRate}}`| Descuento del producto |
+|`{{product.discountName}}`| Nombre del descuento del producto
+|`{{product.discountCant}}`| Productos desde los cuales se aplica el descuento |
+|`{{product.finalPrice}}`| Precio del producto con descuento |
+|`{{product.hasDecimal}}`| `boolean` decimales del producto |
+|`{{product.brand.id}}`| ID de la Marca del producto |
+|`{{product.brand.name}}`| Nombre de la Marca del Producto | 
+|`{{product.brand.LogoImg}}`| `url` de la imagen del producto |
+|`{{product.brand.link}}`| url de la marca del producto `/brand/[nombre marca]` |
+|`{{product.descriptions}}`| `objeto` otras descripciones del producto |
 
 ***
 
