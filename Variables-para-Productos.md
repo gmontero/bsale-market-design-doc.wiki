@@ -108,9 +108,9 @@ Para imprimir las variantes dentro de la página producto debo usar en arreglo {
 Una forma de obtener el stock de cada variante es emplear el filtro `get_stock_variant`  [[ver link | Filtros-de-stock]]
 ```css
 /* variante 1 = 20, variante 2 = 7 */
-{% for var on variant %}
+{% for var in variant %}
    {% assign variant_stock = var.id | get_stock_variant %}
-   {{stock_variant}}
+   {{variant_stock}}
 {% endfor %}
 ```
 Si por el contrario necesitas información más detalla del stock como las tiendas en las que esta puedes utilizar la siguiente estructura. 
