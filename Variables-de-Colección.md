@@ -122,8 +122,8 @@ Sin embargo, para definir el número de productos que esta mostrando la pagina d
 ```js
 {% assign item_in_page = item_per_page %}
 {% for i in collection %}
-   {%if forloop.last %}
-      {% if forloop.index < item_per_page %}
+   {%if forloop.last %} 
+      {% if forloop.index < item_per_page %} 
          {% assign item_in_page = forloop.index %}
       {%endif%}
    {%endif%}
