@@ -16,25 +16,24 @@ Se utiliza:
      {{collection.products}}
 ```
 
-Donde:
 | variable | descripción |
 | -------- | ----------- |
-| {{collection.title}} | Corresponde al Nombre de la Colección |
-| {{collection.link}} | Corresponde al **Link** de la Colección |
-| {{collection.size}} | Corresponde a la **Cantidad de ítem** en la Colección |
-| {{collection.limitPrice}} | `objeto` que trae el precio más alto y más bajo en un producto dentro de la colección |
-| {{collection.limitPrice.maxPrice}} | precio mas alto |
-| {{collection.limitPrice.minPrice}} | precio mas bajo |
-| {{collection.attributes}} | `objeto` Atributos de los productos asociados en la Colección. |
-| {{collection.sorting}} | ***en Beta*** |
-| {{collection.products}} | Corresponde a los **Productos** de la colección.|
+| `{{collection.title}}` | Corresponde al Nombre de la Colección |
+| `{{collection.link}}` | Corresponde al **Link** de la Colección |
+| `{{collection.size}}` | Corresponde a la **Cantidad de ítem** en la Colección |
+| `{{collection.limitPrice}}` | `objeto` que trae el precio más alto y más bajo en un producto dentro de la colección |
+| `{{collection.limitPrice.maxPrice}}` | precio mas alto |
+| `{{collection.limitPrice.minPrice}}` | precio mas bajo |
+| `{{collection.attributes}}` | `objeto` Atributos de los productos asociados en la Colección. |
+| `{{collection.sorting}}` | ***en Beta*** |
+| `{{collection.products}}` | `objeto` Corresponde a los **Productos** de la colección.|
 
 
 
 ## Mostrar los productos de una colección
 
 ``` css
-{% for product in collection %}
+{% for product in collection.products %}
      {{product.title}}
      {{product.id}}
      {{product.id_producto}}
@@ -51,6 +50,10 @@ Donde:
      {{product.discount_name}}
      {{product.discount_cant}}
      {{product.final_price}}
+     {{product.brand.id}}
+     {{product.brand.name}}
+     {{product.brand.LogoImg}}
+     {{product.brand.link}}
 {% endfor%}
 
 
