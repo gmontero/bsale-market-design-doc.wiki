@@ -49,7 +49,13 @@
 ### Google +
 
 ```
-<a href="https://plus.google.com/share?url={{current_url}}" target="_blank" >
-   <i class="fa fa-google-plus" aria-hidden="true"></i>
-</a>
+{%capture wsp%}{%endcapture%}
+<a href="https://web.whatsapp.com/send?text={{wsp}}">
+            <i class="fa fa-whatsapp"></i>
+          </a>
+```
+
+### Whatsapp
+```
+href="https://web.whatsapp.com/send?text=
 ```
