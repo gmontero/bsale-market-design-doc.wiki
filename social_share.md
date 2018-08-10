@@ -11,7 +11,7 @@
       <a href="https://twitter.com/intent/tweet?text={{twitter_tweet | escape}}" target="_blank">
          <i class="fa fa-twitter" aria-hidden="true"></i>
       </a>
-      <a href="http://pinterest.com/pin/create/button/?url={{current_url}}&media={{product.defaultImage | image_url: "O"}}&description='{{product.title}}'{{ }}{{product.description | strip_html}}" target="_blank" >
+      <a href="http://pinterest.com/pin/create/button/?url={{current_url}}&media={{product.defaultImage | image_url: 'O'}}&description={{product.title}}{{' '}}{{product.description | strip_html}}" target="_blank" >
          <i class="fa fa-pinterest"></i>
       </a>
    </div>
