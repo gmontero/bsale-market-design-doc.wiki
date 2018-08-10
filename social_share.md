@@ -14,6 +14,42 @@
       <a href="http://pinterest.com/pin/create/button/?url={{current_url}}&media={{product.defaultImage | image_url: 'O'}}&description={{product.title}}{{' '}}{{product.description | strip_html}}" target="_blank" >
          <i class="fa fa-pinterest"></i>
       </a>
+      <a href="https://plus.google.com/share?url={{current_url}}" target="_blank" >
+         <i class="fa fa-google-plus" aria-hidden="true"></i>
+      </a>
    </div>
 </div>
+```
+
+### Facebook
+
+```
+<a href="https://www.facebook.com/sharer/sharer.php?u={{current_url}}" target="_blank">
+   <i class="fa fa-facebook" aria-hidden="true"></i>
+</a>
+```
+
+### Twitter
+
+```
+{% capture twitter_tweet%}Mira lo que encontré en {{ 'url' | site}} {{product.title}} a {{product.final_price | money_filter}} {{current_url}}{%endcapture%}
+<a href="https://twitter.com/intent/tweet?text={{twitter_tweet | escape}}" target="_blank">
+   <i class="fa fa-twitter" aria-hidden="true"></i>
+</a>
+```
+
+### Pinterest
+
+```
+<a href="http://pinterest.com/pin/create/button/?url={{current_url}}&media={{product.defaultImage | image_url: 'O'}}&description={{product.title}}{{' '}}{{product.description | strip_html}}" target="_blank" >
+         <i class="fa fa-pinterest"></i>
+</a>
+```
+
+### Google +
+
+```
+<a href="https://plus.google.com/share?url={{current_url}}" target="_blank" >
+   <i class="fa fa-google-plus" aria-hidden="true"></i>
+</a>
 ```
