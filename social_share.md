@@ -49,13 +49,22 @@
 ### Google +
 
 ```
-{%capture wsp%}{%endcapture%}
-<a href="https://web.whatsapp.com/send?text={{wsp}}">
-            <i class="fa fa-whatsapp"></i>
-          </a>
+<a href="https://plus.google.com/share?url={{current_url}}" target="_blank" >
+   <i class="fa fa-google-plus" aria-hidden="true"></i>
+</a>
 ```
 
 ### Whatsapp
 ```
-href="https://web.whatsapp.com/send?text=
+{%capture wsp%} {{product.title}} {{ product.descripction }} {{ product.finalPrice | money_filter }} {{product.link}}{%endcapture%}
+<a title="Compartir en Whatsapp" href="https://web.whatsapp.com/send?text={{wsp}}">
+   <i class="fa fa-whatsapp"></i>
+</a>
+```
+
+### Tumblr
+```
+<a title="Compartir en Tumblr" href="http://tumblr.com/widgets/share/tool?canonicalUrl={{current_url}}">
+   <i class="fa fa-tumblr"></i>
+</a>
 ```
