@@ -77,4 +77,12 @@ Se utiliza:
 
 ```
 
-***
+## Utilizar un componente blog
+
+```css
+{{"nombre componente" | get_blog: "nombre componente"}}
+```
+#### Ejemplo
+```css
+{{"blog_home" | get_blog: "blog_home"}}
+```
