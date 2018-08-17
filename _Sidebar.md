@@ -4,8 +4,8 @@
     * [[Sitio (NUEVO) | sitio ]]
     * _[[Productos| Variables para Productos]]_
     * _[[Colecciones| Variables de Colección]]_
-    * _[[Marca| marca]]_
-    * _[[Search| search]]_
+    * _[[Marca| Variables de Colección]]_
+    * _[[Search| Variables de Colección]]_
     * [[Artículo| artículo]]
     * [[Blog| blog]]
     * [[Login| login]]
