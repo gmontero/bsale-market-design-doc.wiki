@@ -1,6 +1,6 @@
 ### [[Bsale wiki | Home]]
 ## _[[Liquid Bsale]]_
-  * [[Filtros Bsale Liquid | Filtros ]]
+  * [[Filtros | Filtros Bsale Liquid ]]
   * [[Variables Liquid | Variables]]
     * [[Sitio (NUEVO) | sitio ]]
     * _[[Productos| Variables para Productos]]_
