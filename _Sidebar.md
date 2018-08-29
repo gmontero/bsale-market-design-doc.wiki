@@ -21,7 +21,7 @@
   * [[Componentes SEO]]
   * [[Formularios | Componente Formulario]]
   * [[Paginación | Componente Paginación]]
-  * [[Compartir en redes sociales| social_share]]
+  * [[Compartir en redes sociales| compartir en redes sociales]]
 ## _[[Archivos]]_
   
 ## _[[Trabajar con framework | Utilizar framework JS en Liquid (Mustache, Handlebars, Vue etc...)]]_
