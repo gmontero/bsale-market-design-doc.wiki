@@ -36,4 +36,9 @@ Los archivos son todos los documentos necesarios para darle funcionalidad y esti
 
 Para más información ver [[ Archivos ]]
 
+## Framework JS
+
+Puedes agregar otro framework js para potenciar tu e-commerce 
+Para más información ver [[ trabajar con framework | Utilizar framework JS en Liquid (Mustache, Handlebars, Vue etc...)]]
+
 [1]: _Las imágenes de los productos y logotipos de cargan desde sus propias configuraciones._
