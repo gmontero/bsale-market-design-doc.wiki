@@ -24,6 +24,6 @@
   * [[Compartir en redes sociales| social_share]]
 ## _[[Archivos]]_
   
-## _[[Trabajar otro framework | Utilizar framework JS en Liquid (Mustache, Handlebars, Vue etc...)]]_
+## _[[Trabajar con framework | Utilizar framework JS en Liquid (Mustache, Handlebars, Vue etc...)]]_
   
   
