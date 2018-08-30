@@ -1,5 +1,5 @@
 
-Para no tener conflictos con otros framework como **Mustache**, **Handlebars**, **vue** u otros   es necesario utilizar la etiqueta `{% raw %}` este le indica a liquid que no procese el contenido dentro de la etiqueta. 
+Para no tener conflictos con otros framework como **Mustache**, **Handlebars**, **vue** u otros   es necesario utilizar la etiqueta `{% raw %}`. Este le indica a liquid que no procese el contenido dentro de la etiqueta. 
 
 ```js
 {% raw %}
