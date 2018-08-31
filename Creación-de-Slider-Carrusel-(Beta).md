@@ -26,38 +26,46 @@ Crea un carousel utilizando [owl.carousel](http://owlcarousel2.github.io/OwlCaro
 | `{{ slides }}` | `objeto`       |
 
 ```
-{% for item in slides %}
-   {{ item.id }}
-   {{ ite.item_url }}
-   {{ item.url }}
-   {{ item.is_video }}
+{% for slide in slides %}
+   {{ slide.id }}
+   {{ slide.item_url }}
+   {{ slide.url }}
+   {{ slide.is_video }}
 {% endfor %}
 ```
 
 | variables | descripción |
 | --------- | ----------- |
-| `{{ item.id }}`  |           |
-| `{{ ite.item_url }}`  |           |
-| `{{ item.url }}`  |           |
-| `{{  item.is_video }}`  |           |
+| `{{ slide.id }}`  |    id del slide       |
+| `{{ slide.item_url }}`  |  url del contenido del slide  |
+| `{{ slide.url }}`  |     url de destino del slide      |
+| `{{ slide.is_video }}`  | `boolean`  Para saber si `{{ slide.item_url }}` es un video     |
 
 ### Ejemplo
 
 ```html
-<div id="slider-{{ slider.id }}" class="owl-carousel owl-theme c-standard-slider" data-name="{{ slider.name }}" data-description="{{ slider.description }}">
-   {% for slide in slider.slides %}
-       {% if slide.is_video %}
-       <div class="c-standard-slider__item--video" {% if slider.videoHeight != '' %} style="height: {{slider.videoHeight}}px"{% endif %}>
-           <a class="owl-video" href="{{ slide.item_url }}"></a>
-       </div>
-       {% else %}
-       <div class="c-standard-slider__item--image">
-           {% if slide.url != '' %}
-           <a href="{{slide.url}}"><img src="{{ slide.item_url }}"{% if slider.height %} height="{{ slider.height }}"{% endif %} /></a>
-           {% else %}
-           <img src="{{ slide.item_url }}"{% if slider.height != 'false' %} height="{{ slider.height }}"{% endif %} />
-           {% endif %}
-       </div>
+<div id="slider-{{ slider.id }}" 
+     class="owl-carousel owl-theme c-standard-slider"
+     data-name="{{ slider.name }}" 
+     data-description="{{ slider.description }}">
+     {% for slide in slider.slides %}
+         {% if slide.is_video %}
+             <div class="c-standard-slider__item--video" {% if slider.videoHeight != '' %}
+                  style="height: {{slider.videoHeight}}px"{% endif %}>
+                 <a class="owl-video" href="{{ slide.item_url }}"></a>
+             </div>
+         {% else %}
+             <div class="c-standard-slider__item--image">
+                 {% if slide.url != '' %}
+                     <a href="{{slide.url}}">
+                         <img src="{{ slide.item_url }}"{% if slider.height %} 
+                              height="{{ slider.height }}"{% endif %} /> 
+                     </a>
+                 {% else %}
+                     <img src="{{ slide.item_url }}"{% if slider.height != 'false' %} 
+                          height="{{ slider.height }}"{% endif %} />
+                 {% endif %}
+             </div>
        {% endif %}
    {% endfor %}
 </div>
