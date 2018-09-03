@@ -53,6 +53,7 @@ Debe crear un componente nuevo con `filtro a usar: get_component` dentro de este
 ```html
 <ul>
    {% for item in menu %}
+      {% assign submenu = item.ml_id | get_sub %} 
       <li>
           {% if submenu.size > 0 %}
           <a>{{item.ml_name}}</a>
