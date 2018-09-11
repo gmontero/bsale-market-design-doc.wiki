@@ -5,7 +5,7 @@ Dentro de las plantillas de `Colección`, `Marca`,`Búsqueda` y `Producto` es po
 ## Stock del Producto
 
 ```
-{{product.id  | get_stock_product}}
+{{ product.id  | get_product_stock }}
 ```
 
 ## Stock de la Variante
