@@ -150,7 +150,14 @@ Para insertarlo en `body`
 	
 
 ## Facebook Pixel ID
-	**{{ site.facebook_pixel_id }}**
+
+Se debe crear un componente facebook_pixel y pegar el siguiente fragmento de código:
+
+```html
+	<script type="text/javscript"> var ga_id = '{{ site.google_analytics_id }}';</script>
+```
+
+Este componente debe estar presente en todas las páginas que se desee guarda registro.
 
 
 ## Metadata
