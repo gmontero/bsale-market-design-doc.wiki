@@ -157,7 +157,7 @@ Se debe crear un componente facebook_pixel y pegar el siguiente fragmento de có
 	<script type="text/javscript"> var ga_id = '{{ site.google_analytics_id }}';</script>
 ```
 
-Este componente debe estar presente en todas las páginas que se desee guarda registro.
+Este componente debe estar presente en todas las páginas que se desee guardar registro.
 
 
 ## Metadata
