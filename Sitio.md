@@ -154,7 +154,7 @@ Para insertarlo en `body`
 Se debe crear un componente facebook_pixel y pegar el siguiente fragmento de código:
 
 ```html
-	{% if site.facebook_pixel_id.size > 0 %}
+{% if site.facebook_pixel_id.size > 0 %}
 <script>
   !function(f,b,e,v,n,t,s)
   {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
