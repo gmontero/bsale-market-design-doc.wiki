@@ -16,6 +16,7 @@
     * [[Hoja| hoja]]
     * [[Filtros Liquid | Filtros Bsale Liquid]]
     * [[Estructuras Lógicas]]
+  * [[Nomenclatura]]
 ## _[[Plantillas]]_
 ## _[[Componentes | Componente]]_
   * [[Componentes SEO]]
