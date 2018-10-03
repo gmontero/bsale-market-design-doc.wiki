@@ -17,7 +17,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                 "priceRange": "$$",
       		    "image": "{{ site.logo| image_url: 'O' }}",
                 "address": {
-                    {% comment %}//casamatris{% endcomment %}
+                    {% comment %}casamatris{% endcomment %}
                     "@type": "PostalAddress",
                     "addressCountry": "CL",
                     "streetAddress": "{{site.shop_address}}"
@@ -25,7 +25,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                 
             },
             {
-                {% comment %}//empresa{% endcomment %}
+                {% comment %}empresa{% endcomment %}
       		    "@type": "Organization",
       		    "url": "{%if current_url contains https%}https{%else%}http{%endif%}://{{'url'| site}}",
       		    "logo": "{{site.logo}}",
@@ -40,23 +40,23 @@ Este componente permite que google pueda gestionar la información de tu sitio w
         	},
             {%if current_url contains '/product/' %}
                 {
-                    {% comment %}//producto{% endcomment %}
+                    {% comment %}producto{% endcomment %}
                     "@type": "Product",
                     "name": "{{ product.tg_display_name }}",
                     "description": "{{product.description | strip_html}}",
                     "image":[{% for i in images %}
                                 "{{ i.imagen_url}}" {% if forloop.last %}{% else %},{% endif %}
                             {% endfor %}],
-                    {% comment %}//image{% endcomment %}
+                    {% comment %}image{% endcomment %}
                     "brand": {
                         "@type": "Thing",
                         "name": "{{ brand.br_name }}"
                     },
-                    {% comment %}//brand{% endcomment %}
+                    {% comment %}brand{% endcomment %}
                     "SKU": [{% for v in variant %}
                                 "{{v.sku}}"{% if forloop.last %}{% else %},{% endif %}
                             {% endfor %}],
-                    {% comment %}//sku{% endcomment %}
+                    {% comment %}sku{% endcomment %}
                     "offers": {
                         "@type": "Offer",
                         "priceCurrency": "CLP",
@@ -66,8 +66,8 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                         "seller": {
                             "@type": "Organization",
                             "name": "{{ 'url' | site }}"
-                        }{% comment %}//seller{% endcomment %}
-                    }{% comment %}//offer{% endcomment %}
+                        }{% comment %}seller{% endcomment %}
+                    }{% comment %}offer{% endcomment %}
                 },{
                     "@type": "BreadcrumbList",
                     "itemListElement": [
@@ -99,7 +99,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                             }
                         }
                     ]
-                },{% comment %}//breadcrumblist{% endcomment %}
+                },{% comment %}breadcrumblist{% endcomment %}
                 {%else%}
                 {
                     "@type": "BreadcrumbList",
@@ -145,7 +145,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                 },
                 {%endif%}
                 {
-        	        {% comment %}//busqueda{% endcomment %}
+        	        {% comment %}busqueda{% endcomment %}
             	    "@type": "WebSite",
           		    "url": "{%if current_url contains https%}https{%else%}http{%endif%}://{{'url'| site}}",
           		    "potentialAction": {
@@ -154,7 +154,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
             		    "query-input": "required name=search_term_string"
                     }
                 }
-        ]{% comment %}//@graph{% endcomment %}
+        ]{% comment %}@graph{% endcomment %}
     }
 </script>
 ```
