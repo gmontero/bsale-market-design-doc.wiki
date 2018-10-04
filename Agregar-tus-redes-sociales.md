@@ -18,4 +18,4 @@
 
 ### Te podría interesar 
 
-[compartir en redes sociales]
+[[compartir en redes sociales]]
