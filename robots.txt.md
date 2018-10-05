@@ -40,3 +40,5 @@ Allow: /robots.txt
 Sitemap: {{canonical_url}}/sitemap.xml
 
 ```
+
+[Descargar desde aqui](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/robots/robots.txt)
