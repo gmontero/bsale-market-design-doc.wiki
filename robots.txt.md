@@ -41,4 +41,4 @@ Sitemap: {{canonical_url}}/sitemap.xml
 
 ```
 
-[Descargar desde aqui](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/robots/robots.txt target="_blank")
+<a href="https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/robots/robots.txt" target="_blank"> Descargar aquí</a>
