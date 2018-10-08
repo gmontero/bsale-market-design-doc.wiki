@@ -16,15 +16,15 @@ Bsale.config
 
 Para comunicarse con la API de Bsale:
 * [getCart()](#getcart)
-* [[addToCart()]]
-* [[updateCart()]]
-* [[removeFromCart()]]
-* [[productClick()]]
-* [[checkout()]]
+* [addToCart()](#addtocart)
+* [updateCart()](#updatecart)
+* [removeFromCart()](#removefromcart)
+* [productClick()](#productclick)
+* [checkout()](#checkout)
 
 Para enviar eventos personalizados a Google Tag Manager y Facebook Pixel:
-* [[tagmanager()]]
-* [[pixel()]]
+* [tagmanager()](#tagmanager)
+* [pixel()](#pixel)
 
 ### getCart()
 Obtener el carro guardado en sessionStorage o desde la API
@@ -38,5 +38,10 @@ Bsale.getCart(function callback(data) {
 Funcion que se va a ejecutar cuando se obtenga el carro desde la sesión o la API.
 
 ### getCart()
-### getCart()
-### getCart()
+### addToCart()
+### updateCart()
+### removeFromCart()
+### productClick()
+### checkout()
+### tagmanager()
+### pixel()
