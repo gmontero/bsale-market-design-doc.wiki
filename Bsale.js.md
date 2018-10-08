@@ -34,5 +34,6 @@ Bsale.getCart(function callback(data) {
 Funcion que se va a ejecutar cuando se obtenga el carro desde la sesión o la API.
 
 ## Tracking
-
-Enviar eventos personalizados Google Tag Manager y Facebook Pixel
+Enviar eventos personalizados a Google Tag Manager y Facebook Pixel:
+* [[tagmanager()]]
+* [[pixel()]]
