@@ -1,14 +1,39 @@
 <sub><sup>[[Archivos]] > Bsale.js</sup></sub>
 
+# Bsale
+
 Bsale es un objecto global.
 
 ## Config
 
 Bsale tiene como única propiedad de instancia un objecto de configuración, el cual puede ser modificado en el archivo [[ config.js ]].
 
-## API de Bsale
+```js
+Bsale.config
+```
 
-Para crear un nuevo componente, debes hacer clic en el símbolo (+), darle un **nombre** y definirlo como `get_component`
+## Bsale API
+
+Métodos para comunicarse con la API de Bsale:
+* [[#]]
+* [[Componente de Colección]]
+* [[Componente de Carro]]
+
+### getCart()
+
+```js
+Bsale.getCart(function callback(data) {
+    // retorna un json con el carro
+})
+```
+
+Obtener el carro guardado en sessionStorage o desde la API
+
+#### Parámetros
+##### callback
+Funcion que se va a ejecutar cuando se obtenga el carro desde la sesión o la API.
+
+Obtener el carro
 
 ## Tracking
 
