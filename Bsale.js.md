@@ -15,25 +15,23 @@ Bsale.config
 ## Bsale API
 
 Métodos para comunicarse con la API de Bsale:
-* [[#]]
-* [[Componente de Colección]]
-* [[Componente de Carro]]
+* [[getCart()]]
+* [[addToCart()]]
+* [[updateCart()]]
+* [[removeFromCart()]]
+* [[productClick()]]
+* [[checkout()]]
 
 ### getCart()
-
+Obtener el carro guardado en sessionStorage o desde la API
 ```js
 Bsale.getCart(function callback(data) {
     // retorna un json con el carro
 })
 ```
-
-Obtener el carro guardado en sessionStorage o desde la API
-
 #### Parámetros
 ##### callback
 Funcion que se va a ejecutar cuando se obtenga el carro desde la sesión o la API.
-
-Obtener el carro
 
 ## Tracking
 
