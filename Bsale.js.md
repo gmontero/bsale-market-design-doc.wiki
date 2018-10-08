@@ -4,7 +4,7 @@
 
 Bsale es un objecto global.
 
-## Config
+## Propiedades
 
 Bsale tiene como única propiedad de instancia un objecto de configuración, el cual puede ser modificado en el archivo [[ config.js ]].
 
@@ -12,15 +12,19 @@ Bsale tiene como única propiedad de instancia un objecto de configuración, el 
 Bsale.config
 ```
 
-## Bsale API
+## Métodos
 
-Métodos para comunicarse con la API de Bsale:
+Para comunicarse con la API de Bsale:
 * [getCart()](#getcart)
 * [[addToCart()]]
 * [[updateCart()]]
 * [[removeFromCart()]]
 * [[productClick()]]
 * [[checkout()]]
+
+Para enviar eventos personalizados a Google Tag Manager y Facebook Pixel:
+* [[tagmanager()]]
+* [[pixel()]]
 
 ### getCart()
 Obtener el carro guardado en sessionStorage o desde la API
@@ -33,7 +37,6 @@ Bsale.getCart(function callback(data) {
 ##### callback
 Funcion que se va a ejecutar cuando se obtenga el carro desde la sesión o la API.
 
-## Tracking
-Enviar eventos personalizados a Google Tag Manager y Facebook Pixel:
-* [[tagmanager()]]
-* [[pixel()]]
+### getCart()
+### getCart()
+### getCart()
