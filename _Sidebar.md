@@ -24,6 +24,9 @@
   * [[Paginación | Componente Paginación]]
   * [[Compartir en redes sociales| compartir en redes sociales]]
 ## _[[Archivos]]_
+  * [[Bsale.js]]
+  * [[config.js]]
+  * [[script.js]]
   
 ## _[[Trabajar con framework | Utilizar framework JS en Liquid (Mustache, Handlebars, Vue etc...)]]_
   
