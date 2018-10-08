@@ -15,7 +15,7 @@ Bsale.config
 ## Bsale API
 
 Métodos para comunicarse con la API de Bsale:
-* [[getCart()]]
+* [getCart()](#getcart)
 * [[addToCart()]]
 * [[updateCart()]]
 * [[removeFromCart()]]
