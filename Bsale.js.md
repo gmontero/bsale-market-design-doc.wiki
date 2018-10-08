@@ -37,7 +37,6 @@ Bsale.getCart(function callback(data) {
 ##### callback
 Funcion que se va a ejecutar cuando se obtenga el carro desde la sesión o la API.
 
-### getCart()
 ### addToCart()
 ### updateCart()
 ### removeFromCart()
