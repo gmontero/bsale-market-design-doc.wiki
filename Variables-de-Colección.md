@@ -76,7 +76,7 @@ Se utiliza:
 |`{{product.hasDecimal}}`| `boolean` decimales del producto |
 |`{{product.brand.id}}`| ID de la Marca del producto |
 |`{{product.brand.name}}`| Nombre de la Marca del Producto | 
-|`{{product.brand.LogoImg}}`| logo de la marca del producto |
+|`{{product.brand.LogoImg}}`| link marca del producto |
 |`{{product.brand.link}}`| url de la marca del producto `/brand/[nombre marca]` |
 |`{{product.descriptions}}`| `objeto` otras descripciones del producto |
 
