@@ -4,11 +4,11 @@
       {% if brand.br_count > 0 %}
          {% if brand.br_url_logo %}
             <a class="item" href="{{brand.link}}" title="{{brand.br_name}}">
-               <picture class="center-flex">
+               
                   <img class="owl-lazy" 
                        data-src="{{ brand.br_url_logo | image_url: "T" }}" 
                        alt="{{brand.br_name}}">
-               </picture>
+               
             </a>
          {% endif %}
       {% endif %}
