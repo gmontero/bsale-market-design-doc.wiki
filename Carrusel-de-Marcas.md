@@ -1,5 +1,5 @@
 ```html
-<div class=" owl-carousel home-brand owl-flex">
+<div class=" owl-carousel home-brand">
    {% for brand in brand_list%}
       {% if brand.br_count > 0 %}
          {% if brand.br_url_logo %}
