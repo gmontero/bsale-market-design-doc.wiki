@@ -1,3 +1,5 @@
+## Componente
+
 ```html
 <div class=" owl-carousel home-brand">
    {% for brand in brand_list%}
@@ -43,4 +45,12 @@ $(document).ready(function(){
     });
 });
 </script>
+```
+
+## Metodo de llamado
+
+Llamar con `get_brands` de esta forma
+
+```js
+{{'nombre componente' | get_brands }}
 ```
