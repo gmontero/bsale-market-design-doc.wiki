@@ -57,14 +57,14 @@
 ### Whatsapp
 ```
 {%capture wsp%} {{product.title}} {{ product.descripction }} {{ product.finalPrice | money_filter }} {{product.link}}{%endcapture%}
-<a title="Compartir en Whatsapp" href="https://web.whatsapp.com/send?text={{wsp}}">
+<a title="Compartir en Whatsapp" href="https://web.whatsapp.com/send?text={{wsp}}" target="_blank">
    <i class="fa fa-whatsapp"></i>
 </a>
 ```
 
 ### Tumblr
 ```
-<a title="Compartir en Tumblr" href="http://tumblr.com/widgets/share/tool?canonicalUrl={{current_url}}">
+<a title="Compartir en Tumblr" href="http://tumblr.com/widgets/share/tool?canonicalUrl={{current_url}}" target="_blank">
    <i class="fa fa-tumblr"></i>
 </a>
 ```
