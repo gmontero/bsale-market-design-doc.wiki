@@ -28,37 +28,6 @@
 </div>
 ```
 
-## Configuración
-
-```js
-{
-    navText: [
-        '<i class="fa fa-chevron-left" aria-hidden="true"></i>',
-        '<i class="fa fa-chevron-right" aria-hidden="true"></i>'
-    ],
-    dots : false,
-    lazyLoad: true,
-    loop : true,
-    margin : 10,
-    responsiveClass : true,
-    pagination: true,
-    nav : true,
-    autoplay: true,
-    responsive : {
-        0 : {
-            items : 4,
-            nav : false
-        },
-        768 : {
-            items : 6
-        },
-        992 : {
-            items : 8
-        }
-    }
-}
-```
-
 ## Metodo de llamado
 
 Llamar con `get_blog` de esta forma
