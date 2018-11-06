@@ -1,6 +1,6 @@
 <sub><sup>[[Home]] > [[Componente]] > [[Componentes SEO]] > Google Tag Manager</sup></sub>
 
-Se deben crear 2 componentes, uno que se paga dentro de [[Componente HEAD]] y otro para el pegar dentro de [[Componente BODY]]
+Se deben crear 2 componentes, uno que se pega dentro de [[Componente HEAD]] y el otro dentro de [[Componente BODY]]
 
 
 ### tagmanager_head (agosto- 2018)
@@ -19,7 +19,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 Para insertarlo en [[Componente HEAD]]
 
-```html
+```jinja
 {{ 'tagmanager_head' | get_component }}
 ```
 
