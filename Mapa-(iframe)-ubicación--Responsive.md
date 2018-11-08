@@ -1,5 +1,7 @@
 Para agregar un iframe responsive con el mapa de Google en el sitio, que por lo general se utiliza en el footer, o Articulo de Ubicación.
 
+Se puede utilizar para cualquier otro servicio que utilice iframes para insertar contenido, como SoundCloud, Vimeo, Google Maps y, en general, cualquier iframe cuyo contenido necesite mantener un aspect ratio fijo.
+
 ```html
 
 <div class="embed-container">
