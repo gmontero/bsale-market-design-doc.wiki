@@ -40,7 +40,7 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
     <link rel="apple-touch-icon"      sizes="152x152"   href="{{site.favicon | image_url}}">
     <link rel="apple-touch-icon"      sizes="167x167"   href="{{site.favicon | image_url}}">
 {% else %}
-<script>console.log(<script>console.warn('%cBsale:','padding:3px;color:#fff;background-color:#ff6815','no tiene Favicon')</script>)</script>
+<script>console.warn('%cBsale:','padding:3px;color:#fff;background-color:#ff6815','no tiene Favicon')</script>
 {% endif %}
 <!-- end favicon -->
 {%if current_url contains 'product/' %}
