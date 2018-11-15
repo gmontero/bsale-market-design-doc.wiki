@@ -1,5 +1,5 @@
-* Se deben definir en la clase **social-network** los efectos **:hover** de los enlaces 
-* Utiliza iconos de [font awesome](https://fontawesome.com/v4.7.0/icons/)
+* template viejos usan [font awesome 4](https://fontawesome.com/v4.7.0/icons/)
+* template nuevos usan [font awesome 5](https://fontawesome.com/)
 
 # Redes Soportadas
 * [[facebook | Compartir-en-redes-sociales#facebook]]
