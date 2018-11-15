@@ -7,6 +7,7 @@
 * [[pinterest | Compartir-en-redes-sociales#pinterest]]
 * [[google | Compartir-en-redes-sociales#google-]]
 * [[tumblr | Compartir-en-redes-sociales#tumblr]]
+* [[linkedin | Compartir-en-redes-sociales#linkedin]]
 
 
 
@@ -105,6 +106,22 @@
 ```html
 <a title="Compartir en Tumblr" href="http://tumblr.com/widgets/share/tool?canonicalUrl={{current_url}}" target="_blank" rel="external nofollow">
    <i class="fab fa-tumblr"></i>
+</a>
+```
+
+## Linkedin
+
+### Font awesome 4
+```html
+<a title="Compatir en Linkedin" href="https://www.linkedin.com/cws/share?url={{current_url}}" target="_blank" rel="external nofollow">
+   <i class="fa fa-linkedin"></i>
+</a>
+```
+
+### Font awesome 5
+```html
+<a title="Compatir en Linkedin" href="https://www.linkedin.com/cws/share?url={{current_url}}" target="_blank" rel="external nofollow">
+   <i class="fab fa-linkedin"></i>
 </a>
 ```
 
