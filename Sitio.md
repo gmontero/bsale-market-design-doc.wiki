@@ -45,37 +45,10 @@ Ej.:
 | `{{site.country}}` | nombre del pais. ej: `Chile`, `Perú` |
 
 ## Redes Sociales
-**{{ site.social_networks }}**
+`{{ site.social_networks }}`
 
-Ej.:
-
-```html
-<ul>
-   {% for rrss in site.social_networks %}
-   {% assign social_network = element[1] %}
-      <li>
-         <a href="{{ rrss.value }}">
-            {{ rrss.title }}
-         </a>
-      </li>
-   {% endfor %}
-</ul>
-```
-
-Con iconos [font awesome](https://fontawesome.com/v4.7.0/)
-
-```html
-<ul>
-   {% for rrss in site.social_networks %}
-   {% assign social_network = element[1] %}
-      <li>
-         <a href="{{ rrss.value }}">
-            <i class="fa fa-{{ rrss.title }}" aria-hidden="true"></i>
-         </a>
-      </li>
-   {% endfor %}
-</ul>
-```
+* [[Agregar tus redes sociales]]
+* [[compartir en redes sociales]]
 
 ## Numeros de Contacto
 
