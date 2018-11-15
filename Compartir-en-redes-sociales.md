@@ -1,8 +1,12 @@
 * Se deben definir en la clase **social-network** los efectos **:hover** de los enlaces 
 * Utiliza iconos de [font awesome](https://fontawesome.com/v4.7.0/icons/)
 
-[[#facebook]]
-
+# Redes Soportadas
+* [[facebook | Compartir-en-redes-sociales#facebook]]
+* [[twitter | Compartir-en-redes-sociales#twitter]]
+* [[pinterest | Compartir-en-redes-sociales#pinterest]]
+* [[google | Compartir-en-redes-sociales#google-]]
+* [[tumblr | Compartir-en-redes-sociales#tumblr]]
 
 
 
