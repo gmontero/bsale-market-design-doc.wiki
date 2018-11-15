@@ -1,5 +1,7 @@
-* template viejos usan [font awesome 4](https://fontawesome.com/v4.7.0/icons/)
-* template nuevos usan [font awesome 5](https://fontawesome.com/)
+| template | iconos | 
+| -------- | ------ |
+| _viejos_ | _[font awesome 4](https://fontawesome.com/v4.7.0/icons/)_ |
+| **nuevos** | **[font awesome 5](https://fontawesome.com/)** |
 
 # Redes Soportadas
 * [[facebook | Compartir-en-redes-sociales#facebook]]
