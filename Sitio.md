@@ -1,8 +1,15 @@
 Cada sitio tiene variables generales que puedes se llamadas para generar algunas funcionalidades o construir estructuras SEO
 
-## Logo
 
-**{{ site.logo }}**
+| codigó | descripción |
+| ------ | ----------- |
+| `{{ site.logo }}` | enlace de la imagen del logo |
+| `{{ site.favicon }}` | enlace de la imagen del favicon |
+| `{{ site.description }}` | descripción del sitio |
+| `{{ site.contact_numbers }}` | `array` números de telefono |
+| `{{ site.shop_address }}` | dirección de la tienda |
+
+## Logo
 
 Ej.:
 ```html
@@ -11,24 +18,14 @@ Ej.:
 </a>
 ```
 
-# Favicon
-**{{ site.favicon }}**
+## Favicon
 
 Ej.:
 ```html
 <link rel="icon" type="image/png" href="{{ site.favicon }}" />
 ```
-## Descripciones
-* {{ collection.description }}
-* {{ product.description}}
-* {{ site.description }}
 
-Ej.:
-
-```html
-<meta name="description" content="{{ site.description }}" />
-```
-## Moneda
+## Moneda (beta)
 `{{site.currency}}`
 
 | código | descripción |
@@ -39,7 +36,7 @@ Ej.:
 | `{{site.currency.isoCode}}` | nombre de la moneda. ej: `CLP`, `PEN` , `USD`| 
 | `{{site.currency.round}}` | `boolean` **true** o **false** | 
 
-## Pais
+## Pais (beta)
 | código | descripción |
 | ------ | ----------- |
 | `{{site.country}}` | nombre del pais. ej: `Chile`, `Perú` |
@@ -52,9 +49,7 @@ Ej.:
 
 ## Numeros de Contacto
 
-**{{ site.contact_numbers }}**
-
-Ej.:
+`{{ site.contact_numbers }}`
 
 ```html
 	<ul>
@@ -62,16 +57,6 @@ Ej.:
 		<li>{{tel}}</li>
 	{% endfor %}
 	</ul>
-```
-
-## Dirección de la Tienda
-
-**{{ site.shop_address }}**
-
-Ej.:
-
-```html
-<address>{{ site.shop_address }}</address>
 ```
 
 
@@ -87,7 +72,9 @@ Ej.:
 	
 
 
-## Metadata
+## También te puede interesar
  
-[[ Metadata ]]
+* [[ Metadata ]]
+* [[ Google Tag Manager ]]
+* [[ Facebook pixel (beta) | facebook pixel ]]
 
