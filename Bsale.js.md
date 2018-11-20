@@ -2,7 +2,7 @@
 
 # Bsale
 
-Bsale es un objecto global presente en todos los nuevos templates. Tiene como propósito ser un intermediario en la comunicación con la API de Bsale y herramientas de tracking.
+Bsale es un objecto global presente en todos los nuevos templates. Tiene como propósito ser un intermediario en la comunicación con la API de Bsale y herramientas de tracking y brinda información acerca del sitio.
 
 ## Propiedades
 
@@ -39,7 +39,7 @@ Bsale.getCart(function callback(data) {
 ```
 #### Parámetros
 ##### callback
-Funcion que se va a ejecutar cuando se obtenga el carro desde la sesión o la API.
+Funcion que se va a ejecutar cuando se obtenga el carro desde la sesión o la API. Como único argumento recibe un objecto con el carro.
 
 ### addToCart()
 ### updateCart()
