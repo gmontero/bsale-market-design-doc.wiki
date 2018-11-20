@@ -157,9 +157,9 @@ Opcional. Objecto que se desee guarda.
 #### Valor que retorna
 undefined o un objeto al obtener un item.
 ```js
-Bsale.store('set', 'foo', {foo: 'bar'}) // => undefined
-Bsale.store('get', 'foo')               // => { foo: 'bar' }
-Bsale.store('remove', 'foo')            // => undefined
+Bsale.store('set', 'foo', { foo: 'bar' }) // => undefined
+Bsale.store('get', 'foo')                 // => { foo: 'bar' }
+Bsale.store('remove', 'foo')              // => undefined
 ```
 
 ### createElement()
