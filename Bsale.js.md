@@ -170,7 +170,7 @@ Tag HTML que se desee crear.
 ##### [attributes]
 Opcional. Objecto con los atributos del nuevo elemento HTML.
 ##### [children]
-Opcional. Objecto que se desee guarda.
+Opcional. Elemento HTML.
 #### Valor que retorna
 Nuevo elemento HTML.
 ```js
