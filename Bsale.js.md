@@ -2,7 +2,7 @@
 
 # Bsale
 
-Bsale es un objecto global.
+Bsale es un objecto global presente en todos los nuevos templates. Tiene como propósito ser un intermediario en la comunicación con la API de Bsale y herramientas de tracking.
 
 ## Propiedades
 
@@ -23,8 +23,12 @@ Para comunicarse con la API de Bsale:
 * [checkout()](#checkout)
 
 Para enviar eventos personalizados a Google Tag Manager y Facebook Pixel:
-* [tagmanager()](#tagmanager)
+* [store()](#store)
 * [pixel()](#pixel)
+
+Helpers:
+* [tagmanager()](#tagmanager)
+* [createElement()](#createElement)
 
 ### getCart()
 Obtener el carro guardado en sessionStorage o desde la API
@@ -44,3 +48,5 @@ Funcion que se va a ejecutar cuando se obtenga el carro desde la sesión o la AP
 ### checkout()
 ### tagmanager()
 ### pixel()
+### store()
+### createElement()
