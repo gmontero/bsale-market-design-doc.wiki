@@ -31,15 +31,16 @@ Helpers:
 * [createElement()](#createElement)
 
 ### getCart()
-Obtener el carro guardado en sessionStorage o desde la API
-```js
-Bsale.getCart(function callback(data) {
-    // retorna un json con el carro
-})
-```
+Obtener el carro si fue almacenado en sessionStorage o desde la API
 #### Parámetros
 ##### callback
-Funcion que se va a ejecutar cuando se obtenga el carro desde la sesión o la API. Como único argumento recibe un objecto con el carro.
+Función que se va a ejecutar cuando se obtenga el carro desde la sesión o la API. Como único argumento recibe un objecto con el carro.
+```js
+Bsale.getCart(function (data) {
+    // data es un json con el carro
+    // el cual tiene la siguiente estructura: {total: 0, items: 0, mgs: "*/*  "}
+})
+```
 
 ### addToCart()
 ### updateCart()
