@@ -174,10 +174,10 @@ Opcional. Texto o elemento HTML (puede ser un elemento retornado por este mismo 
 #### Valor que retorna
 Nuevo elemento HTML.
 ```js
-Bsale.createElement('div')
-Bsale.createElement('button', { id: 'button' })
-Bsale.createElement('h1', null, 'Título')
-Bsale.createElement('div', { className: 'row' }, (
+Bsale.createElement('div')                         // => <div></div>
+Bsale.createElement('button', { id: 'button' })    // => <button id="button"></button>
+Bsale.createElement('h1', null, 'Título')          // => <h1>Título</h1>
+Bsale.createElement('div', { className: 'row' }, ( // => <div class="row"><div class="col"></div></div>
   Bsale.createElement('div', { className: 'col' })
 ))
 ```
