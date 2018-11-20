@@ -20,7 +20,7 @@ String con el idioma de la tienda.
 ##### currency
 String con el símbolo de la moneda de la tienda.
 ##### nav
-Object con la configuración de la barra de navegación.
+Objecto con la configuración de la barra de navegación.
 ##### css
 Array con las librerías que se cargarán una vez todo el sitiohaya cargado.
 ```js
@@ -35,9 +35,9 @@ Bsale.config.site.css      // => [/* librerías */]
 Objecto con la configuración de la vista de producto.
 #### Propiedades
 ##### stock
-Object con los mensajes que se muestran de stock y límites bajo stock y máximo de productos que se pueden agregar.
+Objecto con los mensajes que se muestran de stock y límites bajo stock y máximo de productos que se pueden agregar.
 ##### slider
-Object con la configuración de todos los slider.
+Objecto con la configuración de todos los slider.
 ```js
 Bsale.config.product.stock.full        // => '&#10003; Disponible' (cuando el stock es mayor a "break")
 Bsale.config.product.stock.min         // => 'Pocas unidades' (cuando el stock es menor a "break")
