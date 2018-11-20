@@ -32,18 +32,25 @@ Helpers:
 
 ### getCart()
 Obtener items y valor total del carro
+#### Parámetros
+##### callback
+Función que se va a ejecutar cuando se obtenga el carro. Como único argumento recibe un objeto con el carro.
 ```js
 Bsale.getCart(function (data) {
     // data es un json con el carro
     // el cual tiene la siguiente estructura: {total: 0, items: 0, mgs: "*/*  "}
 })
 ```
-#### Parámetros
-##### callback
-Función que se va a ejecutar cuando se obtenga el carro. Como único argumento recibe un objeto con el carro.
 
 ### addToCart()
 Agregar un item al carro. Aumáticamente envía el evento a las herramientas de tracking.
+#### Parámetros
+##### variante de producto
+Id de la variante del producto.
+##### cantidad
+Cantidad que se desee agregar al carro.
+##### callback
+Función que se va a ejecutar cuando responda la API de Bsale. Como único argumento recibe un objeto con la respuesta del servidor.
 ```js
 Bsale.addToCart(222, 1, function (data) {
     // data es un json con el status de la petición
@@ -52,16 +59,16 @@ Bsale.addToCart(222, 1, function (data) {
     // el máximo de productos que se pueden comprar
 })
 ```
-#### Parámetros
-##### variante de producto
-Id de la variante del producto.
-##### cantidad
-Cantidad que se desee agregar al carro.
-##### callback
-Función que se va a ejecutar cuando responda la API de Bsale. Como único argumento recibe un objeto con la respuesta del servidor.
 
 ### updateCart()
 Actualizar un item en el carro. Aumáticamente envía el evento a las herramientas de tracking.
+#### Parámetros
+##### item
+Id del producto en el carro.
+##### cantidad
+Cantidad para actualizar.
+##### callback
+Función que se va a ejecutar cuando responda la API de Bsale. Como único argumento recibe un objeto con la respuesta del servidor.
 ```js
 Bsale.updateCart(111, 2, function (data) {
     // data es un json con el status de la petición
@@ -70,27 +77,20 @@ Bsale.updateCart(111, 2, function (data) {
     // el máximo de productos que se pueden comprar
 })
 ```
-#### Parámetros
-##### item
-Id del producto en el carro.
-##### cantidad
-Cantidad para actualizar.
-##### callback
-Función que se va a ejecutar cuando responda la API de Bsale. Como único argumento recibe un objeto con la respuesta del servidor.
 
 ### removeFromCart()
 Remover un item del carro. Aumáticamente envía el evento a las herramientas de tracking.
+#### Parámetros
+##### item
+Id del producto en el carro.
+##### callback
+Función que se va a ejecutar cuando responda la API de Bsale. Como único argumento recibe un objeto con la respuesta del servidor.
 ```js
 Bsale.removeFromCart(111, function (data) {
     // data es un json con el status de la petición
     // la cual será "ok", si se eliminó correctamente
 })
 ```
-#### Parámetros
-##### item
-Id del producto en el carro.
-##### callback
-Función que se va a ejecutar cuando responda la API de Bsale. Como único argumento recibe un objeto con la respuesta del servidor.
 
 ### productClick()
 ### checkout()
