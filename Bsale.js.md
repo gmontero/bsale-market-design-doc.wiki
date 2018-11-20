@@ -170,9 +170,14 @@ Tag HTML que se desee crear.
 ##### [attributes]
 Opcional. Objecto con los atributos del nuevo elemento HTML.
 ##### [children]
-Opcional. Elemento HTML.
+Opcional. Texto o elemento HTML (puede ser un elemento retornado por este mismo método; al agregar clases como atributo, es necesario pasar la propiedad como "className").
 #### Valor que retorna
 Nuevo elemento HTML.
 ```js
-Bsale.store('div', {id: 'div'})
+Bsale.createElement('div')
+Bsale.createElement('button', { id: 'button' })
+Bsale.createElement('h1', null, 'Título')
+Bsale.createElement('div', { className: 'row' }, (
+  Bsale.createElement('div', { className: 'col' })
+))
 ```
