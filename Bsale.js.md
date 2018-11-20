@@ -31,18 +31,35 @@ Helpers:
 * [createElement()](#createElement)
 
 ### getCart()
-Obtener el carro si fue almacenado en sessionStorage o desde la API
-#### Parámetros
-##### callback
-Función que se va a ejecutar cuando se obtenga el carro desde la sesión o la API. Como único argumento recibe un objecto con el carro.
+Obtener items y valor total del carro
 ```js
 Bsale.getCart(function (data) {
     // data es un json con el carro
     // el cual tiene la siguiente estructura: {total: 0, items: 0, mgs: "*/*  "}
 })
 ```
+#### Parámetros
+##### callback
+Función que se va a ejecutar cuando se obtenga el carro. Como único argumento recibe un objeto con el carro.
 
 ### addToCart()
+Agregar un item al carro. Aumáticamente envía el evento a las herramientas de tracking.
+```js
+Bsale.addToCart(123, 1, function (data) {
+    // data es un json con el status de la petición
+    // la cual puede ser "ok" si se agregó correctamente
+    // o "non_stock", si no hay stock suficiente, o si la cantidad exede 
+    // el máximo de productos que se pueden comprar
+})
+```
+#### Parámetros
+##### variante de producto
+Id de la variante del producto.
+##### cantidad
+Cantidad que se desee agregar al carro.
+##### callback
+Función que se va a ejecutar cuando responda la API de Bsale. Como único argumento recibe un objeto con la respuesta del servidor.
+
 ### updateCart()
 ### removeFromCart()
 ### productClick()
