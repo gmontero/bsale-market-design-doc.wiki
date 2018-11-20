@@ -35,6 +35,8 @@ Obtener items y valor total del carro.
 #### Parámetros
 ##### callback
 Función que se va a ejecutar cuando se obtenga el carro. Como único argumento recibe un objeto con el carro.
+#### Valor que retorna
+undefined.
 ```js
 Bsale.getCart(function (data) {
     // data es un json con el carro
@@ -51,6 +53,8 @@ Id de la variante del producto.
 Cantidad que se desee agregar al carro.
 ##### callback
 Función que se va a ejecutar cuando responda la API de Bsale. Como único argumento recibe un objeto con la respuesta del servidor.
+#### Valor que retorna
+undefined.
 ```js
 Bsale.addToCart(222, 1, function (data) {
     // data es un json con el status de la petición
@@ -69,6 +73,8 @@ Id del producto en el carro.
 Cantidad para actualizar.
 ##### callback
 Función que se va a ejecutar cuando responda la API de Bsale. Como único argumento recibe un objeto con la respuesta del servidor.
+#### Valor que retorna
+undefined.
 ```js
 Bsale.updateCart(111, 2, function (data) {
     // data es un json con el status de la petición
@@ -85,6 +91,8 @@ Remover un item del carro. Aumáticamente envía el evento a las herramientas de
 Id del producto en el carro.
 ##### callback
 Función que se va a ejecutar cuando responda la API de Bsale. Como único argumento recibe un objeto con la respuesta del servidor.
+#### Valor que retorna
+undefined.
 ```js
 Bsale.removeFromCart(111, function (data) {
     // data es un json con el status de la petición
@@ -97,12 +105,16 @@ Enviar evento de click en un producto dentro de una colección a las herramienta
 #### Parámetros
 ##### producto
 Id de la variante del producto.
+#### Valor que retorna
+undefined.
 ```js
 Bsale.productClick(222)
 ```
 
 ### checkout()
 Enviar evento de entrada a la vista de chackout a las herramientas de tracking.
+#### Valor que retorna
+undefined.
 ```js
 Bsale.checkout()
 ```
@@ -112,6 +124,8 @@ Enviar evento personalizado a Google Tag Manager.
 #### Parámetros
 ##### evento
 Objeto con la información del evento.
+#### Valor que retorna
+undefined.
 ```js
 Bsale.tagmanager({ event: 'purchase', data: { /* datos relevantes al evento */ } })
 ```
@@ -124,9 +138,41 @@ Nombre del evento.
 ##### data
 Objeto con la información relevante al evento.
 ##### [custom]
-Opcional. Si se desea enviar un evento personalizado,este parámetro debe ser "true", de lo contrario, puede ser omitido.
+Opcional. Si se desea enviar un evento personalizado, este parámetro debe ser true, de lo contrario, puede ser omitido.
+#### Valor que retorna
+undefined.
 ```js
 Bsale.pixel('Purchase', { /* datos relevantes al evento */ })
 ```
+
 ### store()
+Interfaz para menejar la API se sessionStorage.
+#### Parámetros
+##### action
+Acción que se desee realizar ("set", "get", "remove").
+##### item
+Nombre del item.
+##### [payload]
+Opcional. Objecto que se desee guarda.
+#### Valor que retorna
+undefined o un objeto al obtener un item.
+```js
+Bsale.store('set', 'foo', {foo: 'bar'}) // => undefined
+Bsale.store('get', 'foo')               // => {foo: 'bar'}
+Bsale.store('remove', 'foo')            // => undefined
+```
+
 ### createElement()
+Interfaz para menejar la API se sessionStorage.
+#### Parámetros
+##### type
+Tag HTML que se desee crear.
+##### [attributes]
+Opcional. Objecto con los atributos del nuevo elemento HTML.
+##### [children]
+Opcional. Objecto que se desee guarda.
+#### Valor que retorna
+Nuevo elemento HTML.
+```js
+Bsale.store('div', {id: 'div'})
+```
