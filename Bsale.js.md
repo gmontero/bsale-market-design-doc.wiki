@@ -23,11 +23,11 @@ Para comunicarse con la API de Bsale:
 * [checkout()](#checkout)
 
 Para enviar eventos personalizados a Google Tag Manager y Facebook Pixel:
-* [store()](#store)
+* [tagmanager()](#tagmanager)
 * [pixel()](#pixel)
 
 Helpers:
-* [tagmanager()](#tagmanager)
+* [store()](#store)
 * [createElement()](#createElement)
 
 ### getCart()
