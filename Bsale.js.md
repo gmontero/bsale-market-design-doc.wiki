@@ -31,7 +31,7 @@ Helpers:
 * [createElement()](#createElement)
 
 ### getCart()
-Obtener items y valor total del carro
+Obtener items y valor total del carro.
 #### Parámetros
 ##### callback
 Función que se va a ejecutar cuando se obtenga el carro. Como único argumento recibe un objeto con el carro.
@@ -45,7 +45,7 @@ Bsale.getCart(function (data) {
 ### addToCart()
 Agregar un item al carro. Aumáticamente envía el evento a las herramientas de tracking.
 #### Parámetros
-##### variante de producto
+##### producto
 Id de la variante del producto.
 ##### cantidad
 Cantidad que se desee agregar al carro.
@@ -93,8 +93,40 @@ Bsale.removeFromCart(111, function (data) {
 ```
 
 ### productClick()
+Enviar evento de click en un producto dentro de una colección a las herramientas de tracking.
+#### Parámetros
+##### producto
+Id de la variante del producto.
+```js
+Bsale.productClick(222)
+```
+
 ### checkout()
+Enviar evento de entrada a la vista de chackout a las herramientas de tracking.
+```js
+Bsale.checkout()
+```
+
 ### tagmanager()
+Enviar evento personalizado a Google Tag Manager.
+#### Parámetros
+##### evento
+Objeto con la información del evento.
+```js
+Bsale.tagmanager({ event: 'purchase', data: { /* datos relevantes al evento */ } })
+```
+
 ### pixel()
+Enviar evento personalizado a Facebook Pixel.
+#### Parámetros
+##### evento
+Nombre del evento.
+##### data
+Objeto con la información relevante al evento.
+##### [custom]
+Opcional. Si se desea enviar un evento personalizado,este parámetro debe ser "true", de lo contrario, puede ser omitido.
+```js
+Bsale.pixel('Purchase', { /* datos relevantes al evento */ })
+```
 ### store()
 ### createElement()
