@@ -5,6 +5,7 @@ Si el ocurren problemas en la imprementación del slider/carrusel puedes crear u
 ### Componente
 
 ```html
+
 <div id="slider-{{ slider.id }}" 
      class="owl-carousel owl-theme c-standard-slider owl-fix"
      data-name="{{ slider.name }}" 
@@ -28,6 +29,7 @@ Si el ocurren problemas en la imprementación del slider/carrusel puedes crear u
         {% endif %}
    {% endfor %}
 </div>
+
 <script>
     $(document).ready(function(){
         var config = {{ slider.options }};
@@ -44,17 +46,12 @@ Si el ocurren problemas en la imprementación del slider/carrusel puedes crear u
         function stopVideo(e){
             $(e.target).find('iframe').remove();
         }
+        config.onInitialized = x
+        config.onResized = x
+        config.onTranslate = stopVideo
+        // aqui
         $("#slider-{{ slider.id }}").owlCarousel(
-            {
-                items: config.items,
-                autoPlay: 5000,
-                stopOnHover: true,
-                video:true,
-                nav: config.nav,
-                onInitialized: x,
-                onResized: x,
-                onTranslate: stopVideo 
-            }
+            config
         );
     });
 </script>
