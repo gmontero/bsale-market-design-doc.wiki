@@ -3,6 +3,9 @@ Cada sitio tiene variables generales que puedes se llamadas para generar algunas
 
 | codigó | descripción |
 | ------ | ----------- |
+| `{{site.name}}` | Nombre de la pagina |
+| `{{site.url}}` | Dirección `url` del sitio `nombrepagina.com`|
+| `{{canonical_url}}` | Dirección `url` del sitio `https://nombrepagina.com/` |
 | `{{ site.logo }}` | enlace de la imagen del logo |
 | `{{ site.favicon }}` | enlace de la imagen del favicon |
 | `{{ site.description }}` | descripción del sitio |
