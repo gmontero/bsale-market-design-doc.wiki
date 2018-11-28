@@ -212,4 +212,26 @@ Se utiliza:
 	{{product.discount_cant}}
 	{{product.final_price}}
 {% endfor%}
+```
+## Atributos del producto
 
+```html
+    {% assign deleteAttibutes = "Material,Color" | split: ',' %}
+    {%assign flagAttr = false %}
+    {% for attr in product.attributes %}
+        {% for del in deleteAttibutes %}
+            {% if attr[0] == del %}
+                {%assign flagAttr = true %}
+                {{break}}
+            {% endif %}
+        {% endfor %}
+        {%if flagAttr == false%}
+            <!-- aqui escribe tu attr -->
+            {% for val in attr[1].values %}
+                {{attr[1].name}}: {{val}}
+            {% endfor %}
+            <!-- aqui escribe tu attr -->
+        {%endif%}
+        {%assign flagAttr = false %}
+    {% endfor %}
+```
