@@ -24,8 +24,13 @@
    {% assign social_network = element[1] %}
    {% assign rs_title = rrss.title | downcase %}
    {% if rs_title == 'whatsapp' %}
-      <a class="btn" 
+      <a class="btn d-none d-sm-inline-block" 
          href="https://web.whatsapp.com/send?phone={{ rrss.value | replace: "+", ""}}"
+         target="_blank" title="enviar whatsapp" rel="me nofollow">
+            <i class="fab fa-{{ rs_title }} fa-2x" aria-hidden="true"></i>
+      </a>
+      <a class="btn d-inline-block d-sm-none" 
+         href="https://api.whatsapp.com/send?phone={{ rrss.value | replace: "+", ""}}"
          target="_blank" title="enviar whatsapp" rel="me nofollow">
             <i class="fab fa-{{ rs_title }} fa-2x" aria-hidden="true"></i>
       </a>
