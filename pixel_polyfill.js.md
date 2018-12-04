@@ -1,3 +1,4 @@
+```js
 (function () {
 
     function track(event, data) {
@@ -26,3 +27,4 @@
         }
     })
 })()
+```
