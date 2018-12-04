@@ -1,3 +1,9 @@
+<sub><sup>[[Archivos]] > Bsale.js</sup></sub>
+
+# Facebook Pixel "polyfill"
+
+dgdgdgdf
+
 ```js
 (function () {
 
