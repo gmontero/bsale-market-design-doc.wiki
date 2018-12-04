@@ -27,6 +27,7 @@
   * [[Bsale.js]]
   * [[config.js]]
   * [[script.js]]
+  * [[pixel_polyfill.js]]
   
 ## _[[Trabajar con framework | Utilizar framework JS en Liquid (Mustache, Handlebars, Vue etc...)]]_
   
