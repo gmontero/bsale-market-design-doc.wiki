@@ -163,7 +163,7 @@ Bsale.store('remove', 'foo')              // => undefined
 ```
 
 ### createElement()
-Interfaz para menejar la API se sessionStorage.
+Interfaz para crear elementos HTML.
 #### Parámetros
 ##### type
 Tag HTML que se desee crear.
