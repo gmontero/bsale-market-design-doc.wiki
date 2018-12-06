@@ -27,7 +27,6 @@ Para enviar eventos personalizados a Google Tag Manager y Facebook Pixel:
 * [pixel()](#pixel)
 
 Helpers:
-* [store()](#store)
 * [createElement()](#createElement)
 
 ### getCart()
@@ -143,23 +142,6 @@ Opcional. Si se desea enviar un evento personalizado, este parámetro debe ser t
 undefined.
 ```js
 Bsale.pixel('Purchase', { /* datos relevantes al evento */ })
-```
-
-### store()
-Interfaz para menejar la API se sessionStorage.
-#### Parámetros
-##### action
-Acción que se desee realizar ("set", "get", "remove").
-##### item
-Nombre del item.
-##### [payload]
-Opcional. Objecto que se desee guarda.
-#### Valor que retorna
-undefined o un objeto al obtener un item.
-```js
-Bsale.store('set', 'foo', { foo: 'bar' }) // => undefined
-Bsale.store('get', 'foo')                 // => { foo: 'bar' }
-Bsale.store('remove', 'foo')              // => undefined
 ```
 
 ### createElement()
