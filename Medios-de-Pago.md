@@ -8,7 +8,7 @@
 ```html
 {% for pay in pay_types %}
    {% if pay.image != null %}
-       <img src="{{pay.image | image_url: 'S' }}" title="{{pay.name}}" alt="{{pay.name}}">
+       <img src="{{pay.image}}" title="{{pay.name}}" alt="{{pay.name}}">
    {% else %}
       {{pay.name}}
    {%endif%}
