@@ -11,7 +11,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
         "@graph": [
             {
                 "@type": "Store",
-      		    "name": "{{'name'|site}}",
+      		    "name": "{{site.name}}",
       		    "description": "{{site.description}}.",
                 "telephone": [{% for tel in site.contact_numbers %}"{{tel}}"{% unless forloop.last%},{%endunless%}{%endfor%}],
                 "priceRange": "$$",
@@ -65,7 +65,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                         "availability": "http://schema.org/InStock",
                         "seller": {
                             "@type": "Organization",
-                            "name": "{{ 'url' | site }}"
+                            "name": "{{ site.url }}"
                         }{% comment %}seller{% endcomment %}
                     }{% comment %}offer{% endcomment %}
                 },{
@@ -109,7 +109,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                             "position": 1,
                             "item": {
                                 "@id": "{%if current_url contains https%}https{%else%}http{%endif%}://{{'url'| site}}",
-                                "name": "{{'url'| site}}"
+                                "name": "{{site.url}}"
                             }
                         },{
                             "@type": "ListItem",
