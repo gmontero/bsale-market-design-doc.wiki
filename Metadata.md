@@ -11,7 +11,7 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
     <meta charset="utf-8"/>
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="chrome_color">
+    <meta name="theme-color" content="{{chrome_color}}">
     <meta name="twitter:card" content="summary">
     <meta name="autor" content="Imaginex" />
     <meta name="generator" content="BsaleMarket" />
