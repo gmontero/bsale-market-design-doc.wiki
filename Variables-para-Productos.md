@@ -215,7 +215,7 @@ Se utiliza:
 ```
 ## Atributos del producto
 
-```html
+```js
     {% assign deleteAttributes = "Material,Color" | split: ',' %}
     
     {% for attr in product.attributes %}
