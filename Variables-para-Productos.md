@@ -216,10 +216,11 @@ Se utiliza:
 ## Atributos del producto
 
 ```html
-    {% assign deleteAttibutes = "Material,Color" | split: ',' %}
-    {%assign flagAttr = false %}
+    {% assign deleteAttributes = "Material,Color" | split: ',' %}
+    
     {% for attr in product.attributes %}
-        {% for del in deleteAttibutes %}
+        {%assign flagAttr = false %}
+        {% for del in deleteAttributes %}
             {% if attr[0] == del %}
                 {%assign flagAttr = true %}
                 {{break}}
@@ -232,6 +233,5 @@ Se utiliza:
             {% endfor %}
             <!-- aqui escribe tu attr -->
         {%endif%}
-        {%assign flagAttr = false %}
     {% endfor %}
 ```
