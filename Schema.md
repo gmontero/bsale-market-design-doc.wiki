@@ -19,7 +19,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                 "address": {
                     {% comment %}casamatris{% endcomment %}
                     "@type": "PostalAddress",
-                    "addressCountry": "CL",
+                    "addressCountry": "{% if site.currency.decimals == "CLP" %}CL{%else%}PE{%endif%}",
                     "streetAddress": "{{site.shop_address}}"
                 }
                 
@@ -27,7 +27,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
             {
                 {% comment %}empresa{% endcomment %}
       		    "@type": "Organization",
-      		    "url": "{%if current_url contains https%}https{%else%}http{%endif%}://{{'url'| site}}",
+      		    "url": "{{canonical_url}}",
       		    "logo": "{{site.logo}}",
       		    "contactPoint": [{
         		    "@type": "ContactPoint",
@@ -75,8 +75,8 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                             "@type": "ListItem",
                             "position": 1,
                             "item": {
-                                "@id": "{%if current_url contains https%}https{%else%}http{%endif%}://{{'url'| site}}",
-                                "name": "{{'url'| site}}"
+                                "@id": "{{canonical_url}}",
+                                "name": "{{site.url}}"
                             }
                         },{
                             "@type": "ListItem",
@@ -135,7 +135,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                                 "item": {
                                     "@type": "product",
                                     "name": "{{col.tg_display_name | replace: '"','&#34;'}}",
-                                    "url": "{%if current_url contains https%}https{%else%}http{%endif%}://{{'url'| site}}{{link}}#product-{{col.id}}",
+                                    "url": "{{canonical_url}}{{link}}#product-{{col.id}}",
                                     "image": "{{col.tg_url_image | image_url}}"
                                 }
                             }
@@ -147,10 +147,10 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                 {
         	        {% comment %}busqueda{% endcomment %}
             	    "@type": "WebSite",
-          		    "url": "{%if current_url contains https%}https{%else%}http{%endif%}://{{'url'| site}}",
+          		    "url": "{{canonical_url}}",
           		    "potentialAction": {
            			    "@type": "SearchAction",
-            			"target": "{%if current_url contains https%}https{%else%}http{%endif%}://{{'url'| site}}/search?search_text={search_term_string}",
+            			"target": "{{canonical_url}}/search?search_text={search_term_string}",
             		    "query-input": "required name=search_term_string"
                     }
                 }
