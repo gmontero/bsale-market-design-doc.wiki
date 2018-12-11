@@ -59,7 +59,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                     {% comment %}sku{% endcomment %}
                     "offers": {
                         "@type": "Offer",
-                        "priceCurrency": "CLP",
+                        "priceCurrency": "{{site.currency.isoCode}}",
                         "price": "{{ product.final_price}}",
                         "itemCondition": "http://schema.org/UsedCondition",
                         "availability": "http://schema.org/InStock",
