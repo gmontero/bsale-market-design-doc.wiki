@@ -14,8 +14,9 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
     <meta name="theme-color" content="{{chrome_color}}">
     <meta name="twitter:card" content="summary">
     <meta name="autor" content="Imaginex" />
-    <meta name="generator" content="BsaleMarket" />
+    <meta name="generator" content="Bsale" />
     <meta name="twitter:site" content="{{twitter_user}}">
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
 <!-- canonical -->
     <link rel="canonical" href="{{current_url}}"/>
     <meta property="og:url" content="{{current_url}}">
