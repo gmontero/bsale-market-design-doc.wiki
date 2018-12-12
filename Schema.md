@@ -12,7 +12,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
             {
                 "@type": "Store",
       		    "name": "{{site.name}}",
-      		    "description": "{{site.description}}.",
+      		    "description": "{{site.description | replace:'"',''}}.",
                 "telephone": [{% for tel in site.contact_numbers %}"{{tel}}"{% unless forloop.last%},{%endunless%}{%endfor%}],
                 "priceRange": "$$",
       		    "image": "{{ site.logo| image_url: 'O' }}",
@@ -43,7 +43,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                     {% comment %}producto{% endcomment %}
                     "@type": "Product",
                     "name": "{{ product.tg_display_name }}",
-                    "description": "{{product.description | strip_html}}",
+                    "description": "{{product.description | strip_html | replace: '"',''}}",
                     "image":[{% for i in images %}
                                 "{{ i.imagen_url}}" {% if forloop.last %}{% else %},{% endif %}
                             {% endfor %}],
@@ -126,7 +126,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                 {
                     "@type": "ItemList",
                     "name": "{{title| replace: '"','&#34;'}}",
-                    "description": "{%if collection.description.size > 0%}{{collection.description}}{%else%}{{collection_description}}{%endif%}",
+                    "description": "{%if collection.description.size > 0%}{{collection.description | replace: '"',''}}{%else%}{{collection_description | replace:'"',''}}{%endif%}",
                     "itemListElement": [
                         {% for col in collection %}
                             {
