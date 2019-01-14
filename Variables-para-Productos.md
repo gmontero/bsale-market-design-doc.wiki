@@ -122,7 +122,7 @@ Si por el contrario necesitas información más detalla del stock como las tiend
       {{st.office}}
       {{st.quantity}}
       {{st.quantityReserved}}
-      {{st.quantityAvilibrable}}
+      {{st.quantityAvailable}}
    {% endfor %}
 {% endfor %}
 
@@ -133,7 +133,7 @@ Si por el contrario necesitas información más detalla del stock como las tiend
 | `{{st.office}}` | Nombre de la Sucursal |
 | `{{st.quantity}}` | Stock en la Sucursal |
 | `{{st.quantityReserved}}` | Stock reservados, en carros pero no comprados |
-| `{{st.quantityAvilibrable}}` | Stock habiliados |
+| `{{st.quantityAvailable}}` | Stock habiliados |
 
 ## Imágenes:
 Corresponde a un grupo/arreglo de imágenes del producto.
