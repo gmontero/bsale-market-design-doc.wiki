@@ -3,9 +3,9 @@
 Este componente debe ponerlo dentro del [[Componente Head]], en el están todas las descripciones necesarias para que tu sitio sea encontrado por **google** y compartido en **redes sociales**.
 
 ```html
-{% assign twitter_user = 'name' | site %}{% for rrss in site.social_networks %}{% if rrss.value contains 'https://twitter.com/' %}{% assign twitter_user = rrss.value | replace: 'https://twitter.com/', '@' %}{%elsif rrss.value contains 'http://twitter.com/' %}{% assign twitter_user = rrss.value | replace: 'http://twitter.com/', '@' %}{% endif %}{% endfor %}
+{% assign twitter_user = site.name %}{% for rrss in site.social_networks %}{% if rrss.value contains 'https://twitter.com/' %}{% assign twitter_user = rrss.value | replace: 'https://twitter.com/', '@' %}{%elsif rrss.value contains 'http://twitter.com/' %}{% assign twitter_user = rrss.value | replace: 'http://twitter.com/', '@' %}{% endif %}{% endfor %}
 {% capture collection_description %}{{title}}: {%for product in collection%}{{product.tg_display_name}}{% if forloop.last%}.{%else%}, {%endif%}{%endfor%}{%endcapture%}
-{% capture site_description %}{%if site.description.size > 0%}{{site.description}}{%elsif site.contact_numbers.size > 0 or site.shop_address.size > 0 %}{{'name' | site}} {{site.shop_address}} {% for tel in site.contact_numbers %}{{tel}}{%unless forloop.last%} - {%endunless%}{%endfor%}{%else%}{{'name'|site}}{%endif%}{%endcapture%}
+{% capture site_description %}{%if site.description.size > 0%}{{site.description}}{%elsif site.contact_numbers.size > 0 or site.shop_address.size > 0 %}{{site.name}} {{site.shop_address}} {% for tel in site.contact_numbers %}{{tel}}{%unless forloop.last%} - {%endunless%}{%endfor%}{%else%}{{site.name}}{%endif%}{%endcapture%}
 {% assign chrome_color = '#c4c4c4' %}<!-- color de barra de chrome, por defecto gris-->
 <!--meta generico -->
     <meta charset="utf-8"/>
@@ -20,7 +20,7 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
 <!-- canonical -->
     <link rel="canonical" href="{{current_url}}"/>
     <meta property="og:url" content="{{current_url}}">
-    <meta property="og:site_name" content="{{ 'name' | site }}" />
+    <meta property="og:site_name" content="{{ site.name }}" />
 <!-- robots --> 
     {% if current_url contains 'bsalemarket.com' %}
         <meta name="robots" content="noindex, nofollow" />
@@ -47,7 +47,7 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
 {%if current_url contains 'product/' %}
     <!-- meta producto-->
         <meta property="og:type" content="product">
-        <title>{{product.title}} | {{ 'name' | site }}</title>
+        <title>{{product.title}} | {{ site.name }}</title>
         <meta name="twitter:title" content="{{product.title}}"/>
         <meta property="og:title" content="{{product.title}}"/>
         <!--description-->
@@ -61,7 +61,7 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
 {%elsif current_url contains '/article/' %}
     <!-- meta articulo -->
         <meta property="og:type" content="article">
-        <title>{{title}} | {{ 'name' | site }}</title>
+        <title>{{title}} | {{ site.name }}</title>
         <meta name="twitter:title" content="{{title}}"/>
         <meta property="og:title" content="{{title}}"/>
         <!--description-->
@@ -76,11 +76,11 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
     <!-- meta brand, collection, search -->
         <meta property="og:type" content="website">
         {% if current_url contains 'search_text=' %}
-            <title>Busqueda: {{title}} | {{ 'name' | site }}</title>
+            <title>Busqueda: {{title}} | {{ site.name }}</title>
             <meta name="twitter:title" content="Busqueda: {{title}}"/>
             <meta property="og:title" content="Busqueda: {{title}}"/>
         {% else %}
-            <title>{{title}} | {{ 'name' | site }}</title>
+            <title>{{title}} | {{ site.name }}</title>
             <meta name="twitter:title" content="{{title}}"/>
             <meta property="og:title" content="{{title}}"/>
         {% endif %}
@@ -97,7 +97,7 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
 {%elsif current_url contains '/form/' %}
     <!-- meta formulario -->
         <meta property="og:type" content="website">
-        <title>{{title}} | {{ 'name' | site }}</title>
+        <title>{{title}} | {{ site.name }}</title>
         <meta name="twitter:title" content="{{title}}"/>
         <meta property="og:title" content="{{title}}"/>
         <!--description-->
@@ -111,9 +111,9 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
 {%elsif current_url contains '/cart/' %}
     <!-- carro -->
         <meta property="og:type" content="website">
-        <title>Carro ({% if items %}{{items}}{%else%}0{%endif%}) | {{ 'name' | site }}</title>
-        <meta name="twitter:title" content="Tengo {{items}} mi carro en {{ 'name' | site }}"/>
-        <meta property="og:title" content="Tengo {{items}} mi carro en {{ 'name' | site }}"/>
+        <title>Carro ({% if items %}{{items}}{%else%}0{%endif%}) | {{ site.name }}</title>
+        <meta name="twitter:title" content="Tengo {{items}} mi carro en {{ site.name }}"/>
+        <meta property="og:title" content="Tengo {{items}} mi carro en {{ site.name }}"/>
         <!-- description -->
         <meta name="description" content="{{site.description}}">
         <meta name="twitter:description" content="{{site.description}}">
@@ -125,7 +125,7 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
 {%elsif current_url contains '/sheet/' %}
     <!-- sheet -->
         <meta property="og:type" content="website">
-        <title>{{title}} | {{ 'name' | site }}</title>
+        <title>{{title}} | {{ site.name }}</title>
         <meta name="twitter:title" content="{{title}}"/>
         <meta property="og:title" content="{{title}}"/>
         <!--description-->
@@ -139,9 +139,9 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
 {%else%}
 <!-- meta home -->
         <meta property="og:type" content="website">
-        <title>{{ 'name' | site }} </title>
-        <meta name="twitter:title" content="{{ 'name' | site }}"/>
-        <meta property="og:title" content="{{ 'name' | site }}"/>
+        <title>{{ site.name }}</title>
+        <meta name="twitter:title" content="{{ site.name }}"/>
+        <meta property="og:title" content="{{ site.name }}"/>
         <!--description-->
         <meta name="description" content="{{site.description}}">
         <meta name="twitter:description" content="{{site.description}}">
