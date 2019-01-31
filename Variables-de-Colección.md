@@ -86,7 +86,7 @@ Para obtener el stock del producto debes definir una nueva variable dentro del a
 
 ```js
 {% for product in collection %}
-   {% assign producto_stock = product.id | get_product_stock %} // define la variable producto_stock
+   {% assign product_stock = product.id | get_product_stock %} // define la variable producto_stock
    {{ product_stock }} // llama a la variable
 {% endfor %}
 ```
