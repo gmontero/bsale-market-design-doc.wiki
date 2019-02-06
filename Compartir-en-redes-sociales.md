@@ -9,6 +9,7 @@
 * [[pinterest | Compartir-en-redes-sociales#pinterest]]
 * [[tumblr | Compartir-en-redes-sociales#tumblr]]
 * [[linkedin | Compartir-en-redes-sociales#linkedin]]
+* [[Whatsapp | Whatsapp-share---boton-compartir ]]
 
 
 ## Facebook
