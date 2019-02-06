@@ -10,10 +10,14 @@
    </a>
    <script>
       (function () {
-         if(navigator.userAgent.toLowerCase().indexOf('firefox') > -1 && navigator.userAgent.toLowerCase().indexOf('mobile') < 0 ){
-            var firefox = document.querySelector('a[href^="https://api.whatsapp.com/send"]')
-            firefox.href = firefox.href.replace('api', 'web')
-          }
+         try{
+            if(navigator.userAgent.toLowerCase().indexOf('firefox') > -1 && navigator.userAgent.toLowerCase().indexOf('mobile') < 0 ){
+               var firefox = document.querySelector('a[href^="https://api.whatsapp.com/send"]')
+               firefox.href = firefox.href.replace('api', 'web')
+            }
+         }catch(ex){
+            console.log(ex.Message)
+         }
        })()
    </script>
 ```
@@ -27,10 +31,14 @@
 </a>
    <script>
       (function () {
-         if(navigator.userAgent.toLowerCase().indexOf('firefox') > -1 && navigator.userAgent.toLowerCase().indexOf('mobile') < 0 ){
-            var firefox = document.querySelector('a[href^="https://api.whatsapp.com/send"]')
-            firefox.href = firefox.href.replace('api', 'web')
-          }
+          try{
+            if(navigator.userAgent.toLowerCase().indexOf('firefox') > -1 && navigator.userAgent.toLowerCase().indexOf('mobile') < 0 ){
+               var firefox = document.querySelector('a[href^="https://api.whatsapp.com/send"]')
+               firefox.href = firefox.href.replace('api', 'web')
+            }
+         }catch(ex){
+            console.log(ex.Message)
+         }
        })()
    </script>
 ```
@@ -47,10 +55,14 @@
    </a>
    <script>
       (function () {
-         if(navigator.userAgent.toLowerCase().indexOf('firefox') > -1 && navigator.userAgent.toLowerCase().indexOf('mobile') < 0 ){
-            var firefox = document.querySelector('a[href^="https://api.whatsapp.com/send"]')
-            firefox.href = firefox.href.replace('api', 'web')
-          }
+          try{
+            if(navigator.userAgent.toLowerCase().indexOf('firefox') > -1 && navigator.userAgent.toLowerCase().indexOf('mobile') < 0 ){
+               var firefox = document.querySelector('a[href^="https://api.whatsapp.com/send"]')
+               firefox.href = firefox.href.replace('api', 'web')
+            }
+         }catch(ex){
+            console.log(ex.Message)
+         }
        })()
    </script>
 ```
