@@ -14,7 +14,7 @@
        })()
    </script>
 ```
-## Compartir Articulo
+## Compartir Artículo
 
 ```html
 <a href="https://api.whatsapp.com/send?text={{current_url}}"
