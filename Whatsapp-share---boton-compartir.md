@@ -2,7 +2,10 @@
 
 ```html
 {%capture wsp%} {{product.title}} {{ product.descripction }} {{ product.finalPrice | money_filter }} | {{current_url}}{%endcapture%}
-   <a href="https://api.whatsapp.com/send?text={{wsp}}" target="_blank" title="Compartir en Whatsapp">
+   <a href="https://api.whatsapp.com/send?text={{wsp}}"
+      rel="nofollow noopener noreferrer"
+      target="_blank" 
+      title="Compartir en Whatsapp">
       <i class="fab fa-2x fa-whatsapp"></i>
    </a>
    <script>
@@ -18,6 +21,7 @@
 
 ```html
 <a href="https://api.whatsapp.com/send?text={{current_url}}"
+   rel="nofollow noopener noreferrer"
    target="_blank" title="Compartir en Whatsapp">
       <i class="fab fa-2x fa-whatsapp"></i>
 </a>
@@ -36,6 +40,7 @@
 ```html
 {%capture wsp%} +56 9 8765 4321{%endcapture%}
    <a href="https://api.whatsapp.com/send?phone={{wsp | replace: " ", "" | replace: "+",""}}"
+      rel="nofollow noopener noreferrer"  
       target="_blank" 
       title="Contacto">
       <i class="fab fa-2x fa-whatsapp"></i>
