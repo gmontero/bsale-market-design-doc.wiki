@@ -7,10 +7,8 @@
 * [[facebook | Compartir-en-redes-sociales#facebook]]
 * [[twitter | Compartir-en-redes-sociales#twitter]]
 * [[pinterest | Compartir-en-redes-sociales#pinterest]]
-* [[google | Compartir-en-redes-sociales#google-]]
 * [[tumblr | Compartir-en-redes-sociales#tumblr]]
 * [[linkedin | Compartir-en-redes-sociales#linkedin]]
-
 
 
 ## Facebook
@@ -59,39 +57,6 @@
 ```html
 <a href="http://pinterest.com/pin/create/button/?url={{current_url}}&media={{product.defaultImage | image_url: 'O'}}&description={{product.title}}{{' '}}{{product.description | strip_html}}" target="_blank" rel="external nofollow">
          <i class="fab fa-pinterest"></i>
-</a>
-```
-
-## Google +
-
-### Font awesome 4
-```html
-<a href="https://plus.google.com/share?url={{current_url}}" target="_blank" rel="external nofollow" >
-   <i class="fa fa-google-plus" aria-hidden="true"></i>
-</a>
-```
-
-### Font awesome 5
-```html
-<a href="https://plus.google.com/share?url={{current_url}}" target="_blank" rel="external nofollow" >
-   <i class="fab fa-google-plus" aria-hidden="true"></i>
-</a>
-```
-
-## Whatsapp
-
-### Font awesome 4
-```html
-{%capture wsp%}{{product.title}} {{ product.descripction }} {{ product.finalPrice | money_filter }} {{product.link}}{%endcapture%}
-<a title="Compartir en Whatsapp" href="https://web.whatsapp.com/send?text={{wsp}}" target="_blank" rel="external nofollow">
-   <i class="fa fa-whatsapp"></i>
-</a>
-```
-### Font awesome 5
-```html
-{%capture wsp%}{{product.title}} {{ product.descripction }} {{ product.finalPrice | money_filter }} {{product.link}}{%endcapture%}
-<a title="Compartir en Whatsapp" href="https://web.whatsapp.com/send?text={{wsp}}" target="_blank" rel="external nofollow">
-   <i class="fab fa-whatsapp"></i>
 </a>
 ```
 
