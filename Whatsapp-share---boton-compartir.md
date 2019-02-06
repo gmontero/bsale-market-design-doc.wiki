@@ -1,0 +1,51 @@
+## Compartir producto
+
+```html
+{%capture wsp%} {{product.title}} {{ product.descripction }} {{ product.finalPrice | money_filter }} | {{current_url}}{%endcapture%}
+   <a href="https://api.whatsapp.com/send?text={{wsp}}" target="_blank" title="Compartir en Whatsapp">
+      <i class="fab fa-2x fa-whatsapp"></i>
+   </a>
+   <script>
+      (function () {
+         if(navigator.userAgent.toLowerCase().indexOf('firefox') > -1 && navigator.userAgent.toLowerCase().indexOf('mobile') < 0 ){
+            var firefox = document.querySelector('a[href^="https://api.whatsapp.com/send"]')
+            firefox.href = firefox.href.replace('api', 'web')
+          }
+       })()
+   </script>
+```
+## Compartir Articulo
+
+```html
+<a href="https://api.whatsapp.com/send?text={{current_url}}"
+   target="_blank" title="Compartir en Whatsapp">
+      <i class="fab fa-2x fa-whatsapp"></i>
+</a>
+   <script>
+      (function () {
+         if(navigator.userAgent.toLowerCase().indexOf('firefox') > -1 && navigator.userAgent.toLowerCase().indexOf('mobile') < 0 ){
+            var firefox = document.querySelector('a[href^="https://api.whatsapp.com/send"]')
+            firefox.href = firefox.href.replace('api', 'web')
+          }
+       })()
+   </script>
+```
+
+## Agregar Contacto 
+
+```html
+{%capture wsp%} +56 9 8765 4321{%endcapture%}
+   <a href="https://api.whatsapp.com/send?phone={{wsp | replace: " ", "" | replace: "+",""}}"
+      target="_blank" 
+      title="Contacto">
+      <i class="fab fa-2x fa-whatsapp"></i>
+   </a>
+   <script>
+      (function () {
+         if(navigator.userAgent.toLowerCase().indexOf('firefox') > -1 && navigator.userAgent.toLowerCase().indexOf('mobile') < 0 ){
+            var firefox = document.querySelector('a[href^="https://api.whatsapp.com/send"]')
+            firefox.href = firefox.href.replace('api', 'web')
+          }
+       })()
+   </script>
+```
