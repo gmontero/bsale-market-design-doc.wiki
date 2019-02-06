@@ -15,9 +15,9 @@
 
     /* evalua dispositivo*/
     if(navigator.userAgent.toLowerCase().indexOf('mobile') > -1 ){
-      fbUser.href = "https://www.facebook.com/messages/t/"+ link;
+      fbUser.href = "https://m.me/"+ link;
     }else{
-      fbUser.href = 'http://m.me/'+ link;
+      fbUser.href = 'https://www.facebook.com/messages/t/'+ link;
     }
   }catch(ex){
     console.log(ex.Message);
