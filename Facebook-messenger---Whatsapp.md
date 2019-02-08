@@ -31,7 +31,7 @@
       try{
         var fbUser = document.querySelector('a[data-fb-user]');
         var fbUserLink = fbUser.attributes["data-fb-user"].nodeValue
-        var link = fbUserLink.substring(fbUserLink.indexOf(".com/")+5,fbUserLink.length-1)
+        var link = fbUserLink.substring(fbUserLink.indexOf(".com/")+5,fbUserLink.length)
     
         /* evalua dispositivo*/
         if(navigator.userAgent.toLowerCase().indexOf('mobile') > -1 ){
