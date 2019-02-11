@@ -22,9 +22,9 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
     <meta property="og:url" content="{{current_url}}">
     <meta property="og:site_name" content="{{ site.name }}" />
 <!-- robots --> 
-    {% if current_url contains 'bsalemarket.com' %}
+    {% if current_url contains 'bsalemarket.com' or current_url contains '/products' %}
         <meta name="robots" content="noindex, nofollow" />
-    {%elsif current_url contains '/cart' or current_url contains '?' %}
+    {%elsif current_url contains '/cart' or current_url contains '?search'  %}
         <meta name="robots" content="noindex, follow" />
     {%else%}
         <meta name="robots" content="index, follow" />
