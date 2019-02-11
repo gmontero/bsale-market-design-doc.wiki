@@ -3,11 +3,20 @@
 Este componente debe ponerlo dentro del [[Componente Head]], en el están todas las descripciones necesarias para que tu sitio sea encontrado por **google** y compartido en **redes sociales**.
 
 ```html
+<script>
+    try{
+        var cod = '{{site.logo | replace: 'https://dojiw2m9tvv09.cloudfront.net/', ''}}';
+        console.log('%cBsale:','padding:3px;color:#fff;background-color:#ff6815', cod.substring(cod.indexOf('/'), cod) + ' | {{site.name}}');
+    }catch(ex){
+        console.log('%cBsale:','padding:3px;color:#fff;background-color:#ff6815', ex.Message );
+    }
+</script>
+
 {% assign twitter_user = site.name %}{% for rrss in site.social_networks %}{% if rrss.value contains 'https://twitter.com/' %}{% assign twitter_user = rrss.value | replace: 'https://twitter.com/', '@' %}{%elsif rrss.value contains 'http://twitter.com/' %}{% assign twitter_user = rrss.value | replace: 'http://twitter.com/', '@' %}{% endif %}{% endfor %}
 {% capture collection_description %}{{title}}: {%for product in collection%}{{product.tg_display_name}}{% if forloop.last%}.{%else%}, {%endif%}{%endfor%}{%endcapture%}
 {% capture site_description %}{%if site.description.size > 0%}{{site.description}}{%elsif site.contact_numbers.size > 0 or site.shop_address.size > 0 %}{{site.name}} {{site.shop_address}} {% for tel in site.contact_numbers %}{{tel}}{%unless forloop.last%} - {%endunless%}{%endfor%}{%else%}{{site.name}}{%endif%}{%endcapture%}
 {% assign chrome_color = '#c4c4c4' %}<!-- color de barra de chrome, por defecto gris-->
-<!--meta generico -->
+<!-- meta generico -->
     <meta charset="utf-8"/>
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
