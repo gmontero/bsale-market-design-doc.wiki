@@ -48,11 +48,12 @@ Se utiliza "for". Ejemplo:
 
 ## URLS de api carro
 
+### 1. TOTAL CARRO
 ```
 /cart/get_total_cart
 ```
 
-### Respuesta sin datos
+#### Respuesta sin datos
 ```js
 {
    total: null,
@@ -61,7 +62,7 @@ Se utiliza "for". Ejemplo:
 }
 ```
 
-### Respuesta con datos (productos en el carro)
+#### Respuesta con datos (productos en el carro)
 ```js
 {
    total: "$ 1.000",
