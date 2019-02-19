@@ -44,3 +44,28 @@ Se utiliza "for". Ejemplo:
 |`{{item.codigo_variant_producto}}` |`{{item.sku}}`        | SKU |
 |                                   |`{{item.link}}`       | url de la página del producto |
 |                                   |`{{item.description}}`| Descripción del producto |
+
+
+## URLS de api carro
+
+```
+/cart/get_total_cart
+```
+
+### Respuesta sin datos
+```js
+{
+   total: null,
+   items: null,
+   mgs: "text/html"
+}
+```
+
+### Respuesta con datos (productos en el carro)
+```js
+{
+   total: "$ 1.000",
+   items: 1,
+   mgs: "text/html"
+}
+```
