@@ -4,9 +4,9 @@
 ||`.bs-product-name`|| nombre producto |
 ||`.bs-final-price`|| precio final del producto |
 ||`.bs-old-price`|| precio sin descuento |
-||`.bs-discount` _js_|| Descuento| 
-||`.bs-discount-info` _js_|| Precio anterior / precio sin descuento| 
-||`.bs-discount-condition` _js_|| condición del descuento (unidades a comprar)| 
+||**_js_** `.bs-discount` || Descuento| 
+||**_js_** `.bs-discount-info` || Precio anterior / precio sin descuento| 
+||**_js_** `.bs-discount-condition` || condición del descuento (unidades a comprar)| 
 ||`.bs-brand-name`||nombre de la marca|
 ||`.bs-brand-img`||imagen de la marca|
 | `.bs-collection` ||| clase main |
