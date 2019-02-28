@@ -4,7 +4,9 @@
 ||`.bs-product-name`|| nombre producto |
 ||`.bs-final-price`|| precio final del producto |
 ||`.bs-old-price`|| precio sin descuento |
-||`.bs-legend-price`|| condición del descuento (unidades a comprar)| 
+||`.bs-discount` / `js-class`|| Descuento| 
+||`.bs-discount-info` / `js-class`|| Precio anterior / precio sin descuento| 
+||`.bs-discount-condition` / `js-class`|| condición del descuento (unidades a comprar)| 
 ||`.bs-brand-name`||nombre de la marca|
 ||`.bs-brand-img`||imagen de la marca|
 | `.bs-collection` ||| clase main |
