@@ -1,3 +1,10 @@
+## Simbología
+
+* `.clase` = clase _css_ que recibe el elemento
+* _**js**_ = símbolo _javascript_, la clase interactúa con js de bsale 
+
+## Clases
+
 | nivel 1 | nivel 2 | nivel 3 | descripción |
 | ------- | ------- | ------ | ------------ |
 | `.bs-product` ||| clase main |
