@@ -9,8 +9,7 @@
 | ------- | ------- | ------------ |
 | `.bs-product` || clase main |
 ||`.bs-product-name`| nombre producto |
-||`.bs-final-price`| precio final del producto |
-||`.bs-old-price`| precio sin descuento |
+||**_js_**`.bs-price`| precio final del producto |
 ||**_js_** `.bs-discount` | Descuento| 
 ||**_js_** `.bs-discount-info` | Precio anterior / precio sin descuento| 
 ||**_js_** `.bs-discount-condition` | condición del descuento (unidades a comprar)| 
