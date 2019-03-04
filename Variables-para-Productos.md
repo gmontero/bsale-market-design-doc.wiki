@@ -15,6 +15,7 @@ Cada producto tiene una página particular dentro del sitio que puedes encontrar
 | `{{ product.defaultImage }}` | url de la Imagen por defecto |
 | `{{ product.videoUrl }}` | link del video de uso del producto |
 | `{{ product.hasDecimal }}` | Cantidad de Decimales que utiliza |
+| `{{ product.clasification }}` | tipo de producto ( `0` = producto, `1` = servicio, `3` = pack) |
 
 ### Descuento
 | Código | Descripción |
