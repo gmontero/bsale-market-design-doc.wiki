@@ -216,7 +216,9 @@ Se utiliza:
 ```
 ## Atributos del producto
 
+funciona si el producto no tiene variantes
 ```js
+    /*seleccion los atributos que no deseas mostrar */
     {% assign deleteAttributes = "Material,Color" | split: ',' %}
     
     {% for attr in product.attributes %}
