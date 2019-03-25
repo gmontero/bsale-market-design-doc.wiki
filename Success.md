@@ -10,172 +10,43 @@ Corresponde a la compra completada.
 ## Checkout:
 Corresponde al detalle de la venta.
 
-Para el **número del documento tributario** se utiliza:
-```
+| variable | dato |
+| -------- | ---- |
+|`{{checkout.numberDocumentTax}}` | numero de documento tributario |
+|`{{checkout.storePick}}`| tipo de retiro (en tienda o despacho)|
+|`{{checkout.id}}`| ID checkout |
+| **Comprador**| |
+|`{{checkout.name}}`| Nombre Comprador |
+|`{{checkout.lastName}}`| Apellido Comprador|
+|`{{checkout.email}}`| Email Comprador  |
+|`{{checkout.phone}}`| Teléfono Comprador|
+|`{{checkout.clientCode}}`| *zip code *|
+|**Despacho** ||
+|`{{checkout.country}}`| Pais |
+|`{{checkout.state}}`| Estado / Region |
+|`{{checkout.city}}`| Ciudad |
+|`{{checkout.street}}`| Calle |
+|`{{checkout.number}}`| Numero de la dirección |
+|`{{checkout.cityZone}}`| Comuna / Distrito|
+|`{{checkout.postcode}}` | Código postal | 
+|`{{checkout.buildingNum}}`|Numero del edificio |
+|`{{checkout.shippingCost}}`|Costo del Despacho|
+|`{{checkout.shippingComment}}`| Comentario o indicación del Cliente |
+| **Retiro**| |
+|`{{checkout.pickName}}`| nombre de la persona que retira|
+|`{{checkout.pickCode}}`| rut de la persona que retira |
+| **Medio de pago** ||
+|`{{checkout.payId}}`|ID |
+|`{{checkout.payType}}` | nombre |
+|``| |
+|``| |
 
-{{checkout.numberDocumentTax}}
 
-```
 
 
-Para el **tipo de retiro (en tienda o despacho)** se utiliza:
-```
 
-{{checkout.storePick}}
 
-```
 
-
-Para el **nombre de la persona que retira** se utiliza:
-```
-
-{{checkout.pickName}}
-
-```
-
-
-Para el **rut de la persona que retira** se utiliza:
-```
-
-{{checkout.pickCode}}
-
-```
-
-
-Para el **Id del checkout** se utiliza:
-```
-
-{{checkout.id}}
-
-```
-
-
-Para el **nombre del comprador** se utiliza:
-```
-
-{{checkout.name}}
-
-```
-
-
-Para el **apellido del comprador** se utiliza:
-```
-
-{{checkout.lastName}}
-
-```
-
-
-Para el **email del comprador** se utiliza:
-```
-
-{{checkout.email}}
-
-```
-
-
-Para el **teléfono del comprador** se utiliza:
-```
-
-{{checkout.phone}}
-
-```
-
-
-Para el **código zip del comprador** se utiliza:
-```
-
-{{checkout.clientCode}}
-
-```
-
-
-Para el **país del comprador** se utiliza:
-```
-
-{{checkout.country}}
-
-```
-
-
-Para el **estado del comprador** se utiliza:
-```
-
-{{checkout.state}}
-
-```
-
-
-Para la **ciudad del comprador** se utiliza:
-```
-
-{{checkout.city}}
-
-```
-
-
-Para la **dirección despacho del comprador** se utiliza:
-```
-
-{{checkout.street}}
-
-```
-
-
-Para la **comuna del comprador** se utiliza:
-```
-
-{{checkout.cityZone}}
-
-```
-
-
-Para el **número del domicilio de despacho** se utiliza:
-```
-
-{{checkout.number}}
-
-```
-
-
-Para el **código postal del despacho** se utiliza:
-```
-
-{{checkout.postcode}}
-
-```
-
-
-Para el **código del edificio** se utiliza:
-```
-
-{{checkout.buildingNum}}
-
-```
-
-
-Para el **costo del del despacho** se utiliza:
-```
-
-{{checkout.shippingCost}}
-
-```
-
-
-Para el **comentario agregado al despacho** se utiliza:
-```
-
-{{checkout.shippingComment}}
-
-```
-
-
-Para el **Nombre del medio de pago** se utiliza:
-```
-
-{{checkout.payType}}
-
-```
 
 
 Para el **Id del medio de pago** se utiliza:
