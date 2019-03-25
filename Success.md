@@ -22,6 +22,7 @@ Corresponde al detalle de la venta.
 |`{{checkout.phone}}`| Teléfono Comprador|
 |`{{checkout.clientCode}}`| *zip code *|
 |**Despacho** ||
+|`{{checkout.shippingName}}`|Nombre tipo de Despacho|
 |`{{checkout.country}}`| Pais |
 |`{{checkout.state}}`| Estado / Region |
 |`{{checkout.city}}`| Ciudad |
@@ -30,7 +31,6 @@ Corresponde al detalle de la venta.
 |`{{checkout.cityZone}}`| Comuna / Distrito|
 |`{{checkout.postcode}}` | Código postal | 
 |`{{checkout.buildingNum}}`|Numero del edificio |
-|`{{checkout.shippingCost}}`|Costo del Despacho|
 |`{{checkout.shippingComment}}`| Comentario o indicación del Cliente |
 | **Retiro**| |
 |`{{checkout.pickName}}`| nombre de la persona que retira|
@@ -38,8 +38,10 @@ Corresponde al detalle de la venta.
 | **Medio de pago** ||
 |`{{checkout.payId}}`|ID |
 |`{{checkout.payType}}` | nombre |
-|``| |
-|``| |
+|`{{checkout.createAt}}`| Fecha de Compra |
+|`{{checkout.totalCart}}`| Total de Compra|
+|`{{checkout.shippingCost}}`|Costo del Despacho|
+|`{{checkout.total}}`| Valor total de compra carro + despacho |
 
 
 
@@ -49,18 +51,13 @@ Corresponde al detalle de la venta.
 
 
 
-Para el **Id del medio de pago** se utiliza:
-```
 
-{{checkout.payId}}
-
-```
 
 
 Para la **fecha de la compra** se utiliza:
 ```
 
-{{checkout.createAt}}
+
 
 ```
 
@@ -68,7 +65,7 @@ Para la **fecha de la compra** se utiliza:
 Para el **valor total del carro la compra** se utiliza:
 ```
 
-{{checkout.totalCart}}
+
 
 ```
 
@@ -76,7 +73,7 @@ Para el **valor total del carro la compra** se utiliza:
 Para el **valor total de la compra** se utiliza:
 ```
 
-{{checkout.total}}
+
 
 ```
 
@@ -92,7 +89,7 @@ Para los **datos de facturación del usuario (en formato JSON)** se utiliza:
 Para el **Nombre del tipo de despacho** se utiliza:
 ```
 
-{{checkout.shippingName}}
+
 
 ```
 
