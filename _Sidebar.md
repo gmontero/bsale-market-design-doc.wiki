@@ -35,14 +35,14 @@
     * [[products]]
     * [[colections]]
   * [[Metrics]]
-    * [[addToCart]]
-    * [[removeFromCart]]
-    * [[viewProduct]]
-    * [[search | search2]]
-    * [[formSent]]
-    * [[checkout]]
-    * [[purchase]]
-    * [[customEvent]]
+    * [[addToCart | Metrics.addToCart]]
+    * [[removeFromCart | Metrics.removeFromCart]]
+    * [[viewProduct | Metrics.viewProduct]]
+    * [[search | Metrics.search]]
+    * [[formSent | Metrics.formSent]]
+    * [[checkout | Metrics.checkout]]
+    * [[purchase | Metrics.purchase]]
+    * [[customEvent | Metrics.customEvent]]
   
 ## _[[Trabajar con framework | Utilizar framework JS en Liquid (Mustache, Handlebars, Vue etc...)]]_
   
