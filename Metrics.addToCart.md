@@ -18,20 +18,11 @@ Eventos por defecto:
 Eventos personalizados:
 * [[customEvent() | Metrics.customEvent]]
 
-## Sobreescribir eventos por defecto
+## Sobreescritura
 
-Es posible sobreescribir los métodos que están por defecto en el objecto Metrics. Para ello, es necesario redefinirlo de la siguiente manera:
+Para sobreescribir el método y personalizar la información que se envía, se debe redefinir en el objecto [[Metrics]]. La función va a rebicir como único argumento el ítem que fue agregado al carro, el cual es una instancia de [[CartItem]].
 
 ```js
-/*
- * Por ejemplo, sobreescibirémos el método addToCart.
- * Todos los métodos personalizados deben retornar un objeto con la data que se enviará a
- * Google Tagmanager o Analytics y/o pixel (no son requeridos y pueden, o no, retornarse).
- * Algúnos métodos, entregan argumentos relativos a la data que corresponde.
- * En la página de cada método hay información detallada con respecto a esto,
- * además de la estructura de las funciones.
- */
-
 Metrics.addToCart = function (cartItem) {
   return {
     gtm: {
