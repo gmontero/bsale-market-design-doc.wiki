@@ -37,7 +37,7 @@
     * [[addToCart]]
     * [[removeFromCart]]
     * [[viewProduct]]
-    * [[search]]
+    * [[search2 | search]]
     * [[formSent]]
     * [[checkout]]
     * [[purchase]]
