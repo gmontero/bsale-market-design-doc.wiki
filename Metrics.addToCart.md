@@ -2,21 +2,58 @@
 
 # addToCart
 
-Metrics es un objecto global presente en todos los nuevos templates. Tiene como propósito almacenar la interacción de los usuarios, enviando los distintos eventos a Google Tagmanager, Google Analytics y/o Facebook Pixel, si están integrandos. Actualmente, existen un total de 7 eventos que siempre se trackan por defecto, los cuales pueden ser modificados, y, además, ofrece una interfaz para enviar eventos personalizados.
+Este método se ejecuta cuando un usuario agrega un producto al carro de compras.
 
-## Métodos
+## Método por defecto
 
-Eventos por defecto:
-* [[addToCart() | Metrics.addToCart]]
-* [[removeFromCart() | Metrics.removeFromCart]]
-* [[viewProduct() | Metrics.viewProduct]]
-* [[search() | Metrics.search]]
-* [[formSent() | Metrics.formSent]]
-* [[checkout() | Metrics.checkout]]
-* [[purchase() | Metrics.purchase]]
+```js
+function addToCart(cartItem) {
+  return {
+    gtm: {
+      event: 'addToCart',
+      data: {
+        ecommerce: {
+          add: {
+            products: [{
+              id: cartItem.variant.sku,
+              name: cartItem.variant.productName,
+              price: cartItem.variant.price,
+              variant: cartItem.variant.description,
+              quantity: cartItem.quantity
+            }]
+          }
+        }
+      }
+    },
+    analytics: {
+      event: 'add_to_cart',
+      data: {
+        items: [{
+          id: cartItem.variant.sku,
+          name: cartItem.variant.productName,
+          variant: cartItem.variant.description,
+          quantity: cartItem.quantity,
+          price: cartItem.variant.price
+        }]
+      }
+    },
+    pixel: {
+      event: 'AddToCart',
+      data: {
+        content_ids: [cartItem.variant.sku],
+        content_type: 'product',
+        content_name: cartItem.variant.name,
+        contents: [{
+          id: cartItem.variant.sku,
+          quantity: cartItem.quantity,
+          item_price: cartItem.variant.price
+        }]
+      }
+    }
+  }
+}
+```
 
-Eventos personalizados:
-* [[customEvent() | Metrics.customEvent]]
 
 ## Sobreescritura
 
