@@ -44,9 +44,8 @@ Lista de variables que tiene un formulario
 | Mensaje | `String` Mensaje de éxito del formulario, debe ir entre comillas | 
 | Botón | `String` Texto del botón , debe ir entre comillas |
 | Requerido | `String` Texto que aparecerá si el campo es requerido, debe ir entre comillas |
-| Placeholder | `Boolean` |
-| Placeholder `true` |  el formulario se dibuja sin label pero con placeholder |
-| Placeholder `false` | el formulario se dibuja con label y placeholder | 
+| Placeholder | `Boolean:true` Muestra sólo placeholder |
+| Placeholder | `Boolean:true` Muestra  label y  placeholder | 
 
 
 ### Ejemplos
