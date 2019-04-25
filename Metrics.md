@@ -1,4 +1,4 @@
-<sub><sup>[[JS Bsale]] > Metrics</sup></sub>
+<sup>[[JS Bsale]] > Metrics</sup>
 
 # Metrics
 
