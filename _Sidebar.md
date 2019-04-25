@@ -20,7 +20,7 @@
 ## _[[Plantillas]]_
 ## _[[Componentes | Componente]]_
   * [[Componentes SEO]]
-  * [[Formularios | Componente Formulario]]
+  * [[Formularios]]
   * [[Paginación | Componente Paginación]]
   * [[Compartir en redes sociales| compartir en redes sociales]]
 ## _[[Archivos]]_
