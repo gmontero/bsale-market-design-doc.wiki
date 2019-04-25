@@ -11,7 +11,7 @@ Lista de variables que tiene un formulario
 
 ### Estructura básica Plantilla
 
-```
+```html
 <!DOCTYPE html>
 <html lang="es">
    <head>
