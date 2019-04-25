@@ -1,39 +1,56 @@
 <sub><sup>[[Home]] > [[Componente]] > Formulario </sup></sub>
 
-## Inserción de formularios
+Lista de variables que tiene un formulario
+
+## Plantillas de Formularios
+
+| Tipo de  plantilla | url |
+| ------------------ | ---- |
+| `Formulario` | **/form/**`{{nombre formulario}}` |
+| `Formulario-exito`, `Formulario-error` | **/form/save/**`{{nombre formulario}}` | 
+
+## Variables 
+
+| Código | Descripción |
+| ------ | ----------- |
+| `{{title}}` | nombre del formulario , sólo funciona en plantilla formulario |
+| `{{msg}}` | Mensaje del formulario, puede ser de éxito o error |
+| `{{error}}` | `true` error, `false` exito |
+
+## Imprimir Formulario
 
 ```
-
-{{ "nombre formulario" | print_form: "Mensaje", "Botón", "req", "placeholder" }}
-
+{{ "nombre formulario" | print_form: "Mensaje", "Botón", "Requerido", Placeholder }}
 ```
-* **Nombre del formulario**: nombre que tiene el formulario en el sistema.
-* **Mensaje**: Mensaje que de desplegará cuando se envíe el formulario.
-* **Botón**: Contenido del botón, puede ser text o html
-* **req** : texto que se concatenará después del placeholder
-* **placeholder**: boolean 
-  * **true**: el formulario se dibuja sin label pero con placeholder
-  * **false**: el formulario se dibuja con label y placeholder
+| Variables | Descripción |
+| --------- | ----------- |
+| Mensaje | `String` Mensaje de éxito del formulario, debe ir entre comillas | 
+| Botón | `String` Texto del botón , debe ir entre comillas |
+| Requerido | `String` Texto que aparecerá si el campo es requerido, debe ir entre comillas |
+| Placeholder | `Boolean` |
+| Placeholder `true` |  el formulario se dibuja sin label pero con placeholder |
+| Placeholder `false` | el formulario se dibuja con label y placeholder | 
+
 
 ## Ejemplos
 1. Formulario **con label**
-```
+```js
 
-{{ "contactanos" | print_form: "Gracias por contactarnos", "Enviar", "", "false" }}
+{{ "contactanos" | print_form: "Gracias por contactarnos", "Enviar", "", false }}
 
 ```
 2. Formulario **sin label**
-```
+```js
 
-{{ "contactanos" | print_form: "Gracias por contactarnos", "Enviar", "", "true" }}
+{{ "contactanos" | print_form: "Gracias por contactarnos", "Enviar", "", true }}
 
 ```
 3. Formulario **Botón con icono**
 
 Icono en base a [[fontawesome.com | https://fontawesome.com/v4.7.0/icon/envelope/]]
-```
+```js
 
-{{ "contactanos" | print_form: "Gracias por contactarnos", "<i class="fa fa-envelope" aria-hidden="true"></i>", "", "true" }}
+{{ "contactanos" | print_form: "Gracias por contactarnos", "<i class="fa fa-envelope" aria-hidden="true"></i>", "", true }}
 
 ```
 
