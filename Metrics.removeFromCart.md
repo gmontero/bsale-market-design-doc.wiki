@@ -47,7 +47,7 @@ function removeFromCart(cartItem) {
 
 ## Sobreescritura
 
-Para sobreescribir el método y personalizar la información que se envía, se debe redefinir en el objecto [[Metrics]]. La función va a rebicir como único argumento el ítem que fue eliminado del carro, el cual es una instancia de [[CartItem]].
+Para sobreescribir el método y personalizar la información que se envía, se debe redefinir en el objecto [[Metrics]]. La función va a rebicir como único argumento, el ítem que fue eliminado del carro, el cual es una instancia de [[CartItem]].
 
 ```js
 Metrics.removeFromCart = function (cartItem) {
