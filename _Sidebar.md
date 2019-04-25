@@ -28,6 +28,20 @@
   * [[config.js]]
   * [[script.js]]
   * [[pixel_polyfill.js]]
+## _[[JS-Bsale]]_
+  * [[Bsale]]
+    * [[cart]]
+    * [[products]]
+    * [[colections]]
+  * [[Metrics]]
+    * [[addToCart]]
+    * [[removeFromCart]]
+    * [[viewProduct]]
+    * [[search]]
+    * [[formSent]]
+    * [[checkout]]
+    * [[purchase]]
+    * [[customEvent]]
   
 ## _[[Trabajar con framework | Utilizar framework JS en Liquid (Mustache, Handlebars, Vue etc...)]]_
   
