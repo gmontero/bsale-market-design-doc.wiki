@@ -1,4 +1,4 @@
-<sub><sup>[[JS Bsale]] > [[Metrics]] > addToCart</sup></sub>
+<sup>[[JS Bsale]] > [[Metrics]] > addToCart</sup>
 
 # addToCart
 
