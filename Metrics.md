@@ -17,3 +17,16 @@ Eventos por defecto:
 
 Eventos personalizados:
 * [[customEvent() | customEvent]]
+
+## Sobreescribir eventos por defecto
+
+Es posible sobreescribir los métodos que están por defecto en el objecto Metrics. Para ello es necesario redefinirlo de la siguiente manera:
+
+```js
+Metrics.addToCart = function (cartItem) {
+  return {
+    // método custom
+  }
+}
+```
+ 
