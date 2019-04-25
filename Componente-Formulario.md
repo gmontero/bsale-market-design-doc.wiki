@@ -9,6 +9,23 @@ Lista de variables que tiene un formulario
 | `Formulario` | **/form/**`{{nombre formulario}}` |
 | `Formulario-exito`, `Formulario-error` | **/form/save/**`{{nombre formulario}}` | 
 
+### Estructura básica Plantilla
+
+```
+<!DOCTYPE html>
+<html lang="es">
+   <head>
+      {{ 'head' | get_component }}
+   </head>
+   <body>
+      {{ 'body' | get_component }}
+      {{ 'Cabecera' | get_component }}
+      {{ 'Formulario' | get_component }}
+      {{ 'Pie de Página' | get_component }}
+   </body>
+</html>
+```
+
 ## Variables 
 
 | Código | Descripción |
