@@ -30,6 +30,7 @@
   * [[pixel_polyfill.js]]
 ## _[[JS Bsale]]_
   * [[Bsale]]
+    * [[config]]
     * [[cart]]
     * [[products]]
     * [[colections]]
