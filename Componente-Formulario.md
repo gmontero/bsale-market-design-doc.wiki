@@ -32,20 +32,20 @@ Lista de variables que tiene un formulario
 | Placeholder `false` | el formulario se dibuja con label y placeholder | 
 
 
-## Ejemplos
-1. Formulario **con label**
+### Ejemplos
+#### 1. Formulario **con label**
 ```js
 
 {{ "contactanos" | print_form: "Gracias por contactarnos", "Enviar", "", false }}
 
 ```
-2. Formulario **sin label**
+#### 2. Formulario **sin label**
 ```js
 
 {{ "contactanos" | print_form: "Gracias por contactarnos", "Enviar", "", true }}
 
 ```
-3. Formulario **Botón con icono**
+#### 3. Formulario **Botón con icono**
 
 Icono en base a [[fontawesome.com | https://fontawesome.com/v4.7.0/icon/envelope/]]
 ```js
