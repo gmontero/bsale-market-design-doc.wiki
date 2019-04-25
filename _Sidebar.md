@@ -28,7 +28,7 @@
   * [[config.js]]
   * [[script.js]]
   * [[pixel_polyfill.js]]
-## _[[JS-Bsale]]_
+## _[[JS Bsale]]_
   * [[Bsale]]
     * [[cart]]
     * [[products]]
