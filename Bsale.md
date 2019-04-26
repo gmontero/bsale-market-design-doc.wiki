@@ -6,7 +6,7 @@ Bsale es un objecto global presente en todos los nuevos templates. Tiene como pr
 
 ## Propiedades
 
-* [[config | Bsale.addToCart]]
+* [[config | Bsale.config]]
 * [[cart | Bsale.cart]]
 * [[products | Bsale.products]]
 * [[collections | Bsale.collections]]
