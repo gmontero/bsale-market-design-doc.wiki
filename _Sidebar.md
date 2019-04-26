@@ -39,6 +39,8 @@
       * [[Variant]]
     * [[collections | Bsale.collections]]
       * [[Collection]]
+    * [[dev | Bsale.dev]]
+    * [[version | Bsale.version]]
   * [[Metrics]]
     * [[addToCart | Metrics.addToCart]]
     * [[removeFromCart | Metrics.removeFromCart]]
