@@ -1,11 +1,10 @@
 <sup>[[JS Bsale]] > [[Metrics]] > checkout</sup>
 
 # checkout
-
 Este método se ejecuta cuando un usuario entra a la vista de checkout.
 
 ## Método por defecto
-
+...
 ```js
 function checkout(checkoutInfo) {
   return {
@@ -69,9 +68,7 @@ function checkout(checkoutInfo) {
 ```
 
 ## Sobreescritura
-
 Para sobreescribir el método y personalizar la información que se envía, se debe redefinir en el objecto [[Metrics]]. La función va a rebicir como único argumento, un objeto con la información del carro, el cual es una instancia de [[Cart]].
-
 ```js
 Metrics.checkout = function (checkoutInfo) {
   return {
@@ -90,4 +87,3 @@ Metrics.checkout = function (checkoutInfo) {
   }
 }
 ```
- 
