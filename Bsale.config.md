@@ -1,11 +1,9 @@
 <sup>[[JS Bsale]] > [[Bsale]] > config</sup>
 
 # config
-
 Objeto que contiene información de la tienda.
 
 ## Propiedades
-
 * [currency](#currency)
 * [country](#country)
 * [lang](#lang)
