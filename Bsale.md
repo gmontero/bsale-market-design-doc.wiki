@@ -12,3 +12,13 @@ Bsale es un objecto global presente en todos los nuevos templates. Tiene como pr
 * [[collections | Bsale.collections]]
 * [[dev | Bsale.dev]]
 * [[version | Bsale.version]]
+
+## Clases
+
+Algunas de las propiedades de Bsale son instancias de clases, las cuales también son usadas para estructurar la información recibida por los métodos del objecto [[Metrics]]. Dichas clases son llamadas automáticamente y, por el momento, no están disponibles.
+
+* [[Cart]]
+* [[CartItem]]
+* [[Product]]
+* [[Variant]]
+* [[Collection]]
