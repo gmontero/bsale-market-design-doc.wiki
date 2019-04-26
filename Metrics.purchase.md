@@ -1,11 +1,10 @@
 <sup>[[JS Bsale]] > [[Metrics]] > purchase</sup>
 
 # purchase
-
 Este método se ejecuta cuando un usuario realiza satisfactoriamente una compra.
 
 ## Método por defecto
-
+...
 ```js
 function purchase(purchaseInfo) {
   return {
@@ -71,9 +70,7 @@ function purchase(purchaseInfo) {
 ```
 
 ## Sobreescritura
-
 Para sobreescribir el método y personalizar la información que se envía, se debe redefinir en el objecto [[Metrics]]. La función va a rebicir como único argumento, un objeto con la información del carro, el cual es una instancia de [[Cart]].
-
 ```js
 Metrics.purchase = function (purchaseInfo) {
   return {
@@ -92,4 +89,3 @@ Metrics.purchase = function (purchaseInfo) {
   }
 }
 ```
- 
