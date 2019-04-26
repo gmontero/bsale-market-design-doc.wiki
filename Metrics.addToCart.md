@@ -1,11 +1,10 @@
 <sup>[[JS Bsale]] > [[Metrics]] > addToCart</sup>
 
 # addToCart
-
 Este método se ejecuta cuando un usuario agrega un producto al carro de compras.
 
 ## Método por defecto
-
+Se envía el SKU, nombre base del producto, nombre de la variante, cantidad y precio unitario del item que fue agregado al carro.
 ```js
 function addToCart(cartItem) {
   return {
@@ -54,11 +53,8 @@ function addToCart(cartItem) {
 }
 ```
 
-
 ## Sobreescritura
-
-Para sobreescribir el método y personalizar la información que se envía, se debe redefinir en el objecto [[Metrics]]. La función va a rebicir como único argumento, el ítem que fue agregado al carro, el cual es una instancia de [[CartItem]].
-
+Para sobreescribir el método y personalizar la información que se envía, se debe redefinir en el objecto [[Metrics]]. La función va a rebicir, como único argumento, el ítem que fue agregado al carro, el cual es una instancia de [[CartItem]].
 ```js
 Metrics.addToCart = function (cartItem) {
   return {
@@ -77,4 +73,3 @@ Metrics.addToCart = function (cartItem) {
   }
 }
 ```
- 
