@@ -73,7 +73,7 @@ Bsale.config.product.stock.break       // => 5 (punto de quiere entre "full" y "
 ```
 
 ## gtm
-Booleano que determina si la tienda tiene Google Tagmanager o no.
+Booleano que determina si la tienda tiene Google Tag Manager o no.
 ```js
 Bsale.config.gtm // => true, false
 ```
