@@ -1,11 +1,9 @@
 <sup>[[JS Bsale]] > Metrics</sup>
 
 # Metrics
-
 Metrics es un objecto global presente en todos los nuevos templates. Tiene como propósito almacenar la interacción de los usuarios, enviando los distintos eventos a Google Tagmanager, Google Analytics y/o Facebook Pixel, si están integrandos. Actualmente, existen un total de 7 eventos que siempre se trackan por defecto, los cuales pueden ser modificados, y, además, ofrece una interfaz para enviar eventos personalizados.
 
 ## Métodos
-
 Eventos por defecto:
 * [[addToCart() | Metrics.addToCart]]
 * [[removeFromCart() | Metrics.removeFromCart]]
@@ -14,14 +12,11 @@ Eventos por defecto:
 * [[formSent() | Metrics.formSent]]
 * [[checkout() | Metrics.checkout]]
 * [[purchase() | Metrics.purchase]]
-
 Eventos personalizados:
 * [[customEvent() | Metrics.customEvent]]
 
 ## Sobreescribir eventos por defecto
-
 Es posible sobreescribir los métodos que están por defecto en el objecto Metrics. Para ello, es necesario redefinirlo de la siguiente manera:
-
 ```js
 /*
  * Por ejemplo, sobreescibirémos el método addToCart.
@@ -49,4 +44,3 @@ Metrics.addToCart = function (cartItem) {
   }
 }
 ```
- 
