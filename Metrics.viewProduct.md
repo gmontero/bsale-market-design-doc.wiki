@@ -1,11 +1,10 @@
 <sup>[[JS Bsale]] > [[Metrics]] > viewProduct</sup>
 
 # viewProduct
-
 Este método se ejecuta cuando un usuario visualiza un producto.
 
 ## Método por defecto
-
+Se envía el nombre base del producto, junto con el SKU, nombre y precio unitario de la variante por defecto del prodcto que ha sido vistitado.
 ```js
 function viewProduct(product, defaultVariant) {
   return {
@@ -73,4 +72,3 @@ Metrics.viewProduct = function (product, defaultVariant) {
   }
 }
 ```
- 
