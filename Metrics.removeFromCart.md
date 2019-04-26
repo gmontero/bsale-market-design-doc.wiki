@@ -1,11 +1,10 @@
 <sup>[[JS Bsale]] > [[Metrics]] > removeFromCart</sup>
 
 # removeFromCart
-
 Este método se ejecuta cuando un usuario elimina un producto del carro de compras.
 
 ## Método por defecto
-
+Se envía el SKU, nombre base del producto, nombre de la variante, cantidad y precio unitario del item que fue eliminado del carro.
 ```js
 function removeFromCart(cartItem) {
   return {
@@ -46,9 +45,7 @@ function removeFromCart(cartItem) {
 ```
 
 ## Sobreescritura
-
 Para sobreescribir el método y personalizar la información que se envía, se debe redefinir en el objecto [[Metrics]]. La función va a rebicir como único argumento, el ítem que fue eliminado del carro, el cual es una instancia de [[CartItem]].
-
 ```js
 Metrics.removeFromCart = function (cartItem) {
   return {
@@ -67,4 +64,3 @@ Metrics.removeFromCart = function (cartItem) {
   }
 }
 ```
- 
