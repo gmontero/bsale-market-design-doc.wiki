@@ -1,11 +1,10 @@
 <sup>[[JS Bsale]] > [[Metrics]] > search</sup>
 
 # search
-
 Este método se ejecuta cuando un usuario hace una busqueda.
 
 ## Método por defecto
-
+Se envía el término con el que se hizo la busqueda.
 ```js
 function search(searchString) {
   return {
@@ -32,9 +31,7 @@ function search(searchString) {
 ```
 
 ## Sobreescritura
-
 Para sobreescribir el método y personalizar la información que se envía, se debe redefinir en el objecto [[Metrics]]. La función va a rebicir como único argumento, un string con el término de búsqueda.
-
 ```js
 Metrics.search = function (searchString) {
   return {
@@ -53,4 +50,3 @@ Metrics.search = function (searchString) {
   }
 }
 ```
- 
