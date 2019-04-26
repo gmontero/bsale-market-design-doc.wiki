@@ -20,19 +20,27 @@ Objecto con información de la moneda de la tienda.
 ### Propiedades
 #### name
 String con el nombre de la moneda.
+```js
+Bsale.config.currency.name     // => 'Peso', 'Sol', etc.
+```
 #### symbol
 String con el símbolo de la moneda.
+```js
+Bsale.config.currency.symbol   // => '$', 'S/', etc.
+```
 #### decimals
 Número con la cantidad de decimales configurados para la moneda.
+```js
+Bsale.config.currency.decimals // => 0, 1, 2, n
+```
 #### isoCode
 String con el código de la moneda.
+```js
+Bsale.config.currency.isoCode  // => 'CLP', 'PEN', etc.
+```
 #### round
 Boolean que determina el redondeo de los precios.
 ```js
-Bsale.config.currency.name     // => 'Peso', 'Sol', etc.
-Bsale.config.currency.symbol   // => '$', 'S/', etc.
-Bsale.config.currency.decimals // => 0, 1, 2, n
-Bsale.config.currency.isoCode  // => 'CLP', 'PEN', etc.
 Bsale.config.currency.round    // => true, false
 ```
 
