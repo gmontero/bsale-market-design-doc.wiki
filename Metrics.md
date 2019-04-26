@@ -12,7 +12,8 @@ Eventos por defecto:
 * [[formSent() | Metrics.formSent]]
 * [[checkout() | Metrics.checkout]]
 * [[purchase() | Metrics.purchase]]
-Eventos personalizados:
+
+Eventos personalizados (más documentación de cada proveedor):
 * [[customEvent() | Metrics.customEvent]]
 
 ## Sobreescribir eventos por defecto
@@ -21,7 +22,7 @@ Es posible sobreescribir los métodos que están por defecto en el objecto Metri
 /*
  * Por ejemplo, sobreescibirémos el método addToCart.
  * Todos los métodos personalizados deben retornar un objeto con la data que se enviará a
- * Google Tagmanager o Analytics y/o pixel (no son requeridos y pueden, o no, retornarse).
+ * Google Tagmanager o Analytics y/o Facebook Pixel (no son requeridos y pueden, o no, retornarse).
  * Algúnos métodos, entregan argumentos relativos a la data que corresponde.
  * En la página de cada método hay información detallada con respecto a esto,
  * además de la estructura de las funciones.
