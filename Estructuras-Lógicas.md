@@ -203,3 +203,24 @@ otro
 otro
 ...
 ```
+
+Ejemplos de utilización ***break***
+
+si se cumple la condición se rompe el ciclo
+```js
+{% for product in collection %}
+   {% if forloop.index == 3 %}
+      {% break %}
+   {% else %}
+      otro
+   {% endif %}
+{% endfor %}
+```
+
+Resultado
+```js
+otro
+otro
+
+...
+```
