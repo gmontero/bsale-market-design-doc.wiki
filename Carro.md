@@ -32,16 +32,16 @@ Se utiliza "for". Ejemplo:
 
 | Antiguo                           | Nuevo                | Descripción                       |
 | --------------------------------- | -------------------- | --------------------------------- |
-|`{{item.cd_q}}`                    |`{{item.quantity}}`   | Unidades de un producto del carro |
-|`{{item.cd_unit_value}}`           |`{{item.value}}`      | Valor del Producto |
-|`{{item.cd_discount}}`             |`{{item.discount}}`   | Descuento |
-|`{{item.cd_item_name}}`            |`{{item.name}}`       | Nombre del producto (`nombre producto` + `nombre variante`) |
-|`{{item.cd_sub_total}}`            |`{{item.subTotal}}`   | Subtotal del producto, calculo entre unidades y valor del producto |
-|`{{item.cd_id}}`                   |`{{item.id}}`         | ID del producto dentro del carro |
-|`{{item.cd_id_discount}}`          |`{{item.discountId}}` | ID del descuento |
-|`{{item.cd_image}}`                |`{{item.image}}`      | Imagen del producto |
-|`{{item.id_variante_producto}}`    |`{{item.variantId }}`  | ID de la variante|
-|`{{item.codigo_variant_producto}}` |`{{item.sku}}`        | SKU |
+|<sup>`{{item.cd_q}}`                    |`{{item.quantity}}`   | Unidades de un producto del carro |
+|<sup>`{{item.cd_unit_value}}`           |`{{item.value}}`      | Valor del Producto |
+|<sup>`{{item.cd_discount}}`</sup>             |`{{item.discount}}`   | Descuento |
+|<sup>`{{item.cd_item_name}}` </sup>           |`{{item.name}}`       | Nombre del producto (`nombre producto` + `nombre variante`) |
+|<sup>`{{item.cd_sub_total}}`</sup>            |`{{item.subTotal}}`   | Subtotal del producto, calculo entre unidades y valor del producto |
+|<sup>`{{item.cd_id}}`</sup>                   |`{{item.id}}`         | ID del producto dentro del carro |
+|<sup>`{{item.cd_id_discount}}`</sup>          |`{{item.discountId}}` | ID del descuento |
+|<sup>`{{item.cd_image}}`</sup>                |`{{item.image}}`      | Imagen del producto |
+|<sup>`{{item.id_variante_producto}}`</sup>    |`{{item.variantId }}`  | ID de la variante|
+|<sup>`{{item.codigo_variante_producto}}`</sup> |`{{item.sku}}`        | SKU |
 |                                   |`{{item.link}}`       | url de la página del producto |
 |                                   |`{{item.description}}`| Descripción del producto |
 
