@@ -35,7 +35,7 @@ Se utiliza "for". Ejemplo:
 |`{{item.cd_q}}`                    |`{{item.quantity}}`   | Unidades de un producto del carro |
 |`{{item.cd_unit_value}}`           |`{{item.value}}`      | Valor del Producto |
 |`{{item.cd_discount}}`             |`{{item.discount}}`   | Descuento |
-|`{{item.cd_item_name}}`            |`{{item.name}}`       | Nombre del producto (concatenación de nombre del producto con variant del producto) |
+|`{{item.cd_item_name}}`            |`{{item.name}}`       | Nombre del producto (`nombre producto` + `nombre variante`) |
 |`{{item.cd_sub_total}}`            |`{{item.subTotal}}`   | Subtotal del producto, calculo entre unidades y valor del producto |
 |`{{item.cd_id}}`                   |`{{item.id}}`         | ID del producto dentro del carro |
 |`{{item.cd_id_discount}}`          |`{{item.discountId}}` | ID del descuento |
