@@ -1,3 +1,69 @@
+| variante | descripcion |
+| -------- | ----------- |
+| `{{menu}}`| `objeto` conjunto de enlaces del menu |
+| `{{item}}`| `objeto` elemento de iteracion |
+|`{{ item.ml_id }}` | id del elemento en el menú |
+| `{{ item.ml_name }}` | nombre del elemento en el menú |
+| `{{ item.ml_link }}` | enlace del elemento en el menú |
+
+```js
+   {% for item in menu %}
+      {{ item.ml_id }}
+      {{ item.ml_name }}
+      {{ item.ml_link }}
+   {% endfor %}
+```
+
+### Sub menú
+Para trabajar con submenú debes definir una variable local y usar el filtro `get_sub`, en bsale se puede dibujar un menú de diferentes niveles, sin embargo `no se recomienda trabajar con más de 3 niveles de profundidad`.
+
+```js
+{% assign submenu =  item.ml_id | get_sub %}
+```
+#### Construccion de submenú
+
+```js
+   {% for item in menu %}
+      // primer nivel
+      
+      {{ item.ml_id }}
+      {{ item.ml_name }}
+      {{ item.ml_link }}
+
+      {% assign submenu =  item.ml_id | get_sub %}
+      {% for i in submenu %}
+         // segundo nivel
+         
+         {{ i.ml_id }}
+         {{ i.ml_name }}
+         {{ i.ml_link }}
+
+         {% assign subsubmenu =  i.ml_id | get_sub %}
+         {% for j in subsubmenu %}
+            // tercer nivel    
+         
+            {{ j.ml_id }}
+            {{ j.ml_name }}
+            {{ j.ml_link }}
+
+            {% assign subsubsubmenu =  j.ml_id | get_sub %}
+            {% for k in subsubsubmenu %}
+               // cuarto nivel  
+               {{ k.ml_id }}
+               {{ k.ml_name }}
+               {{ k.ml_link }}
+               ...
+            {% endfor %}
+
+         {% endfor %}
+
+      {% endfor %}
+
+   {% endfor %}
+```
+
+
+## Ejemplo menu de 3 niveles 
 ```html
 <ul class="bs-nav-menu navbar-nav position-relative">
     {% for item in menu %}
