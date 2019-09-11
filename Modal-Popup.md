@@ -43,4 +43,4 @@ Los template hasta 2018 usaban `bootstrap 3`, su modal se construye así:
    })()
 </script>
 ```
-Mas documentación en [aquí](https://getbootstrap.com/docs/3.4/javascript/#modals-options)
+Más documentación en [aquí](https://getbootstrap.com/docs/3.4/javascript/#modals-options)
