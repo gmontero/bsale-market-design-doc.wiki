@@ -1,11 +1,10 @@
 ## Template 2019
 
 ## Template Anteriores
+
+Los template hasta 2018 usaban `bootstrap 3`, su modal se construye así:
+
 ```html
-<!-- Botón que llama al modal -->
-<button type="button" class="btn btn-primary" data-toggle="modal" data-target="#idModal">
-   Abrir Modal
-</button>
 
 <!-- Modal -->
 <div id="idModal" class="modal fade" role="dialog">
@@ -34,11 +33,14 @@
 
   </div>
 </div>
+
 <script>
+   // modal se abre al cargar la página 
    (function(){
-      $('#my-modal').modal({
-         show: 'false'
+      $('#idModal').modal({
+         show: 'true'
       });
    })()
 </script>
 ```
+Mas documentación en [aquí](https://getbootstrap.com/docs/3.4/javascript/#modals-options)
