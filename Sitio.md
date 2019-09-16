@@ -37,7 +37,7 @@ Ej.:
 | `{{site.currency.symbol}}` | simbolo. ej: `$` `S/` |  configuración de moneda |
 | `{{site.currency.decimals}}` | numero de decimales |  configuración de moneda |
 | `{{site.currency.isoCode}}` | nombre de la moneda. ej: `CLP`, `PEN` , `USD`|  configuración de moneda |
-| `{{site.currency.round}}` | `boolean` **true** o **false** | no editable* | 
+| `{{site.currency.round}}` | `boolean` **true** o **false** | configuración de moneda | 
 | `{{site.currency.decimalSeparator}}`| carácter de separador decimal: `,`,`.` | no editable*|
 | `{{site.currency.thousandSeparator}}`| carácter de separador de miles: `.`,`,`| no editable* |
 
