@@ -38,11 +38,14 @@ Ej.:
 | `{{site.currency.decimals}}` | numero de decimales | 
 | `{{site.currency.isoCode}}` | nombre de la moneda. ej: `CLP`, `PEN` , `USD`| 
 | `{{site.currency.round}}` | `boolean` **true** o **false** | 
+| `{{site.currency.decimalSeparator}}`| carácter de separador decimal: `,`,`.` configurado según país de la empresa|
+| `{{site.currency.thousandSeparator}}`| carácter de separador de miles: `.`,`,` configurado según país de la empresa|
 
 ## Pais (beta)
 | código | descripción |
 | ------ | ----------- |
 | `{{site.country}}` | nombre del pais. ej: `Chile`, `Perú` |
+| `{{site.countryIso}}` | sigla ISO del país `cl`, `pe` |
 
 ## Redes Sociales
 `{{ site.social_networks }}`
