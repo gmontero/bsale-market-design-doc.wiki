@@ -31,15 +31,17 @@ Ej.:
 ## Moneda (beta)
 `{{site.currency}}`
 
-| código | descripción |
-| ------ | ----------- |
-| `{{site.currency.name}}` | nombre de la moneda. ej: `peso chileno` |
-| `{{site.currency.symbol}}` | simbolo. ej: `$` `S/` | 
-| `{{site.currency.decimals}}` | numero de decimales | 
-| `{{site.currency.isoCode}}` | nombre de la moneda. ej: `CLP`, `PEN` , `USD`| 
-| `{{site.currency.round}}` | `boolean` **true** o **false** | 
-| `{{site.currency.decimalSeparator}}`| carácter de separador decimal: `,`,`.` configurado según país de la empresa|
-| `{{site.currency.thousandSeparator}}`| carácter de separador de miles: `.`,`,` configurado según país de la empresa|
+| código | descripción | Configurable | 
+| ------ | ----------- | --------- |
+| `{{site.currency.name}}` | nombre de la moneda. ej: `peso chileno` | configuración de moneda | 
+| `{{site.currency.symbol}}` | simbolo. ej: `$` `S/` |  configuración de moneda |
+| `{{site.currency.decimals}}` | numero de decimales |  configuración de moneda |
+| `{{site.currency.isoCode}}` | nombre de la moneda. ej: `CLP`, `PEN` , `USD`|  configuración de moneda |
+| `{{site.currency.round}}` | `boolean` **true** o **false** | no editable* | 
+| `{{site.currency.decimalSeparator}}`| carácter de separador decimal: `,`,`.` | no editable*|
+| `{{site.currency.thousandSeparator}}`| carácter de separador de miles: `.`,`,`| no editable* |
+
+> (*) según país de la empresa
 
 ## Pais (beta)
 | código | descripción |
