@@ -3,7 +3,7 @@
 Este componente permite que google pueda gestionar la información de tu sitio web, debe ir dentro del [[Componente Body]] 
 
 #### versión septiembre 2019
-```
+```django
 {% capture collection_description %} {{title}}: {%for product in collection%}{{product.tg_display_name}}{% if forloop.last%}.{%else%}, {%endif%}{%endfor%}{%endcapture%}
 {% capture schema %}
 {
@@ -13,7 +13,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
             "@type": "Store",
             "name": "{{site.name}}",
             "description": "{{site.description | replace: '"','&#34;'}}.",
-            "telephone": [{% for tel in site.contact_numbers %}"{{tel}}"{% unless forloop.last%},{%endunless%}{%endfor%}],
+            "telephone": [{% for tel in site.contact_numbers %}"{{tel}}"{% unless forloop.last%},{% endunless %}{% endfor %}],
             "priceRange": "$$",
             "image": "{{ site.logo| image_url: 'O' }}",
             "address": {
@@ -36,7 +36,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
             "sameAs": [
                 {% for rrss in site.social_networks %}
                     {% assign social_network = element[1] %}
-                    "{{ rrss.value }}"{%unless forloop.last%},{%endunless%}
+                    "{{ rrss.value }}"{% unless forloop.last %},{% endunless %}
                 {%endfor%}
             ]
         },
@@ -49,7 +49,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                 "url": "{{product.link}}",
                 {% comment %}IMAGES{% endcomment %}
                 "image":[{% for i in images %}
-                            "{{ i.imagen_url}}" {%unless forloop.last%},{%endunless%}
+                            "{{ i.imagen_url}}" {% unless forloop.last %},{% endunless %}
                         {% endfor %}],
                 {% comment %}BRAND{% endcomment %}
                 "brand": {
@@ -83,15 +83,15 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                     {%else%}
                         "availability": "https://schema.org/OutOfStock",
                     {%endif%}
-                    "url": "{{product.link}}",
+                    "url": "{{ product.link }}",
                     "seller": {
                         "@type": "Organization",
                         "name": "{{ site.name }}",
-                        "url": "{{canonical_url}}"
+                        "url": "{{ canonical_url }}"
                     }
                 }
             },{
-                {%comment%} BREADCRUMB LIST{%endcomment%}
+                {% comment %} BREADCRUMB LIST{% endcomment %}
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     {% if brand.size > 0 %}
@@ -124,7 +124,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
             },
         {% elsif current_url contains '/collection/' or current_url contains '/brand/' %}
 
-            {%comment%}COLLECTION{%endcomment%}
+            {% comment %}COLLECTION{% endcomment %}
                 {
                     "@type": "ItemList",
                     "name": "{{title| replace: '"','&#34;'}}",
@@ -140,11 +140,11 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                                 "url": "{{canonical_url}}{{link}}#product-{{product.id}}",
                                 "image": "{{product.defaultImage| image_url}}"
                             }
-                            }{%unless forloop.last%},{%endunless%}
+                            }{% unless forloop.last %},{% endunless %}
                                 {% endfor %}
                     ]
                 },{
-            {%comment%} BREADCRUMB LIST{%endcomment%}
+            {% comment %} BREADCRUMB LIST{% endcomment %}
 
                     "@type": "BreadcrumbList",
                         "itemListElement": [
@@ -186,7 +186,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                 "description": "{{article.content | strip_html | replace:'"', '&#34;' | truncate: 100, "..."}}"
             },{
 
-            {%comment%} BREADCRUMB LIST{%endcomment%}
+            {% comment %} BREADCRUMB LIST{% endcomment %}
 
                 "@type": "BreadcrumbList",
                 "itemListElement": [
@@ -209,7 +209,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
             },
             {% elsif current_url.size > canonical_url.size %}
             {
-                {%comment%} BREADCRUMB LIST{%endcomment%}
+                {% comment %} BREADCRUMB LIST{% endcomment %}
 
                 "@type": "BreadcrumbList",
                 "itemListElement": [
@@ -223,7 +223,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                     }
                 ]
             },
-            {%endif%}
+            {% endif %}
             {
                 {% comment %}BUSQUEDA{% endcomment %}
                 "@type": "WebSite",
@@ -236,7 +236,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
             }
     ]{% comment %}@graph{% endcomment %}
 }
-{%endcapture%}
+{% endcapture %}
 <script type="application/ld+json">
     {{ schema | strip_newlines | replace:"  ","" }}
 </script>
