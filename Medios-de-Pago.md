@@ -17,7 +17,7 @@ Desde 2019 es posible obtener los logos de los medios de pago en sus versiones b
 | `"c"` | color | |
 
 #### Estructura `liquid`
-```js
+```django
       {% assign color = "c" %} <!-- puede ser: "b", "w" o "c" (b = black, w = white, c = color) -->
       {% for pay in pay_types %}
          {% if pay.image != null %}
@@ -39,7 +39,7 @@ Desde 2019 es posible obtener los logos de los medios de pago en sus versiones b
 ```
 #### Un ejemplo utilizando `bootstrap 4.3` basado en [template base beta](https://templatebasebeta.bsalemarket.com)
 
-```html
+```django
    <section class="row justify-content-center">
       {% assign color = "c" %} <!-- puede ser: "b", "w" o "c" (b = black, w = white, c = color) -->
       {% for pay in pay_types %}
