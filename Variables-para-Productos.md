@@ -6,7 +6,8 @@ Cada producto tiene una página particular dentro del sitio que puedes encontrar
 | Código | Descripción |
 | --------------------- | ------------------- |
 | `{{ product.title }}` | Nombre del Producto |
-| `{{ product.description }}` | Descripción general del producto |
+| `{{ product.description }}` | Descripción principal del producto |
+| `{{ product.descriptions }}` | `array` [Otras descripciones](#otras-descripciones) del producto |
 | `{{ product.link }}` | url del producto `/product/[nombre-producto]` |
 | `{{ product.id }}` | ID del producto dentro de tu ecommerce |
 | `{{ product.variantId }}` | ID de la variante por defecto | 
