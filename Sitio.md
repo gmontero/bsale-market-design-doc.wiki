@@ -46,8 +46,10 @@ Ej.:
 ## Pais (beta)
 | código | descripción |
 | ------ | ----------- |
-| `{{site.country}}` | nombre del pais. ej: `Chile`, `Perú` |
-| `{{site.countryIso}}` | sigla ISO del país `cl`, `pe` |
+| `{{site.country}}` | nombre del pais*: `Chile`, `Perú` |
+| `{{site.countryIso}}` | sigla ISO del país*: `cl`, `pe` |
+
+> (*) según país de la empresa
 
 ## Redes Sociales
 `{{ site.social_networks }}`
@@ -55,16 +57,16 @@ Ej.:
 * [[Agregar tus redes sociales]]
 * [[compartir en redes sociales]]
 
-## Numeros de Contacto
+## Números de Contacto
 
 `{{ site.contact_numbers }}`
 
-```html
-	<ul>
+```django
+
 	{% for tel in site.contact_numbers %}
-		<li>{{tel}}</li>
+		{{tel}}
 	{% endfor %}
-	</ul>
+	
 ```
 
 
