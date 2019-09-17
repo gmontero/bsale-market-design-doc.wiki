@@ -15,6 +15,9 @@ Cada sitio tiene variables generales que puedes se llamadas para generar algunas
 | `{{ site.shop_address }}` | dirección de la tienda |
 | `{{ site.social_networks }}` | `array` [redes sociales](#redes-sociales)|
 | `{{ site.contact_numbers }}`| `array`[Números de Teléfono](#numeros-de-telefono)|
+|`{{site.track_manager_id}}`| ID de [Google Tag Manager](Google-Tag-Manager) |
+|`{{site.google_analytics_id }}`| ID de [Google Analytics](Google-Tag-Manager) |
+|`{{site.facebook_pixel_id}}`| ID de [Facebook Pixel](Facebook-Pixel)|
 
 > (*) según país de la empresa
 ## Logo
