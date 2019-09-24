@@ -1,11 +1,6 @@
-|Variable|contenido|
-| ------ | ------- |
-| `{{canonical_url}}` | url del home/inicio formato `https://misitio.com/` |
-| `{{current_url}}` | url de la pagina visitada `https://misitio.com/pagina-visitada` |
+Según el contenido las url del ecommerce están estructuradas de la siguiente forma:
 
-Según el contenido las url del ecommerce están estructuradas de la siguiente forma
-
-|| URL|contenido|
+|| URL*|contenido|
 | --- | ------ | ------- |
 | 1.| `https://misitio.cl` | home/inicio |
 | 2.| `https://misitio.cl/blog` | Blog, muestra artículos de tipo blog |
@@ -19,5 +14,26 @@ Según el contenido las url del ecommerce están estructuradas de la siguiente f
 | 10.| `https://misitio.cl/form/save/nombre-formulario/` | formulario enviado |
 | 11.| `https://misitio.cl/form/error/nombre-formulario/` | formulario error de envio |
 |12.| `https://misitio.cl/sheet/nombre-pagina` | páginas tipo sheet |
+> Todos los sitios en `Bsale` son `https`
+
+### Variables de url
+
+|Variable|contenido|
+| ------ | ------- |
+| `{{canonical_url}}` | url del home/inicio formato `https://misitio.com/` |
+| `{{current_url}}` | url de la pagina visitada `https://misitio.com/pagina-visitada` |
+
+### Evaluar cual es la url actual 
+
+```django
+{% if current_url contains "/product/" %}
+   es un producto
+{% elsif current_url contains "/collection/" %}
+   es una colección
+{% else %}
+   es otra página
+{% endif %}
+```
+
 
 
