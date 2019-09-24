@@ -12,7 +12,7 @@ Según el contenido las url del ecommerce están estructuradas de la siguiente f
 | 3.| `https://misitio.cl/article/nombre-articulo` | artículo |
 | 4.| `https://misitio.cl/collection/nombre-coleccion` | colección |
 | 5.| `https://misitio.cl/brand/nombre-coleccion` | colección según marca |
-| 5.| `https://misitio.cl/search?search_text=``valor-de-busqueda` | resultado de busqueda |
+| 5.| `https://misitio.cl/search?search_text=` `valor-de-busqueda` | resultado de busqueda |
 | 7.| `https://misitio.cl/product/nombre-producto` | producto |
 | 8.| `https://misitio.cl/cart/display/` | carro |
 | 9.| `https://misitio.cl/form/nombre-formulario/` | formulario  |
