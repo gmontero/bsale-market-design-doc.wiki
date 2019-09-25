@@ -1,11 +1,7 @@
-url: /checkout/success/[código validación (suceso)]
+url: `/checkout/success/[código validación {token}]`
 
 Corresponde a la compra completada.
 
-
-## Variables Liquid 
-
-***
 
 ## Checkout:
 Corresponde al detalle de la venta.
@@ -42,40 +38,54 @@ Corresponde al detalle de la venta.
 |`{{checkout.totalCart}}`| Total de Compra|
 |`{{checkout.shippingCost}}`|Costo del Despacho|
 |`{{checkout.total}}`| Valor total de compra carro + despacho |
+| **Compra**| |
+|`{{cart}}`| `object` [detalle de carro](#detalle-de-tarro) |
 
+## Detalle de carro:
+mantiene estructura de `cart_d`.
 
+```js
 
-
-
-
-
-
-
-
-
-
-Para la **fecha de la compra** se utiliza:
-```
-
-
-
-```
-
-
-Para el **valor total del carro la compra** se utiliza:
-```
-
-
+{% for item in cart %}
+     {{item.quantity}}
+     {{item.value}}
+     {{item.discount}}
+     {{item.name}}
+     {{item.subTotal}}
+     {{item.id}}
+     {{item.discountId}}
+     {{item.image}}
+     {{item.variantId}}
+     {{item.sku}}
+     {{item.link}}
+     {{item.description}}
+{% endfor %}
 
 ```
 
+| variable | valor | 
+| -------- | ----- |
+|`{{item.quantity}}`||
+|`{{item.value}}`||
+|`{{item.discount}}`||
+|`{{item.name}}`||
+|`{{item.subTotal}}`||
+|`{{item.id}}`||
+|`{{item.discountId}}`||
+|`{{item.image}}`||
+|`{{item.variantId}}`||
+|`{{item.sku}}`||
+|`{{item.link}}`||
+|`{{item.description}}`||
 
-Para el **valor total de la compra** se utiliza:
-```
 
 
 
-```
+
+
+
+
+
 
 
 Para los **datos de facturación del usuario (en formato JSON)** se utiliza:
@@ -86,12 +96,7 @@ Para los **datos de facturación del usuario (en formato JSON)** se utiliza:
 ```
 
 
-Para el **Nombre del tipo de despacho** se utiliza:
-```
 
-
-
-```
 
 
 Para definir si **es depacho por cobrar** se utiliza:
@@ -298,28 +303,11 @@ Para la **información del medio de pago** se utiliza:
 ***
 
 
-## Cart:
-Corresponde al detalle del carro (arreglo). Se mantiene estructura de Cart_d.
 
-Se utiliza "for". Ejemplo:
-```
 
-{% for item in cart%}
-     {{item.quantity}}
-     {{item.value}}
-     {{item.discount}}
-     {{item.name}}
-     {{item.subTotal}}
-     {{item.id}}
-     {{item.discountId}}
-     {{item.image}}
-     {{item.variantId}}
-     {{item.sku}}
-     {{item.link}}
-     {{item.description}}
-{% endfor%}
 
-```
+
+
 
 
 ***
@@ -339,16 +327,6 @@ Se utiliza:
 ***
 
 
-## Url_home:
-Corresponde a la url del inicio del sitio.
-
-Se utiliza:
-```
-
-{{url_home}}
-
-
-```
 
 
 ***
