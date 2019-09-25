@@ -4,10 +4,12 @@ url: `/cart/display/[nombre plantilla carro]`
 
 | Código             | Descripción | 
 | ------------------ | ----------- |
-| `{{subtotal}}`     | subtotal del carro (suma de todos los subtotales de los productos |
+| `{{subtotal}}`     | subtotal del carro, suma de todos los subtotales de los productos |
 | `{{items}}`        | Cantidad de items |
 | `{{url_checkout}}` | url del checkout Bsale |
-| `{{url_home}}`     | url del home |
+| `{{cart_d}}` | `object` [items del carro](#items-del-carro) |
+
+
 
 ## items del carro
 Corresponde al detalle del carro (arreglo).
