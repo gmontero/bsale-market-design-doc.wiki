@@ -58,9 +58,14 @@ Se utiliza "for". Ejemplo:
 #### Respuesta sin datos
 ```js
 {
-   total: null,
-   items: null,
-   mgs: "text/html"
+   success:true,
+   data: {
+      cart: {
+          total: null,
+          items: null,
+          mgs: "text/html"
+      }
+   }
 }
 ```
 
