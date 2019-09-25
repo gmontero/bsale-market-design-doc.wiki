@@ -67,8 +67,13 @@ Se utiliza "for". Ejemplo:
 #### Respuesta con datos (productos en el carro)
 ```js
 {
-   total: "$ 1.000",
-   items: 1,
-   mgs: "text/html"
+   success:true,
+   data: {
+      cart: {
+          total:"$ 99.999",
+          items: 99,
+          mgs: "text/html"
+      }
+   }
 }
 ```
