@@ -11,7 +11,7 @@
     * [[Blog| blog]]
     * [[Login| login]]
     * [[Carro| carro]]
-    * [[Success | success]]
+    * [[Checkout Compra exitosa]]
     * [[Form Message| form message]]
     * [[Hoja| hoja]]
     * [[Filtros Liquid | Filtros Bsale Liquid]]
