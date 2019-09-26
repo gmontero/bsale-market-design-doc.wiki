@@ -5,77 +5,35 @@ Corresponde al conjunto de artículos habilitados para desplegarse como blog
 
 ## Variables Liquid 
 
-***
+| variable | valor | 
+| -------- | ----- |
+| `{{articles}}` | `object` conjunto de todos los artículos | 
 
 ## Articles:
 Corresponde al grupo/arreglo de artículos.
 
-Se utiliza "for". Ejemplo:
-```
+Se utiliza `for` Ejemplo:
 
-{% for article in articles%}
+```django
+{% for article in articles %}
      {{article.title}}
      {{article.content}}
      {{article.modify_date}}
      {{article.link}}
      {{article.created}}
      {{article.imagen}}
-{% endfor%}
+{% endfor %}
 
 ```
+| variable | valor | 
+| -------- | ----- |
+|`{{article.title}}`| `string` Título del artículo |
+|`{{article.content}}`| `html` Contenido del articulo  |
+|`{{article.created}}`| `string`Fecha de creación del artículo |
+|`{{article.modify_date}}`| `string` Fecha de modificacion del artículo |
+|`{{article.link}}`| `string` `enlace` Enlace al artículo|
+|`{{article.imagen}}`| `string` `enlace` Imagen principal del artículo definida en su creación |
 
-
-***
-
-## Link:
-Corresponde a url de la blog(/blog)..
-
-Se utiliza:
-
-```
-
-{{link}}
-
-```
-
-***
-
-## Total_Page:
-Corresponde a la cantidad de páginas que se imprimirán.
-
-Se utiliza:
-
-```
-
-{{total_page}}
-
-```
-
-***
-
-## Total_item:
-Corresponde a la cantidad de artículos existentes en el blog.
-
-Se utiliza:
-
-```
-
-{{total_item}}
-
-```
-
-***
-
-## Item_per_page:
-Corresponde a la cantidad de artículos que se muestran por página.
-
-Se utiliza:
-
-```
-
-{{item_per_page}}
-
-```
 
 ## Utilizar un componente blog
 
