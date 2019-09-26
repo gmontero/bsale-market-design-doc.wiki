@@ -49,7 +49,7 @@ Los Componentes que utilices en varias páginas y que son únicos llámalos sól
 * [[Head | Componente HEAD]]
 * [[Body | Componente BODY]]
 * [[Cabecera | Componente Cabecera]]
-* [[Formulario | Componente Formulario]]
+* [[Formulario | Formularios ]]
 * [[Paginación | Componente Paginación]]
 * [[Buscador | Componente Buscador]]
 * [[Pie de página | Componente Pie de Página]]
