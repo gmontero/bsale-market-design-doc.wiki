@@ -15,19 +15,3 @@ La estructura básica de una plantilla debe utilizar los componentes [[head | co
    </body>
 </html>
 ```
-
-## Tipos de Plantillas
-* [[ Artículo | Plantilla Artículo]]
-* [[ Blog | Plantilla Blog]]
-* [[ Buscador | Plantilla Buscador ]]
-* [[ Carro | Plantilla Carro]]
-* [[ Colección | Plantilla Colección]]
-* [[ Compra completada | Plantilla Compra Completada]]
-* [[ Error Checkout | Plantilla Error Checkout]]
-* [[ Formulario | Plantilla Formulario]]
-* [[ Formulario Error | Plantilla Formulario Error ]]
-* [[ Formulario Ok | Plantilla Formulario Ok ]]
-* [[ Inicio (Página Principal)| Plantilla Inicio]]
-* [[ Marca | Plantilla Marca]]
-* [[Pagina no encontrada (error 404) | Plantilla Página No Encontrada (error 404)]]
-
