@@ -1,15 +1,12 @@
 <sub><sup>[[Home]] > [[Componente]] > Componente paginación </sup></sub>
 
-Se puede utilizar en las colecciones, búsquedas, marcas, blog
+Se puede utilizar en las colecciones, búsquedas, marcas, ~blog~`aun no habilitado`
 
-Para el **filtro utilizado** se utiliza:
-```
-{{''| paginate:'Anterior','Siguiente',''}}
 
-```
-### Solución exceso de páginas
 ```html
+<div class="bs-pagination">
 {{''| paginate:'Anterior','Siguiente',''}}
+</div>
 <script>
     function paginate(){
         var active = document.querySelector(".bs-pagination .actual");
@@ -21,6 +18,35 @@ Para el **filtro utilizado** se utiliza:
     }
     document.ready = paginate();
 </script>
+```
+
+En el archivo `modificaciones.css` agregar
+
+```css
+/********************
+pagination
+********************/
+.bs-pagination ul{
+    display:flex;
+    flex-wrap:wrap;
+}
+.bs-pagination li a{ /*borra todos*/
+    display:none;
+}
+/* solo muestra los que cumplen las condiciones */
+.bs-pagination li:first-child a,
+.bs-pagination li:last-child a,
+.bs-pagination li:nth-child(2) a,
+.bs-pagination li:nth-last-child(2) a,
+.bs-pagination li.page-prev a,
+.bs-pagination li.page-next a,
+.bs-pagination span{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:2.5rem;
+    height:2rem;
+}
 ```
 
 ## Estructura:
