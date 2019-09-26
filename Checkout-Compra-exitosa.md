@@ -35,6 +35,7 @@ Corresponde al detalle de la venta.
 |`{{checkout.payId}}`|ID |
 |`{{checkout.payType}}` | nombre |
 |`{{checkout.createAt}}`| Fecha de Compra |
+| `{{checkout.createAtZone}}`| `new` Fecha de Compra con zona horario del país | 
 |`{{checkout.totalCart}}`| Total de Compra|
 |`{{checkout.shippingCost}}`|Costo del Despacho|
 |`{{checkout.total}}`| Valor total de compra carro + despacho |
