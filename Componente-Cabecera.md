@@ -11,6 +11,6 @@ La Cabecera o Header de la parte superior de tu e-commerce, por lo general en el
        </a>
    </div>
    {{"Menú principal" | get_menu: "Cabecera - Menú" }}
-   <a href="cart/display/carro">ir al carro</a>
+   <a href="cart/display/">ir al carro</a>
 </header>
 ```  
