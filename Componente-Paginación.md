@@ -4,8 +4,16 @@ Se puede utilizar en las colecciones, búsquedas, marcas, ~blog~`aun no habilita
 
 
 ```html
+{{''| paginate:'String boton anterior ','String boton siguiente',''}}
+```
+
+### Componente
+
+Para usar iconos se recomienda usar [Font Awesome](https://fontawesome.com/)
+
+```html
 <div class="bs-pagination">
-{{''| paginate:'Anterior','Siguiente',''}}
+{{ '' | paginate: '<i class="fas fa-angle-left"></i>', '<i class="fas fa-angle-right"></i>', '' }}
 </div>
 <script>
     function paginate(){
@@ -19,7 +27,7 @@ Se puede utilizar en las colecciones, búsquedas, marcas, ~blog~`aun no habilita
     document.ready = paginate();
 </script>
 ```
-
+###CSS
 En el archivo `modificaciones.css` agregar
 
 ```css
