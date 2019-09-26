@@ -1,6 +1,10 @@
 <sub><sup>[[Home]] > [[Componente]] > Componente paginación </sup></sub>
 
-Se puede utilizar en las colecciones, búsquedas, marcas, ~blog~`aun no habilitado`
+Se puede utilizar en:
+* Colecciones
+* Búsquedas
+* Colecciones por Marcas
+*  ~blog~ `aun no habilitado`
 
 
 ```html
@@ -27,7 +31,7 @@ Para usar iconos se recomienda usar [Font Awesome](https://fontawesome.com/)
     document.ready = paginate();
 </script>
 ```
-###CSS
+### CSS
 En el archivo `modificaciones.css` agregar
 
 ```css
