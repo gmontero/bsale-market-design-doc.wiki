@@ -7,8 +7,23 @@ Para el **filtro utilizado** se utiliza:
 {{''| paginate:'Anterior','Siguiente',''}}
 
 ```
+### Solución exceso de páginas
+```html
+{{''| paginate:'Anterior','Siguiente',''}}
+<script>
+    function paginate(){
+        var active = document.querySelector(".bs-pagination .actual");
+        var next = active ? active.parentElement.nextElementSibling : undefined;
+        var prev = active ? active.parentElement.previousElementSibling : undefined;
+        
+        if(next){next.classList.add("page-next");}
+        if(prev){prev.classList.add("page-prev");}
+    }
+    document.ready = paginate();
+</script>
+```
 
- Devuelve la siguiente estructura:
+## Estructura:
 
 ### Si estás en la primera página (1)
 
@@ -69,3 +84,4 @@ Para el **filtro utilizado** se utiliza:
    </li>
 </ul>
 ```
+
