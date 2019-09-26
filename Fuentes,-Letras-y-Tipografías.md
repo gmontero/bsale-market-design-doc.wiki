@@ -1,13 +1,24 @@
 ## Cargar tipografía 
 
-Para trabajar con tipografias diferentes puedes emplear [google fonts](https://fonts.google.com/) cargando en el componente `style css > fuentes y letras` la tipografía y pegando el link de la fuente en este componente:
+Para trabajar con tipografias diferentes puedes emplear:
+* [google fonts](https://fonts.google.com/)
+* [adobe edge fonts](https://edgewebfonts.adobe.com)
 
+Cargando en el componente `style css > fuentes y letras` la tipografía y pegando el link de la fuente en este componente:
+
+### Google fonts
 ```html
 <link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
 ```
+
+### Adobe edge fonts
+```html
+<script src="//use.edgefonts.net/aclonica.js"></script>
+```
+
 > NO SE RECOMIENDA USAR MÁS DE 3 FUENTES POR SITIO WEB, ya que ello aumenta el tiempo de carga de tu sitio
 
-### Utilizar la tipografía
+## Utilizar la tipografía
 
 Dentro de el archivo `modificaciones.css` asigna la fuente al body
 
