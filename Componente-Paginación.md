@@ -20,15 +20,13 @@ Para usar iconos se recomienda usar [Font Awesome](https://fontawesome.com/)
 {{ '' | paginate: '<i class="fas fa-angle-left"></i>', '<i class="fas fa-angle-right"></i>', '' }}
 </div>
 <script>
-    function paginate(){
+    (function paginate(){
         var active = document.querySelector(".bs-pagination .actual");
         var next = active ? active.parentElement.nextElementSibling : undefined;
         var prev = active ? active.parentElement.previousElementSibling : undefined;
-        
         if(next){next.classList.add("page-next");}
         if(prev){prev.classList.add("page-prev");}
-    }
-    document.ready = paginate();
+    })();
 </script>
 ```
 ### CSS
