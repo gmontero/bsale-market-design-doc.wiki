@@ -2,6 +2,17 @@ url: /login
 
 Corresponde al registro de usuarios en sitio y al inicio de sesión.
 
+| variable | valor | 
+| -------- | ----- | 
+| `{{login}}`|  `boolean` devuelve si el login esta habilitado en la configuración|
+| **Usuario** ||
+| `{{user.name}}`| `number` id del usuario|
+| `{{user.name}}`| `string` nombre del usuario |
+| `{{user.email}}`| `string` correo electrónico del usuario |
+| `{{user.loged}}`|  `boolean` devuelve si el usuario está logueado |
+| `{{user.account_url}}`| `string` url del perfil de usuario  |
+| `{{user.logout_url}}`| `string` url de salida del usuario  |
+
 
 ## Liquid para Componente “ Login” 
 
