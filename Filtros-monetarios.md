@@ -1,13 +1,76 @@
-```
-{{ 1000 | money_filter}}
-```
-#### Resultados
+Filtro funciona de acuerdo a la configuración de la moneda, en ella se le deben indicar:
+* signo de la moneda
+* ISO code de la moneda
+* cantidad de decimales
+* si emplea valores aproximados
 
-Chile
+Los separadores de miles y separador de decimales son configurados según el país de la tienda. 
+
+| valor | Chile | Perú | Resultado |
+| ----- | ----- | ---- | --------- |
+| separador de miles | `.`|`,`| 1.000.000,5 |
+| separador de decimales | `,`|`.`|  1,000,000.5 |
+
+
+## Utilización del filtro
+
+### Ejemplos
+
+#### Peso Chileno
+| configuración moneda | valor |
+| ------------- | ----- |
+| signo de la moneda | `$` |
+| ISO code de la moneda | `CLP` |
+| cantidad de decimales | `0` |
+| emplea valores aproximados |  `si` |
+| País de la tienda | `Chile` |
 ```
- $1.000
+{{ 1000.5 | money_filter}}
 ```
-Perú
 ```
- S/ 1.000
+ $ 1.000
+```
+
+#### Dólar Estadounidense , tienda en Chile
+| configuración moneda | valor |
+| ------------- | ----- |
+| signo de la moneda | `USD$` |
+| ISO code de la moneda | `USD` |
+| cantidad de decimales | `2` |
+| emplea valores aproximados |  `si` |
+| País de la tienda | `Chile` |
+```
+{{ 1000.5 | money_filter}}
+```
+```
+ USD$ 1.000,50
+```
+
+#### Sol Peruano 
+| configuración moneda | valor |
+| ------------- | ----- |
+| signo de la moneda | `S/` |
+| ISO code de la moneda | `PEN` |
+| cantidad de decimales | `2` |
+| emplea valores aproximados |  `si` |
+| País de la tienda | `Perú` |
+```
+{{ 1000.5 | money_filter}}
+```
+```
+ S/ 1,000.50
+```
+#### Dólar Estadounidense , tienda en Perú
+| configuración moneda | valor |
+| ------------- | ----- |
+| signo de la moneda | `US$` |
+| ISO code de la moneda | `USD` |
+| cantidad de decimales | `2` |
+| emplea valores aproximados |  `si` |
+| País de la tienda | `Perú` |
+```
+{{ 1000.5 | money_filter}}
+```
+```
+ US$ 1,000.50
 ```
