@@ -6,10 +6,11 @@ El filtro funciona de acuerdo a la configuración de la moneda, en ella se deben
 
 Los separadores de miles y separador de decimales son configurados según el país de la tienda. 
 
-| valor | Chile | Perú | Resultado |
-| ----- | ----- | ---- | --------- |
-| separador de miles | `.`|`,`| 1.000.000,5 |
-| separador de decimales | `,`|`.`|  1,000,000.5 |
+| valor | Chile | Perú | 
+| ----- | ----- | ---- | 
+| separador de miles | `.`|`,`| 
+| separador de decimales | `,`|`.`| 
+| Resultado | _1.000.000,5_ | _1,000,000.5_ |
 
 
 ## Utilización del filtro
