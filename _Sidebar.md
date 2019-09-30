@@ -2,20 +2,19 @@
 ## _[[Liquid Bsale]]_
   * [[Filtros | Filtros Bsale Liquid ]]
   * [[Variables Liquid | Variables]]
-    * [[Sitio (NUEVO) | sitio ]]
+    * _[[Sitio]]_
     * _[[Productos| Variables para Productos]]_
     * _[[Colecciones| Variables de Colección]]_
     * _[[Marca| Variables de Colección]]_
     * _[[Search| Variables de Colección]]_
-    * [[Artículo| artículo]]
-    * [[Blog| blog]]
-    * [[Login Usuarios]]
-    * [[Carro| carro]]
-    * [[Checkout Compra exitosa]]
-    * [[Form Message| form message]]
-    * [[Hoja| hoja]]
-    * [[Filtros Liquid | Filtros Bsale Liquid]]
-    * [[Estructuras Lógicas]]
+    * _[[Artículo| artículo]]_
+    * _[[Blog| blog]]_
+    * _[[Login Usuarios]]_
+    * _[[Carro| carro]]_
+    * _[[Checkout Compra exitosa]]_
+    * _[[Formularios]]_
+    * _[[Filtros Liquid | Filtros Bsale Liquid]]_
+    * _[[Estructuras Lógicas]]_
   * [[Nomenclatura]]
 ## _[[Plantillas]]_
 ## _[[Componentes | Componente]]_
