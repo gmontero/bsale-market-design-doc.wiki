@@ -41,3 +41,33 @@ Ejemplo utilizando bootstrap 4.3
   </div>
 {% endif %}
 ```
+
+
+Template version [[4.0.0 | template versión 4]]
+
+```django
+{% if login %}
+    {% if user.loged == true %}
+        <div class="dropdown">
+            <button class="bs-login btn dropdown-toggle" 
+                    data-toggle="dropdown">
+                    <i class="fas fa-user"></i>
+                    <span class="ml-2 ">{{ user.name }}</span>
+            </button>
+            <div id="usermenu" class="dropdown-menu dropdown-menu-right">
+                <a  class="dropdown-item" href="{{ user.account_url }}">
+                    <i class="fas fa-user-cog"></i> Mi Cuenta
+                </a>
+           
+                <a class="dropdown-item" href="{{ user.logout_url }}">
+                    <i class="fas fa-power-off mr-1"></i> Cerrar Sesión
+                </a>
+            </div>
+        </div>
+    {% else %}
+        <a class="btn btn-link" href="/login" title="Iniciar Sesión">
+            <i class="fas fa-user"></i>
+        </a>
+    {% endif %}
+{% endif %}
+```
