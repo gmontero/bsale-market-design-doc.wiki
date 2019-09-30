@@ -1,8 +1,8 @@
-Filtro funciona de acuerdo a la configuración de la moneda, en ella se le deben indicar:
-* signo de la moneda
+El filtro funciona de acuerdo a la configuración de la moneda, en ella se deben indicar:
+* Signo de la moneda
 * ISO code de la moneda
-* cantidad de decimales
-* si emplea valores aproximados
+* Cantidad de decimales
+* Si emplea valores aproximados
 
 Los separadores de miles y separador de decimales son configurados según el país de la tienda. 
 
