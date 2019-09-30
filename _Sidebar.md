@@ -9,7 +9,7 @@
     * _[[Search| Variables de Colección]]_
     * [[Artículo| artículo]]
     * [[Blog| blog]]
-    * [[Login| login]]
+    * [[Login Usuarios]]
     * [[Carro| carro]]
     * [[Checkout Compra exitosa]]
     * [[Form Message| form message]]
