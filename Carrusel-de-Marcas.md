@@ -1,5 +1,14 @@
-## Componente
+| variable | valor | 
+| -------- | ----- |
+| `{{brand_list}}`|`object` lista de marcas en el ecommerce <sup>1</sup> |
+| `{{brand.br_count}}` | `number` cantidad de marcas | 
+| `{{brand.br_url_logo}}`| `string`  url logo de la marca | 
+| `{{brand.link}}`| `string` url colección de la marca | 
+| `{{brand.br_name}}` | `string` nombre de la marca | 
 
+> 1. para qué una marca aparezca en la lista necesita que exista al menos un producto de dicha marca en el ecommerce 
+
+## Componente template antiguos
 ```html
 <div class=" owl-carousel home-brand">
    {% for brand in brand_list%}
@@ -47,7 +56,7 @@ $(document).ready(function(){
 </script>
 ```
 
-## Metodo de llamado
+## Método de llamado
 
 Llamar con `get_brands` de esta forma
 
