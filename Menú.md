@@ -88,7 +88,7 @@ Para trabajar con submenú debes definir una variable local y usar el filtro `ge
                             {% if sub_sub_menu.size > 0 %}
                                 <div class="col-lg-3">
                                     <a  class="mx-3 d-block"   
-                                        href="#" 
+                                        href="{{sub_item.ml_link}}" 
                                         title="{{ sub_item.ml_name }}">
                                         {{ sub_item.ml_name }}          
                                     </a>
@@ -96,8 +96,8 @@ Para trabajar con submenú debes definir una variable local y usar el filtro `ge
                                         {% for sub_sub_item in sub_sub_menu %}
                                             <li>
                                                 <a  class="mx-3 d-block"   
-                                                    href="#" 
-                                                    title="{{ sub_sub_item.ml_name }}" style="background:silver">
+                                                    href="{{sub_sub_item.ml_link}}" 
+                                                    title="{{ sub_sub_item.ml_name }}">
                                                     {{ sub_sub_item.ml_name }}          
                                                 </a>
                                             </li>
@@ -107,7 +107,7 @@ Para trabajar con submenú debes definir una variable local y usar el filtro `ge
                             {% else %}
                                 <div class="col-lg-3">
                                     <a  class="mx-3 d-block"   
-                                        href="#" 
+                                        href="{{sub_item.ml_link}}"  
                                         title="{{ sub_item.ml_name }}">
                                         {{ sub_item.ml_name }}          
                                     </a>
@@ -120,7 +120,7 @@ Para trabajar con submenú debes definir una variable local y usar el filtro `ge
             {% else %}
             {%comment%}<!---- x <= 8 items en segundo nivel sin 3 ------------------------->{%endcomment%}
                 <li class="nav-item dropdown">
-                <a  class="nav-link dropdown-toggle" href="#" 
+                <a  class="nav-link dropdown-toggle" href="{{ item.ml_link }}"  
                     id="navbarDropdown{{ forloop.index }}" 
                     role="button" data-toggle="dropdown" 
                     aria-haspopup="true" aria-expanded="false" 
@@ -140,12 +140,33 @@ Para trabajar con submenú debes definir una variable local y usar el filtro `ge
         {%comment%}<!------ sin sub menu ----------------------------------------------------------------->{%endcomment%}
             <li class="nav-item dropdown " style="position:static">
                 <a  class="nav-link" 
-                    href="#" 
+                    href="{{ item.ml_link }}"
                     title="{{ item.ml_name }}">
                       {{ item.ml_name }}          
                 </a>
             </li>
         {% endif %}
     {% endfor %}
+    {% if login %}
+        {% if user.loged == true %}
+            <li class="nav-item dropdown d-md-none">
+                <a class="nav-link dropdown-toggle py-lg-2 px-3" href="#" id="userlog" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    <i class="fas fa-user"></i>
+                    <span class="mr-2 ">{{ user.name }}</span>
+                </a>
+                <div class="dropdown-menu" aria-labelledby="userlog">
+                    <a class="dropdown-item" href="{{ user.account_url }}">Mi Cuenta</a>
+       
+                    <a class="dropdown-item" href="{{ user.logout_url }}">Cerrar Sesión</a>
+                </div>
+            </li>
+        {% else %}
+            <li class="nav-item d-md-none">
+                <a class="nav-link bs-login py-lg-2 px-3" href="/login">
+                    <i class="fas fa-user"></i>
+                    Iniciar sesión
+                </a>
+            </li>
+        {% endif %}
+    {% endif  %}
 </ul>
-```
