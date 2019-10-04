@@ -11,7 +11,6 @@
     * _[[Blog| blog]]_
     * _[[Login Usuarios]]_
     * _[[Carro| carro]]_
-
     * _[[Filtros Liquid | Filtros Bsale Liquid]]_
     * _[[Estructuras Lógicas]]_
     * `New`
