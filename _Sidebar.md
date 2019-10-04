@@ -12,13 +12,13 @@
     * _[[Login Usuarios]]_
     * _[[Carro| carro]]_
 
-    * _[[Checkout Compra exitosa]]_ `new`
-    * _[[Formularios]]_ `new`
-    * _[[Slider Carrusel]]_ `new`
-    * _[[Paginado | Componente-Paginación ]]_ `new`
-
     * _[[Filtros Liquid | Filtros Bsale Liquid]]_
     * _[[Estructuras Lógicas]]_
+    * `New`
+       * _[[Checkout Compra exitosa]]_ 
+       * _[[Formularios]]_ 
+       * _[[Slider Carrusel]]_
+       * _[[Paginado | Componente-Paginación ]]_ 
   * [[Nomenclatura]]
 ## _[[Plantillas]]_
 ## _[[Componentes | Componente]]_
