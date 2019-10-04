@@ -70,7 +70,7 @@
 Icono en base a [[fontawesome.com | https://fontawesome.com/v4.7.0/icon/envelope/]]
 ```js
 
-{{ "contactanos" | print_form: "Gracias por contactarnos", "<i class="fa fa-envelope" aria-hidden="true"></i>", "", true }}
+{{ "contactanos" | print_form: "Gracias por contactarnos", "<i class='fa fa-envelope'></i>", "*", true }}
 
 ```
 
@@ -84,7 +84,7 @@ Es posible emplear respuestas personalizadas capturando los datos que el cliente
 
 `{{data}}` captura los datos aportados por el cliente en los formulario según el campo. De tal forma que si el formulario tiene un campo `email` el correo electrónico de cliente será `{{data.email}}`
 
-**La única limitante es que los nombre de los campos NO PUEDEN TENER ESPACIOS**
+**La única limitante es que los nombre de los campos NO PUEDEN TENER ESPACIOS** variables como ~data.correo-electrónico~ no funcionan 
 
 
 
