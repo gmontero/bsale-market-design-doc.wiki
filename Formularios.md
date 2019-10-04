@@ -75,3 +75,18 @@ Icono en base a [[fontawesome.com | https://fontawesome.com/v4.7.0/icon/envelope
 ```
 
 ## Correo de Respuestas
+
+Todos los formularios pueden ser configurados para notificar al cliente la recepción de su correo. Para ello se debe habilitar la opción `Habilitar envío de email al cliente` en la configuración del formulario. 
+
+### Respuestas personalizadas 
+
+Es posible emplear respuestas personalizadas capturando los datos que el cliente llenó en el formulario, esto es posible utilizando la variable `{{data}}`
+
+`{{data}}` captura los datos aportados por el cliente en los formulario según el campo. De tal forma que si el formulario tiene un campo `email` el correo electrónico de cliente será `{{data.email}}`
+
+**La única limitante es que los nombre de los campos no pueden tener espacio**
+
+
+
+
+
