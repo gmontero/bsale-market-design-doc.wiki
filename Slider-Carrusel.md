@@ -50,20 +50,14 @@ Crea un carousel utilizando [owl.carousel](http://owlcarousel2.github.io/OwlCaro
      data-description="{{ slider.description }}">
      {% for slide in slider.slides %}
          {% if slide.is_video %}
-             <div class="c-standard-slider__item--video" {% if slider.videoHeight != '' %}
-                  style="height: {{slider.videoHeight}}px"{% endif %}>
-                 <a class="owl-video" href="{{ slide.item_url }}"></a>
-             </div>
          {% else %}
              <div class="c-standard-slider__item--image">
                  {% if slide.url != '' %}
                      <a href="{{slide.url}}">
-                         <img src="{{ slide.item_url }}"{% if slider.height %} 
-                              height="{{ slider.height }}"{% endif %} /> 
+                         <img src="{{ slide.item_url }}" class="img-responsive" /> 
                      </a>
                  {% else %}
-                     <img src="{{ slide.item_url }}"{% if slider.height != 'false' %} 
-                          height="{{ slider.height }}"{% endif %} />
+                     <img src="{{ slide.item_url }}" class="img-responsive" />
                  {% endif %}
              </div>
        {% endif %}
