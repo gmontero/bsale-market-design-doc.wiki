@@ -1,6 +1,10 @@
 <sub><sup>[[Home]] > [[Componente]] > Formulario </sup></sub>
 
-Lista de variables que tiene un formulario
+
+* [Plantillas de Formularios](#Plantillas-de-Formularios)
+* [Variables de Formulario](#Variables)
+* [Imprimir Formulario](#Imprimir-Formulario)
+* [Correo de respuesta](#Correo-de-Respuestas)
 
 ## Plantillas de Formularios
 
@@ -11,7 +15,7 @@ Lista de variables que tiene un formulario
 
 ### Estructura básica Plantilla
 
-```html
+```django
 <!DOCTYPE html>
 <html lang="es">
    <head>
@@ -36,16 +40,16 @@ Lista de variables que tiene un formulario
 
 ## Imprimir Formulario
 
-```
-{{ "nombre formulario" | print_form: "Mensaje", "Botón", "Requerido", Placeholder }}
+```django
+{{ "nombre formulario" | print_form: "$Mensaje", "$Botón", "$Requerido", $Placeholder }}
 ```
 | Variables | Descripción |
 | --------- | ----------- |
-| Mensaje | `String` Mensaje de éxito del formulario, debe ir entre comillas | 
-| Botón | `String` Texto del botón , debe ir entre comillas |
-| Requerido | `String` Texto que aparecerá si el campo es requerido, debe ir entre comillas |
-| Placeholder | `Boolean:true` Muestra sólo placeholder |
-| Placeholder | `Boolean:false` Muestra  label y  placeholder | 
+| `$Mensaje` | `String` Mensaje de éxito del formulario, debe ir entre comillas | 
+| `$Botón` | `String` Texto del botón , debe ir entre comillas |
+| `$Requerido` | `String` Texto que aparecerá si el campo es requerido, debe ir entre comillas |
+| `$Placeholder` | `Boolean:true` Muestra sólo placeholder |
+| `$Placeholder` | `Boolean:false` Muestra  label y  placeholder | 
 
 
 ### Ejemplos
@@ -70,3 +74,4 @@ Icono en base a [[fontawesome.com | https://fontawesome.com/v4.7.0/icon/envelope
 
 ```
 
+## Correo de Respuestas
