@@ -84,7 +84,7 @@ Es posible emplear respuestas personalizadas capturando los datos que el cliente
 
 `{{data}}` captura los datos aportados por el cliente en los formulario según el campo. De tal forma que si el formulario tiene un campo `email` el correo electrónico de cliente será `{{data.email}}`
 
-**La única limitante es que los nombre de los campos no pueden tener espacio**
+**La única limitante es que los nombre de los campos NO PUEDEN TENER ESPACIOS**
 
 
 
