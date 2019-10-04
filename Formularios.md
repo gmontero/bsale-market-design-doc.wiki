@@ -56,13 +56,13 @@
 #### 1. Formulario **con label**
 ```js
 
-{{ "contactanos" | print_form: "Gracias por contactarnos", "Enviar", "", false }}
+{{ "contactanos" | print_form: "Gracias por contáctarnos", "Enviar", "", false }}
 
 ```
 #### 2. Formulario **sin label**
 ```js
 
-{{ "contactanos" | print_form: "Gracias por contactarnos", "Enviar", "", true }}
+{{ "contactanos" | print_form: "Gracias por contáctarnos", "Enviar", "", true }}
 
 ```
 #### 3. Formulario **Botón con icono**
@@ -70,7 +70,7 @@
 Icono en base a [[fontawesome.com | https://fontawesome.com/v4.7.0/icon/envelope/]]
 ```js
 
-{{ "contactanos" | print_form: "Gracias por contactarnos", "<i class='fa fa-envelope'></i>", "*", true }}
+{{ "contactanos" | print_form: "Gracias por contáctarnos", "<i class='fa fa-envelope'></i>", "*", true }}
 
 ```
 
