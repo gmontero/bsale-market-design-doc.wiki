@@ -15,6 +15,7 @@
     * _[[Formularios]]_
     * _[[Filtros Liquid | Filtros Bsale Liquid]]_
     * _[[Estructuras Lógicas]]_
+    * _[[Slider Carrusel]]_
   * [[Nomenclatura]]
 ## _[[Plantillas]]_
 ## _[[Componentes | Componente]]_
