@@ -13,18 +13,6 @@ Crea un carousel utilizando [owl.carousel](http://owlcarousel2.github.io/OwlCaro
 {{ 'Nombre del Carrusel' | get_slider: 'nombre del componente' }}
 ```
 
-| variables | descripción |
-| --------- | ----------- |
-| `{{ id }}`  |           |
-| `{{ name }}`  |         |
-| `{{ description }}`  |  |
-| `{{ active }}`  |       |
-| `{{ options }}`  |      |
-| `{{ height }}`  |       |
-| `{{ videoWidth }}` |    |
-| `{{ videoHeight }}` |   |
-| `{{ slides }}` | `objeto`       |
-
 ```django
 {% for slide in slides %}
    {{ slide.id }}
@@ -41,7 +29,7 @@ Crea un carousel utilizando [owl.carousel](http://owlcarousel2.github.io/OwlCaro
 | `{{ slide.url }}`  |     url de destino del slide      |
 | `{{ slide.is_video }}`  | `boolean`  Para saber si `{{ slide.item_url }}` es un video     |
 
-### Ejemplo
+### templates antiguos
 
 ```django
 <div id="slider-{{ slider.id }}" 
@@ -74,8 +62,6 @@ Si el ocurren problemas en la implementación del slider/carrusel puedes crear u
 ```django
 {{'nombre slider' | get_slider: "nombre del componente"}}
 ```
-### Componente
-
 ```django
 <div id="slider-{{ slider.id }}" 
      class="owl-carousel owl-theme c-standard-slider owl-fix"
@@ -141,3 +127,5 @@ Si el ocurren problemas en la implementación del slider/carrusel puedes crear u
     }
 </style>
 ```
+
+
