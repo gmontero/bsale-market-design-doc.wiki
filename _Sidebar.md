@@ -3,24 +3,24 @@
 
   * [[Filtros | Filtros Bsale Liquid ]]
   * [[Variables Liquid | Variables]]
-    * _[[Sitio]]_
-    * _[[Productos| Variables para Productos]]_
+    
+    * ___[[  Artículo| artículo]]___
+    * ___[[Blog| blog]]___
+    * _[[Búsqueda| Variables de Colección]]_
+    * ___[[Carro| carro]]___
+    * _[[Checkout Compra exitosa]]_
     * _[[Colecciones| Variables de Colección]]_
-    * _[[Marca| Variables de Colección]]_
-    * _[[Search| Variables de Colección]]_
-    * _[[Artículo| artículo]]_
-    * _[[Blog| blog]]_
-    * _[[Login Usuarios]]_
-    * _[[Carro| carro]]_
+    * _[[Colecciones por Marca| Variables de Colección]]_
+    * ___[[Estructuras Lógicas]]___
+    * ___[[Formularios]]___
     * _[[Filtros Liquid | Filtros Bsale Liquid]]_
-    * _[[Estructuras Lógicas]]_
-    * `New`
-       * _[[Checkout Compra exitosa]]_ 
-       * _[[Formularios]]_ 
-       * _[[Slider Carrusel]]_
-       * _[[Paginado | Componente-Paginación ]]_ 
-  * [[Nomenclatura]]
-  * [[URL ecommerce Bsale]]
+    * _[[Login Usuarios]]_
+    * ___[[Nomenclatura]]___
+    * ___[[Paginado | Componente-Paginación ]]___ 
+    * _[[Productos| Variables para Productos]]_
+    * ___[[Sitio]]___
+    * _[[Slider Carrusel]]_
+    * ___[[URL ecommerce Bsale]]___  
 ## _[[Plantillas]]_
 ## _[[Componentes | Componente]]_
   * [[Componentes SEO]]
