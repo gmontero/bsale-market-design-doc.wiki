@@ -70,7 +70,7 @@ Se utiliza:
 |`{{product.description}}`| Descripción del producto | 
 |`{{product.variantId}}`| ID de la __variante por defecto__ del producto|
 |`{{product.discountRate}}`| Descuento del producto |
-|~{{product.discountName}}~| Nombre del descuento del producto `no funciona`
+|~{{product.discountName}}~| Nombre del descuento del producto `DESCONTINUADA`
 |`{{product.discountCant}}`| Productos desde los cuales se aplica el descuento |
 |`{{product.finalPrice}}`| Precio del producto con descuento |
 |`{{product.hasDecimal}}`| `boolean` decimales del producto |
