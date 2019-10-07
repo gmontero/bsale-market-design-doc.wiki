@@ -22,17 +22,23 @@ Según el contenido las url del ecommerce están estructuradas de la siguiente f
 | ------ | ------- |
 | `{{canonical_url}}` | url del home/inicio formato `https://misitio.com/` |
 | `{{current_url}}` | url de la pagina visitada `https://misitio.com/pagina-visitada` |
+| `{{checkout_url}}` | página del checkout
 
-### Evaluar cual es la url actual 
+## Evaluar cual es la url actual 
 
 ```django
 {% if current_url contains "/product/" %}
    es un producto
 {% elsif current_url contains "/collection/" %}
    es una colección
+{% elsif current_url contains "/brand/" %}
+   es una colección de marcas
+{% elsif current_url contains "/blog/" %}
+   blog
 {% else %}
    es otra página
 {% endif %}
+  etc...
 ```
 
 
