@@ -1,7 +1,11 @@
 <sub><sup>[[Home]] > [[Liquid Bsale]] > [[Filtros | Filtros Bsale Liquid]] > Filtros de Texto</sup></sub>
 
+* [Letra Capital](#Letra-Capital)
+* [Minúsculas](#Minúsculas)
+* [Mayúsculas](#Mayúsculas)
+* [Tamaño del String](#Tamaño-del-String)
 
-### Letra Capital 
+## Letra Capital 
 ```js
 //title = productos
 {{ title | capitalize }}
@@ -11,7 +15,7 @@ Resultado
 "Productos"
 ```
 
-### Minúsculas 
+## Minúsculas 
 ```js
 //title = PRODUCTOS
 {{ title | downcase }}
@@ -20,7 +24,7 @@ Resultado
 ```js
 "productos"
 ```
-### Mayúsculas  
+## Mayúsculas  
 ```js
 //title = productos
 {{ title | upcase }}
