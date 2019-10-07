@@ -1,6 +1,7 @@
 ## Archivos
 
-* **variable_de_archivo:** pueden ser archivos `js` o `css`.
+* **variable_de_archivo:** pueden ser archivos `js` o `css` alojados en el menú:
+> `Tienda en Linea` **>** `Diseño` **>** `Archivos` 
 ```django
 {{ variable_de_archivo | asset_url }}
 ```
