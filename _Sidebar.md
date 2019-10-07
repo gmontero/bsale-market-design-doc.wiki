@@ -13,7 +13,6 @@
     * ___[[Formularios]]___
     * _[[Filtros Liquid | Filtros Bsale Liquid]]_
     * _[[Login Usuarios]]_
-    * ___[[Nomenclatura]]___
     * ___[[Paginado | Componente-Paginación ]]___ 
     * _[[Productos| Variables para Productos]]_
     * ___[[Sitio]]___
