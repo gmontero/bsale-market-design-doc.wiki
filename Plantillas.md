@@ -16,4 +16,4 @@ La estructura básica de una plantilla debe utilizar los componentes [[head | co
 </html>
 ```
 Cada plantilla tiene una estructura única de [url](Url-ecommerce-Bsale) que permite identificar el tipo de contenido 
-[URL plantillas](Url-ecommerce-Bsale)
+> [URL plantillas](Url-ecommerce-Bsale)
