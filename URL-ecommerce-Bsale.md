@@ -14,6 +14,7 @@ Según el contenido las url del ecommerce están estructuradas de la siguiente f
 | 10.| `https://misitio.cl/form/save/nombre-formulario/` | formulario enviado |
 | 11.| `https://misitio.cl/form/error/nombre-formulario/` | formulario error de envio |
 |12.| `https://misitio.cl/sheet/nombre-pagina` | páginas tipo sheet |
+|13.| `https://misitio.cl/checkout` | página de pago |
 > Todos los sitios en `Bsale` son `https`
 
 ### Variables de url
