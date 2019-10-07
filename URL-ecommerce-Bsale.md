@@ -18,11 +18,12 @@ Según el contenido las url del ecommerce están estructuradas de la siguiente f
 
 ### Variables de url
 
-|Variable|contenido|
-| ------ | ------- |
-| `{{canonical_url}}` | url del home/inicio formato `https://misitio.com/` |
-| `{{current_url}}` | url de la pagina visitada `https://misitio.com/pagina-visitada` |
-| `{{checkout_url}}` | página del checkout
+|Variable|contenido| formato | 
+| ------ | ------- | ------- |
+| `{{canonical_url}}` | url del home/inicio | `https://misitio.com/` |
+| `{{current_url}}` | url de la pagina visitada | `https://misitio.com/pagina-visitada` |
+| `{{url_checkout}}` | página del checkout |`/checkout`
+| `{{url_checkout}}` | url del home/inicio| `/`
 
 ## Evaluar cual es la url actual 
 
