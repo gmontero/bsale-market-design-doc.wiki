@@ -1,1 +1,0 @@
-{{ variable_de_imagen | get_image }}

@@ -1,0 +1,33 @@
+## Archivos
+
+* **variable_de_archivo:** pueden ser archivos `js` o `css`.
+```django
+{{ variable_de_archivo | asset_url }}
+```
+### Ejemplo
+```django
+<link rel="stylesheet" media="all" href="{{'modificaciones.css' | asset_url }}">
+```
+
+## Imágenes 
+
+* **variable_de_imagen:** puede ser el nombre de la imagen a utilizar `imagen.jpg` o una variable que contiene una imagen `{{product.image}}`
+
+```
+{{ variable_de_imagen | image_url: "formato" }}
+```
+| formato | dimensiones |
+| ------- | ------------|
+| **"O"** | Tamaño original de la imagen |  
+| **"X"** | 1200px* |
+| **"L"** | 800px* | 
+| **"M"** | 400px* | 
+| **"S"** | 240px* | 
+| **"T"** | 100px* | 
+> *ancho o alto, la condición que se cumpla primero. 
+
+### Ejemplo
+
+```django
+<img src="{{"image.jpg" | image_url: "L"}}">
+```
