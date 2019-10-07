@@ -1,5 +1,6 @@
 ### [[Bsale wiki | Home]]
 ## _[[Liquid Bsale]]_
+
   * [[Filtros | Filtros Bsale Liquid ]]
   * [[Variables Liquid | Variables]]
     * _[[Sitio]]_
@@ -19,6 +20,7 @@
        * _[[Slider Carrusel]]_
        * _[[Paginado | Componente-Paginación ]]_ 
   * [[Nomenclatura]]
+  * [[URL ecommerce Bsale]]
 ## _[[Plantillas]]_
 ## _[[Componentes | Componente]]_
   * [[Componentes SEO]]
