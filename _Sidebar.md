@@ -1,9 +1,7 @@
 ### [[Bsale wiki | Home]]
 ## _[[Liquid Bsale]]_
-
   * [[Filtros | Filtros Bsale Liquid ]]
   * [[Variables Liquid | Variables]]
-    
     * ___[[  Artículo| artículo]]___
     * ___[[Blog| blog]]___
     * _[[Búsqueda| Variables de Colección]]_
