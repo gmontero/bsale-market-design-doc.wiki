@@ -1,4 +1,4 @@
-Cada sitio tiene variables generales que puedes se llamadas para generar algunas funcionalidades o construir estructuras SEO
+Cada sitio tiene ___variables globales___ que pueden ser utilizadas en cualquier [Plantilla](Plantillas) o [página del sitio](URL-ecommerce-Bsale) 
 
 
 | codigó | descripción |
