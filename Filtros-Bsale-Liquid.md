@@ -9,7 +9,7 @@ Existen muchos filtros de liquid que te permite personalizar el resultado de la 
 En Bsale puedes encontrar los siguientes filtros:
 * [[Filtros Matemáticos]]
 * [[Filtros de Texto]]
-* [[Filtros de enlaces]]
+* [[Filtros de enlaces e Imágenes]]
 * [[Filtros monetarios]]
 * [[Filtros de stock]]
 * [[Filtros de Fecha]]
