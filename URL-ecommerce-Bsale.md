@@ -10,10 +10,10 @@ Según el contenido las url del ecommerce están estructuradas de la siguiente f
 | 6.| `https://misitio.cl/search?search_text=` `valor-de-busqueda` | [Busqueda](Variables-de-Colección) |
 | 7.| `https://misitio.cl/product/nombre-producto` | [Productos](Variables-para-Productos) |
 | 8.| `https://misitio.cl/cart/display/` | [[Carro]] |
-| 9.| `https://misitio.cl/form/nombre-formulario/` | [[Formulario]]  |
-| 10.| `https://misitio.cl/form/save/nombre-formulario/` | [formulario enviado](Formulario) |
-| 11.| `https://misitio.cl/form/error/nombre-formulario/` | formulario error de envio |
-|12.| `https://misitio.cl/sheet/nombre-pagina` | páginas tipo sheet |
+| 9.| `https://misitio.cl/form/nombre-formulario/` | [[Formularios]]  |
+| 10.| `https://misitio.cl/form/save/nombre-formulario/` | [Formulario enviado](Formularios) |
+| 11.| `https://misitio.cl/form/error/nombre-formulario/` | [Formulario error de envio](Formularios) |
+|12.| `https://misitio.cl/sheet/nombre-pagina` | [páginas tipo sheet](Variables-de-Paginas-Sheet) |
 |13.| `https://misitio.cl/checkout` | página de pago |
 > Todos los sitios en `Bsale` son `https`
 
