@@ -176,7 +176,7 @@ en
 oferta
 ```
 
-## Eliminación de espacios, pestañas y nuevas lineas.
+## Eliminación de espacios
 Elimina pestañas, espacios y líneas nuevas (todos los espacios en blanco) del lado izquierdo y derecho de una cadena.
 ```js
 //title = '      Productos       ' 
