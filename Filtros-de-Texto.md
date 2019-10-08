@@ -14,6 +14,7 @@
 * [División de String Slice](#División-de-String-slice)
 * [División de String Split](#División-de-String-split)
 * [Eliminación de espacios](#Eliminación-de-espacios)
+* [Eliminar etiqueta HTML](#Eliminar-etiqueta-html)
 
 
 
@@ -213,6 +214,17 @@ Resultado
 ```js
 /*Resalta para ver los espacios vacíos a la derecha de la cadena*/
         Productos
+```
+
+## Eliminar etiqueta HTML
+Elimina todas las etiquetas HTML de una cadena.
+```js
+{{ "<h1>Producto</h1> destacado" | strip_html }}
+```
+
+Resultado
+```js
+Producto destacado
 ```
 
 
