@@ -1,5 +1,51 @@
 ## Template 2019
 
+Nueva generación de template 2019 (Versión 4.0.0) 
+```html
+<!-- 
+define si el modal aparecerá siempre que el cliente recargue su pagina
+    
+    aparece_siempre = TRUE  : se muestra siempre.
+    aparece_siempre = FALSE : sólo se muestra la primera vez que el cliente entra.
+    
+    tamaños de modal
+    'lg' = grande
+    'md' = normal
+    'sm' = pequeño
+    
+    poner todo dentro de la etiqueta contenido:inicio hasta contenido:fin
+    
+    si el contenido esta vacio (en blanco) no aparecerá el modal
+
+    "delay" corresponde a la cantidad de tiempo en segundos que demorara el modal en cerrarse. 
+-->
+
+{% assign aparecer_siempre = true %}
+{% assign modal_size = 'md' %}
+
+{% capture config_modal %}
+
+"delay": 20
+
+{%endcapture%}
+
+<div id="modal-inicio" class="modal fade show" data-bs="modal-{{aparecer_siempre | downcase}}" data-info='{ {{config_modal}} }' tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-{{modal_size}}" role="document">
+        <div class="modal-content">
+            <div>
+                <button type="button position-absolute p-3" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <!-- contenido:inicio --> 
+                   
+                <!-- contenido:fin -->
+            </div>
+        </div>
+    </div>
+</div>
+```
 ## Template Anteriores
 
 Los template hasta 2018 usaban `bootstrap 3`, su modal se construye así:
