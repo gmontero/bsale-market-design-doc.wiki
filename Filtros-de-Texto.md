@@ -60,9 +60,7 @@ Resultado
 Inserta una etiqueta HTML <br> delante de cada cadena para generar un salto de linea.
 ```js
 {% capture var %}
-One
-Two
-Three
+One Two Three
 {% endcapture %}
 {{ var | newline_to_br }}
 ```
