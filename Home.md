@@ -4,14 +4,14 @@ Bienvenido a la wiki  para **e-commerce Bsale**.
  
 En Bsale todos los sitios se estructuran en base a los 4 conceptos descritos a continuación:  
 
-## Liquid 
+## 1. Liquid 
 Liquid es un motor de template utilizado por los principales ecommerce a nivel mundial, en Bsale trabajamos con un liquid personalizado que permite imprimir en el template la información de tus productos, colecciones y configuraciones. 
 
 Para más información ver [[Liquid Bsale]]
 
 
 
-## Plantillas
+## 2. Plantillas
 
 `Tienda en Linea > Diseño > Plantillas`
 
@@ -20,7 +20,7 @@ Cada template de bsale se construye en base diferentes tipos de plantillas, cada
 
 Para más información [[Plantillas]]
 
-## Componentes
+## 3. Componentes
 
 `Tienda en Linea > Diseño > Componentes`
 
@@ -28,7 +28,7 @@ Los componentes son estructuras `html` que construyen las diferentes partes de u
 
 Para más información ver [[ Componente ]]
 
-## Archivos
+## 4. Archivos
 
 `Tienda en Linea > Diseño > Archivos`
 
