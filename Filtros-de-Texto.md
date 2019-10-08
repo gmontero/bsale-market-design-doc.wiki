@@ -201,4 +201,18 @@ Resultado
 Productos        
 ```
 
+## Eliminación de espacios lado derecho
+Elimina pestañas, espacios y líneas nuevas (todos los espacios en blanco) del lado derecho de una cadena.
+```js
+//title = '      Productos       ' 
+{{ title | rstrip }}
+```
+
+Resultado
+
+```js
+/*Resalta para ver los espacios vacíos a la derecha de la cadena*/
+        Productos        
+```
+
 
