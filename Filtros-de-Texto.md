@@ -7,6 +7,7 @@
 * [Adjuntar](#adjuntar)
 * [Salto de linea](#Salto-de-linea)
 * [Anteponer](#Anteponer)
+* [Remover](#Remover)
 
 ## Letra Capital 
 ```js
@@ -81,6 +82,17 @@ Antepone caracteres a una cadena.
 Resultado
 ```js
 Producto Destacado
+```
+
+## Remover
+Elimina todas las apariciones de una subcadena de una cadena.
+```js
+//title = Producto Destacado
+{{ title | remove: 'Destacado' }}
+```
+Resultado
+```js
+Producto
 ```
 
 
