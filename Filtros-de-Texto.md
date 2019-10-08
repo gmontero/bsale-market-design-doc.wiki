@@ -11,6 +11,8 @@
 * [Remover primera aparición](#Remover-primera-aparición)
 * [Reemplazar](#Reemplazar)
 * [Reemplazar primera aparición](#Reemplazar-primera-aparición)
+* [División de String](#División-de-String)
+
 
 ## Letra Capital 
 ```js
@@ -129,6 +131,21 @@ Reemplaza la primera aparición de una cadena con una subcadena.
 Resultado
 ```js
 Servicios y Productos en oferta
+```
+
+## División de String
+El filtro de división devuelve una subcadena, comenzando en el índice especificado. Se puede pasar un segundo parámetro opcional para especificar la longitud de la subcadena. Si no se proporciona ningún segundo parámetro, se devolverá una subcadena de un carácter.
+```js
+//title = Productos 
+{{ title | slice: 0 }}
+{{ title | slice: 1 }}
+{{ title | slice: 1, 3 }}
+```
+Resultado
+```js
+P
+r
+rod
 ```
 
 
