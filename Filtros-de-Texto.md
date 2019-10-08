@@ -193,9 +193,10 @@ Elimina pestañas, espacios y líneas nuevas (todos los espacios en blanco) del 
 //title = '      Productos       ' 
 {{ title | lstrip }}
 ```
+Resalta para ver los espacios vacíos a la derecha de la cadena
 Resultado
 ```js
-Productos                                     
+Productos        
 ```
 
 
