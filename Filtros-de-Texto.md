@@ -13,6 +13,8 @@
 * [Reemplazar primera aparición](#Reemplazar-primera-aparición)
 * [División de String Slice](#División-de-String-slice)
 * [División de String Split](#División-de-String-split)
+* [Eliminación espacios en blanco](#Eliminacion-espacios)
+
 
 
 ## Letra Capital 
@@ -174,4 +176,17 @@ Productos
 en
 oferta
 ```
+
+## Eliminación espacios, pestañas y nuevas lineas.
+Elimina pestañas, espacios y líneas nuevas (todos los espacios en blanco) del lado izquierdo y derecho de una cadena.
+```js
+//title = '      Productos       ' 
+{{ title | strip }}
+
+```
+Resultado
+```js
+Productos
+```
+
 
