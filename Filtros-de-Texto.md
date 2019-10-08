@@ -212,7 +212,7 @@ Resultado
 
 ```js
 /*Resalta para ver los espacios vacíos a la derecha de la cadena*/
-        Productos        
+        Productos
 ```
 
 
