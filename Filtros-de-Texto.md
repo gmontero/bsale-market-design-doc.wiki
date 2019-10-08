@@ -289,4 +289,13 @@ Resultado
 Productos destacados y con descuento--
 ```
 
+## Sin puntos suspensivos
+Puede evitar mostrar caracteres finales pasando una cadena en blanco como segundo parámetro:
 
+```js
+{{ "Productos destacados y con descuento por tiempo limitado" | truncatewords:5, "" }}
+```
+Resultado
+```js
+Productos destacados y con descuento
+```
