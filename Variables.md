@@ -38,13 +38,64 @@ Resultado
 ## Tipos de Variables
 | Tipo | Descripción |
 | ---- | ----------- |
-|`string` o `texto` | Corresponde a palabras o párrafos. Cuando defines un texto debes hacerlo entre comillas de lo contrario liquid buscara una variable `{% assign variable_texto = "texto"` %} |
+|`string` o `texto` | Corresponde a palabras o párrafos.|
 |`número` | Corresponde a valor numéricos, positivos, negativos, con o sin decimales. El decimal se representa con un _punto_ `.`  | 
 | `boolean` | Son variables lógicas que sólo pueden tener 2 valores `true` _(verdadero)_ o `false` _(falso)_, liquid también tiene soporte para `1` como verdadero y `0` como falso |
 
+## Definir una nueva Variable
+
+Para definir una nueva variable se utiliza `{% assign %}` que permite asignare una valor a la nueva variable, **en liquid no se pueden definir variables sin valor.**
+
+```django
+{% assign nueva_variable = $valor %}
+```
+`$valor` puede ser cualquier tipo de variable `string`,`número` o `boolean`. 
+
+### 1. Definir variable String
+```js
+{% assign nuevo_string = "texto" %}
+```
+> El string siempre va entre comillas, pueden ser simples `'` o dobles `"`
+
+#### Uso
+```
+{{nuevo_string}}
+```
+#### Resultado
+```js
+"texto"
+```
+
+### 2. Definir variable numérica
+```js
+{% assign nuevo_numero = 10 %}
+```
+#### Uso
+```
+{{nuevo_numero}}
+```
+#### Resultado
+```js
+10
+```
+
+### 3. Definir variable boolean
+```js
+{% assign nuevo_boolean = true %}
+```
+#### Uso
+```
+{{nuevo_boolean}}
+```
+#### Resultado
+```js
+true
+```
+## 
+
 ## Capturar una nueva variable
 
-Otra forma de definir una variable es empleando `{% capture %}`, a deferencia de `{% assign %}`, **capture** se puede difinir estructuras complejas empleado [[Estructuras Lógicas]]
+Otra forma de definir una variable es empleando `{% capture %}`, a diferencia de `{% assign %}`, **capture** se puede definir estructuras complejas empleado [[Estructuras Lógicas]]
 
 ```js
 // definir una nueva_variable, si el descuento del producto es mayor a 50
