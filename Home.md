@@ -35,6 +35,7 @@ Para más información ver [[ Componente ]]
 Los archivos son todos los documentos necesarios para darle funcionalidad y estilos a tu template, en este menú se deben alojar todos los archivos `js`, `css` e imagenes<sup>1</sup>  que utilices en la construcción de tu template.
 
 Para más información ver [[ Archivos ]]
+> [1]: _Las imágenes de los productos y logotipos de cargan desde sus propias configuraciones._
 
 ## Framework JS
 
@@ -42,4 +43,3 @@ Puedes agregar otro framework js para potenciar tu e-commerce.
 
 Para más información ver [[ trabajar con framework | Utilizar framework JS en Liquid (Mustache, Handlebars, Vue etc...)]]
 
-[1]: _Las imágenes de los productos y logotipos de cargan desde sus propias configuraciones._
