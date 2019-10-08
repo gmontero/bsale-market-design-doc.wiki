@@ -75,8 +75,8 @@ Three<br>
 ## Anteponer
 Antepone caracteres a una cadena.
 ```js
-//title = 'Producto'
-{{ title | prepend: 'Destacado ' }}
+//title = Destacado
+{{ title | prepend: 'Producto ' }}
 ```
 Resultado
 ```js
