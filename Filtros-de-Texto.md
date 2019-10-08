@@ -6,6 +6,7 @@
 * [Tamaño del String](#Tamaño-del-String)
 * [Adjuntar](#adjuntar)
 * [Salto de linea](#Salto-de-linea)
+* [Anteponer](#Anteponer)
 
 ## Letra Capital 
 ```js
@@ -69,6 +70,17 @@ Resultado
 One<br>
 Two<br>
 Three<br>
+```
+
+## Anteponer
+Antepone caracteres a una cadena.
+```js
+//title = 'Producto'
+{{ title | prepend: 'Destacado ' }}
+```
+Resultado
+```js
+Producto Destacado
 ```
 
 
