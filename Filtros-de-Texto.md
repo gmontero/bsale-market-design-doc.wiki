@@ -165,7 +165,7 @@ to
 ## División de String Split 
 El filtro dividido toma una subcadena como parámetro. La subcadena se utiliza como delimitador para dividir una cadena en una matriz. Puede generar diferentes partes de una matriz utilizando filtros de matriz.
 ```js
-//title = Productos y Productos en oferta 
+//title = Productos y Servicios en oferta 
 {{ title | split: ' ' }}
 {% for word in title %}
   {{ word }}
@@ -175,7 +175,7 @@ Resultado
 ```js
 Productos
 y
-Productos
+Servicios
 en
 oferta
 ```
