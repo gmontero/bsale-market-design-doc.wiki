@@ -49,6 +49,7 @@ Agrega caracteres a una cadena.
 ```js
 //title = productos
 {{ title | append: '.jpg' }}
+```
 Resultado
 ```js
 "productos.jpg"
