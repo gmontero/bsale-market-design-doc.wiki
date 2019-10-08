@@ -17,7 +17,7 @@
 * [Eliminar etiqueta HTML](#Eliminar-etiqueta-html)
 * [Truncar](#Truncar)
 * [Palabras truncadas](#Palabras-truncadas)
-
+* [url_encode](#url_encode)
 
 
 ## Letra Capital 
@@ -298,4 +298,14 @@ Puede evitar mostrar caracteres finales pasando una cadena en blanco como segund
 Resultado
 ```js
 Productos destacados y con descuento
+```
+
+## Url_encode
+Convierte todos los caracteres inseguros de URL de una cadena en caracteres codificados en porcentaje.
+```js
+{{ "john@bsale.cl" | url_encode }}
+```
+Resultado
+```js
+john%40bsale.cl
 ```
