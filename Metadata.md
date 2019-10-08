@@ -2,7 +2,7 @@
 
 Este componente debe ponerlo dentro del [[Componente Head]], en el están todas las descripciones necesarias para que tu sitio sea encontrado por **google** y compartido en **redes sociales**.
 
-```html
+```django
 <script>
     try{
         var cod = '{{site.logo | replace: 'https://dojiw2m9tvv09.cloudfront.net/', ''}}';
