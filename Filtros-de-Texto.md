@@ -8,8 +8,9 @@
 * [Salto de linea](#Salto-de-linea)
 * [Anteponer](#Anteponer)
 * [Remover](#Remover)
-* [Remover primera aparición](#Primera-aparición)
+* [Remover primera aparición](#Remover-aparición)
 * [Reemplazar](#Reemplazar)
+* [Reemplazar primera aparición](#Reemplazar-aparición)
 
 ## Letra Capital 
 ```js
