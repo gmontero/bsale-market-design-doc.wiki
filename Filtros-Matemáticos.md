@@ -18,6 +18,7 @@ Menú
 * [Combinación de operaciones](#combinación-de-operaciones)
 * [Combinación de variables](#combinación-de-variables)
 * [Combinación de variables y operaciones](#combinación-de-variables-y-operaciones)
+* [Redondear hacia arriba](#Redondear-hacia-arriba)
 
 ### Suma
 ```js
@@ -112,4 +113,20 @@ En las operaciones puedes llamar a otras variables
 ```js
 //(10000 + 10000) - 500 =
 19500
+```
+
+### Redondear hacia arriba
+Redondea una salida al entero más cercano.
+```js
+//product.final_price = 10.6
+{{ product.final_price | ceil }}
+---------
+{{ 4.3 | ceil }}
+
+```
+##### Resultado
+```js
+11
+---------
+5
 ```
