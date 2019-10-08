@@ -309,3 +309,12 @@ Resultado
 ```js
 john%40gmail.com
 ```
+
+Tenga en cuenta que url_encode convertirá un espacio en un signo + en lugar de un carácter codificado en porcentaje.
+```js
+{{ "Producto Destacado" | url_encode }}
+```
+Resultado
+```js
+Producto+Destacado
+```
