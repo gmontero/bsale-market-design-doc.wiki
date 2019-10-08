@@ -240,7 +240,6 @@ Productos ...
 ```
 
 ## Puntos suspensivos personalizados
-
 truncate toma un segundo parámetro opcional que especifica la secuencia de caracteres que se agregarán a la cadena truncada. De forma predeterminada, se trata de puntos suspensivos (...), pero puede especificar una secuencia diferente.
 
 La longitud del segundo parámetro cuenta contra el número de caracteres especificados por el primer parámetro. Por ejemplo, si desea truncar una cadena a exactamente 10 caracteres y usar puntos suspensivos de 3 caracteres, use 13 para el primer parámetro de truncamiento, ya que los puntos suspensivos cuentan como 3 caracteres.(...) a la cadena truncada y se incluyen en el recuento de caracteres.
@@ -253,5 +252,18 @@ Resultado
 ```js
 Productos en oferta!
 ```
+
+## Sin puntos suspensivos
+Puede truncar al número exacto de caracteres especificado por el primer parámetro y no mostrar caracteres finales pasando una cadena en blanco como el segundo parámetro:
+
+```js
+{{ "Productos destacados y con descuento por tiempo limitado" | truncate:20, "" }}
+```
+
+Resultado
+```js
+Productos destacados
+```
+
 
 
