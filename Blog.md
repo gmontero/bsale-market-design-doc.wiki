@@ -20,22 +20,22 @@ Se utiliza `for` Ejemplo:
 {% for article in articles %}
      {{article.title}}
      {{article.content}}
+     {{article.created}}
      {{article.modify_date}}
      {{article.link}}
-     {{article.created}}
      {{article.imagen}}
 {% endfor %}
 
 ```
-| variable | valor | 
-| -------- | ----- |
-|`{{article.title}}`| `string` Título del artículo |
-|`{{article.content}}`| `html` Contenido del articulo  |
-|`{{article.created}}`| `string`Fecha de creación del artículo |
-|`{{article.modify_date}}`| `string` Fecha de modificacion del artículo |
-|`{{article.link}}`| `string` `enlace` Enlace al artículo|
-|`{{article.imagen}}`| `string` `enlace` Imagen principal del artículo definida en su creación |
 
+| Antiguas   | Nuevas                  | Descripción                          |
+| ---------- | ----------------------- | ------------------------------------ |
+|`td_name`   |`{{article.title}}`      | `string`título del artículo                  |
+|`td_content`|`{{article.content}}`    | `html` contenido del artículo                  |
+|            |`{{article.created}}`| `string`Fecha de creación del artículo |
+|            |`{{article.modify_date}}`|  `string` fecha  e modificación del artículo   |
+|            |`{{article.link}}`       | `string` `enlace` url del artículo                     |
+|            |`{{article.imagen}}`     |  `string` `enlace` imagen predefinida del artículo      |
 
 ## Utilizar un componente blog
 
