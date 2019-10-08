@@ -4,6 +4,7 @@
 * [Minúsculas](#Minúsculas)
 * [Mayúsculas](#Mayúsculas)
 * [Tamaño del String](#Tamaño-del-String)
+* [Adjuntar](#adjuntar)
 
 ## Letra Capital 
 ```js
@@ -43,3 +44,14 @@ Resultado
 ```js
 9
 ```
+## Adjuntar 
+Agrega caracteres a una cadena.
+```js
+//title = productos
+{{ title | append: '.jpg' }}
+Resultado
+```js
+"productos.jpg"
+```
+
+
