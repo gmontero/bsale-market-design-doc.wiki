@@ -177,12 +177,11 @@ en
 oferta
 ```
 
-## Eliminación espacios, pestañas y nuevas lineas.
+## Eliminación de espacios, pestañas y nuevas lineas.
 Elimina pestañas, espacios y líneas nuevas (todos los espacios en blanco) del lado izquierdo y derecho de una cadena.
 ```js
 //title = '      Productos       ' 
 {{ title | strip }}
-
 ```
 Resultado
 ```js
