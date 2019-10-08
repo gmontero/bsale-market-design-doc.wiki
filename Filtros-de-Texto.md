@@ -162,6 +162,9 @@ El filtro dividido toma una subcadena como parámetro. La subcadena se utiliza c
 ```js
 //title = Productos y Productos en oferta 
 {{ title | split: ' ' }}
+{% for word in title %}
+  {{ word }}
+{% endfor %}
 ```
 Resultado
 ```js
