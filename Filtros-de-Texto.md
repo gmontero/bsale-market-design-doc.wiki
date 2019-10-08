@@ -45,7 +45,7 @@ Resultado
 ```js
 "PRODUCTOS"
 ```
-### Tamaño del String
+## Tamaño del String
 Devuelve el numero de letras de una palabra
 ```js
 //title = productos
