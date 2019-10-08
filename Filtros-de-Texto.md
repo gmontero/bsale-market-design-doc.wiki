@@ -5,7 +5,7 @@
 * [Mayúsculas](#Mayúsculas)
 * [Tamaño del String](#Tamaño-del-String)
 * [Adjuntar](#adjuntar)
-* [Salto de linea](#Salto de linea)
+* [Salto de linea](#Salto-de-linea)
 
 ## Letra Capital 
 ```js
