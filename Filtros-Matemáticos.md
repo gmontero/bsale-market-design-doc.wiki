@@ -19,6 +19,7 @@ Menú
 * [Combinación de variables](#combinación-de-variables)
 * [Combinación de variables y operaciones](#combinación-de-variables-y-operaciones)
 * [Redondear hacia arriba](#Redondear-hacia-arriba)
+* [Redondear hacia abajo](#Redondear-hacia-abajo)
 
 ### Suma
 ```js
@@ -124,4 +125,15 @@ Redondea una salida al entero más cercano.
 ##### Resultado
 ```js
 11
+```
+
+### Redondear hacia abajo
+Redondea una salida hacia abajo al entero más cercano.
+```js
+//product.final_price = 10.6
+{{ product.final_price | ceil }}
+```
+##### Resultado
+```js
+10
 ```
