@@ -120,9 +120,6 @@ Redondea una salida al entero más cercano.
 ```js
 //product.final_price = 10.6
 {{ product.final_price | ceil }}
-
-{{ 4.3 | ceil }}
-
 ```
 ##### Resultado
 ```js
