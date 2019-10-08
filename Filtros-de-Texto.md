@@ -9,6 +9,7 @@
 * [Anteponer](#Anteponer)
 * [Remover](#Remover)
 * [Remover primera aparición](#Primera-aparición)
+* [Reemplazar](#Reemplazar)
 
 ## Letra Capital 
 ```js
@@ -105,6 +106,17 @@ Elimina solo la primera aparición de una subcadena de una cadena.
 Resultado
 ```js
 Destacado, Producto con stock. 
+```
+
+## Reemplazar
+Elimina solo la primera aparición de una subcadena de una cadena.
+```js
+//title = Producto en oferta 
+{{ title | replace: 'oferta', 'liquidación' }}
+```
+Resultado
+```js
+Producto en liquidación 
 ```
 
 
