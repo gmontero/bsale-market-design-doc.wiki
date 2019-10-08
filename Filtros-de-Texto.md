@@ -15,6 +15,7 @@
 * [División de String Split](#División-de-String-split)
 * [Eliminación de espacios](#Eliminación-de-espacios)
 * [Eliminar etiqueta HTML](#Eliminar-etiqueta-html)
+* [truncar](#Truncar)
 
 
 
@@ -225,6 +226,17 @@ Elimina todas las etiquetas HTML de una cadena.
 Resultado
 ```js
 Producto destacado
+```
+
+## Truncar
+Trunca una cadena hasta el número de caracteres pasados ​​como primer parámetro. Se adjuntan puntos suspensivos (...) a la cadena truncada y se incluyen en el recuento de caracteres.
+```js
+{{ "Productos destacados y con descuento por tiempo limitado" | truncate: 13 }}
+```
+
+Resultado
+```js
+Productos ...
 ```
 
 
