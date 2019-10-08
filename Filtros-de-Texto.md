@@ -145,7 +145,7 @@ Resultado
 ```js
 P r rod
 ```
-If the passed index is negative, it is counted from the end of the string.
+Si el índice pasado es negativo, se cuenta desde el final de la cadena.
 ```js
 //title = Productos 
 {{ title | slice: -3, 2 }}
