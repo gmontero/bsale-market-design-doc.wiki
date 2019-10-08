@@ -15,7 +15,7 @@
 * [División de String Split](#División-de-String-split)
 * [Eliminación de espacios](#Eliminación-de-espacios)
 * [Eliminar etiqueta HTML](#Eliminar-etiqueta-html)
-* [truncar](#Truncar)
+* [Truncar](#Truncar)
 
 
 
