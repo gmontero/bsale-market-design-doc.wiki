@@ -20,6 +20,7 @@ Menú
 * [Combinación de variables y operaciones](#combinación-de-variables-y-operaciones)
 * [Redondear hacia arriba](#Redondear-hacia-arriba)
 * [Redondear hacia abajo](#Redondear-hacia-abajo)
+* [Modulo](#Modulo)
 
 ### Suma
 ```js
@@ -136,4 +137,15 @@ Redondea una salida hacia abajo al entero más cercano.
 ##### Resultado
 ```js
 10
+```
+
+### Modulo
+Divide una salida por un número y devuelve el resto.
+```js
+//product.final_price = 12000
+{{ product.final_price | modulo:5000 }}
+```
+##### Resultado
+```js
+2000
 ```
