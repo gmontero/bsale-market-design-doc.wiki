@@ -195,12 +195,3 @@ También puedes emplear [[Loops | Estructuras-Lógicas#loop-for]] para obtener l
    {{product.descripction}}
 {% endfor %}
 ```
-
-
-## Tipos de variables, arreglos y objetos en Bsale
-* [[Sitio]]
-* [[Productos | Variables para Productos]]
-* [[Colecciones]]
-* [[Articulo]]
-* [[Carro]]
-* [[Formulario]]
