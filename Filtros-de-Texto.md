@@ -13,7 +13,7 @@
 * [Reemplazar primera aparición](#Reemplazar-primera-aparición)
 * [División de String Slice](#División-de-String-slice)
 * [División de String Split](#División-de-String-split)
-* [Eliminación espacios en blanco](#Eliminacion-espacios)
+* [Eliminación de espacios](#Eliminacion-de-espacios)
 
 
 
