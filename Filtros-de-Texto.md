@@ -11,7 +11,8 @@
 * [Remover primera aparición](#Remover-primera-aparición)
 * [Reemplazar](#Reemplazar)
 * [Reemplazar primera aparición](#Reemplazar-primera-aparición)
-* [División de String](#División-de-String)
+* [División de String Slice](#División-de-String-slice)
+* [División de String Split](#División-de-String-split)
 
 
 ## Letra Capital 
@@ -133,7 +134,7 @@ Resultado
 Servicios y Productos en oferta
 ```
 
-## División de String
+## División de String Slice
 El filtro de división devuelve una subcadena, comenzando en el índice especificado. Se puede pasar un segundo parámetro opcional para especificar la longitud de la subcadena. Si no se proporciona ningún segundo parámetro, se devolverá una subcadena de un carácter.
 ```js
 //title = Productos 
@@ -153,5 +154,21 @@ Si el índice pasado es negativo, se cuenta desde el final de la cadena.
 Resultado
 ```js
 to
+```
+
+## División de String Split 
+
+El filtro dividido toma una subcadena como parámetro. La subcadena se utiliza como delimitador para dividir una cadena en una matriz. Puede generar diferentes partes de una matriz utilizando filtros de matriz.
+```js
+//title = Productos y Productos en oferta 
+{{ title | split: ' ' }}
+```
+Resultado
+```js
+Productos
+y
+Productos
+en
+oferta
 ```
 
