@@ -18,6 +18,7 @@
 * [Truncar](#Truncar)
 * [Palabras truncadas](#Palabras-truncadas)
 * [url_encode](#url_encode)
+* [String invertidos](#String-invertidos)
 
 
 ## Letra Capital 
@@ -317,4 +318,14 @@ Tenga en cuenta que url_encode convertirá un espacio en un signo + en lugar de 
 Resultado
 ```js
 Producto+Destacado
+```
+
+## String invertidos
+reverse no se puede usar directamente en una cadena, pero puede dividir una cadena en una matriz, invertir la matriz y volver a unirla al encadenar otros filtros:
+```js
+{{ "Producto Destacado" | split: "" | reverse | join: "" }}
+```
+Resultado
+```js
+odacatseD otcudorP
 ```
