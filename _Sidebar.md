@@ -3,8 +3,7 @@
 * [[Estructuras Lógicas Liquid | Estructuras Lógicas]]
 * [[Filtros Liquid | Filtros Bsale Liquid ]]
 * [[Variables Liquid | Variables]]
-   * ___[[  Artículo| artículo]]___
-   * ___[[Blog| blog]]___
+   * ___[[Blog y Artículos]]___
    * ___[[Carro| carro]]___
    * _[[Checkout Compra exitosa]]_
    * _[[Colecciones, Marcas y Búsquedas| Variables de Colección]]_
