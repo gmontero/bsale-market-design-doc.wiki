@@ -1,40 +1,15 @@
 <sub><sup>[[Home]] > [[Liquid Bsale]] > Variables </sup></sub>
 
-* [Inserción de Variables](Variables#inserción-de-variables)
-  * [Definir una nueva Variable](Variables#definir-una-nueva-variable)
-  * [Tipos de Variables](Variables#tipos-de-variables)
-  * [Capturar una nueva Variable](Variables#capturar-una-nueva-variable)
+
+
+* [Tipos de Variables](Variables#tipos-de-variables)
+* [Definir una nueva Variable](Variables#definir-una-nueva-variable)
+* [Capturar una nueva Variable](Variables#capturar-una-nueva-variable)
 * [Arreglos y Objetos](Variables#arreglos-y-objetos)
 * [Tipos de variables, arreglos y Objetos en Bsale](Variables#tipos-de-variables-arreglos-y-objetos-en-bsale)
 
 
 
-## Inserción de variables
-```js
-//title = hola mundo
-{{ title }}
-
-```
-Resultado
-```js
-//Inserta el texto siempre que este exista
-hola mundo
-```
-
-## Definir una nueva variable
-
-También puedes definir una nueva variable con valor **x** y llamarla
-
-```js
-// definir una variable de valor 10
-{% assign nueva_variable = 10 %}
-// llamar a esa variable
-{{nueva_variable}}
-```
-Resultado
-```js
-10
-```
 ## Tipos de Variables
 | Tipo | Descripción |
 | ---- | ----------- |
