@@ -187,4 +187,15 @@ Resultado
 Productos
 ```
 
+## Eliminación de espacios lado izquierdo
+Elimina pestañas, espacios y líneas nuevas (todos los espacios en blanco) del lado izquierdo de una cadena.
+```js
+//title = '      Productos       ' 
+{{ title | lstrip }}
+```
+Resultado
+```js
+Productos                                     
+```
+
 
