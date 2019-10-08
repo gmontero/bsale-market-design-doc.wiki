@@ -5,6 +5,7 @@
 * [Mayúsculas](#Mayúsculas)
 * [Tamaño del String](#Tamaño-del-String)
 * [Adjuntar](#adjuntar)
+* [Salto de linea](#Salto de linea)
 
 ## Letra Capital 
 ```js
@@ -53,6 +54,23 @@ Agrega caracteres a una cadena.
 Resultado
 ```js
 "productos.jpg"
+```
+
+## Salto de linea
+Inserta una etiqueta HTML <br> delante de cada cadena para generar un salto de linea.
+```js
+{% capture var %}
+One
+Two
+Three
+{% endcapture %}
+{{ var | newline_to_br }}
+```
+Resultado
+```js
+One<br>
+Two<br>
+Three<br>
 ```
 
 
