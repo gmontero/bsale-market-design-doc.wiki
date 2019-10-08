@@ -143,9 +143,7 @@ El filtro de división devuelve una subcadena, comenzando en el índice especifi
 ```
 Resultado
 ```js
-P
-r
-rod
+P r rod
 ```
 
 
