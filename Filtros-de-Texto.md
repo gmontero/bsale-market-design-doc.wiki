@@ -16,6 +16,7 @@
 * [Eliminación de espacios](#Eliminación-de-espacios)
 * [Eliminar etiqueta HTML](#Eliminar-etiqueta-html)
 * [Truncar](#Truncar)
+* [Palabras truncadas](#Palabras-truncadas)
 
 
 
@@ -263,6 +264,17 @@ Puede truncar al número exacto de caracteres especificado por el primer paráme
 Resultado
 ```js
 Productos destacados
+```
+
+## Palabras truncadas
+Trunca una cadena hasta el número de palabras pasadas como primer parámetro. Se adjuntan puntos suspensivos (...) a la cadena truncada.
+
+```js
+{{ "Productos destacados y con descuento por tiempo limitado" | truncatewords:5, "" }}
+```
+Resultado
+```js
+Productos destacados y con descuento
 ```
 
 
