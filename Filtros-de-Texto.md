@@ -270,12 +270,23 @@ Productos destacados
 Trunca una cadena hasta el número de palabras pasadas como primer parámetro. Se adjuntan puntos suspensivos (...) a la cadena truncada.
 
 ```js
-{{ "Productos destacados y con descuento por tiempo limitado" | truncatewords:5, "" }}
+{{ "Productos destacados y con descuento por tiempo limitado" | truncatewords:5 }}
 ```
 Resultado
 ```js
-Productos destacados y con descuento
+Productos destacados y con descuento...
 ```
 
+
+## Puntos suspensivos personalizados
+truncatewords toma un segundo parámetro opcional que especifica la secuencia de caracteres que se agregarán a la cadena truncada. De forma predeterminada, se trata de puntos suspensivos (...), pero puede especificar una secuencia diferente.
+
+```js
+{{ "Productos destacados y con descuento por tiempo limitado" | truncatewords:5, "--" }}
+```
+Resultado
+```js
+Productos destacados y con descuento--
+```
 
 
