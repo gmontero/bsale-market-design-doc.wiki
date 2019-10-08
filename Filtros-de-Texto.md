@@ -8,7 +8,7 @@
 * [Salto de linea](#Salto-de-linea)
 * [Anteponer](#Anteponer)
 * [Remover](#Remover)
-* [Remover primera aparición](#Remover-pimera-aparición)
+* [Remover primera aparición](#Remover-primera-aparición)
 * [Reemplazar](#Reemplazar)
 * [Reemplazar primera aparición](#Reemplazar-primera-aparición)
 
@@ -98,7 +98,7 @@ Resultado
 Producto
 ```
 
-##Remover-pimera-aparición
+## Remover primera aparición
 Elimina solo la primera aparición de una subcadena de una cadena.
 ```js
 //title = Producto Destacado, Producto con stock. 
