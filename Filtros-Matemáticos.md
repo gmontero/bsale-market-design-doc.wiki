@@ -131,7 +131,7 @@ Redondea una salida al entero más cercano.
 Redondea una salida hacia abajo al entero más cercano.
 ```js
 //product.final_price = 10.6
-{{ product.final_price | ceil }}
+{{ product.final_price | floor }}
 ```
 ##### Resultado
 ```js
