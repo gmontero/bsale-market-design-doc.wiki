@@ -120,4 +120,15 @@ Resultado
 Producto en liquidación 
 ```
 
+## Reemplazar primera aparición
+Reemplaza la primera aparición de una cadena con una subcadena.
+```js
+//title = Productos y Productos en oferta 
+{{ title | replace_first: 'Productos', 'Servicios' }}
+```
+Resultado
+```js
+Servicios y Productos en oferta
+```
+
 
