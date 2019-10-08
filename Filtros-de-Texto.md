@@ -8,6 +8,7 @@
 * [Salto de linea](#Salto-de-linea)
 * [Anteponer](#Anteponer)
 * [Remover](#Remover)
+* [Remover primera aparición](#Primera-aparición)
 
 ## Letra Capital 
 ```js
@@ -93,6 +94,17 @@ Elimina todas las apariciones de una subcadena de una cadena.
 Resultado
 ```js
 Producto
+```
+
+## Remover primera aparición
+Elimina solo la primera aparición de una subcadena de una cadena.
+```js
+//title = Producto Destacado, Producto con stock. 
+{{ title | remove_first: 'Producto' }}
+```
+Resultado
+```js
+Destacado, Producto con stock. 
 ```
 
 
