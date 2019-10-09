@@ -22,7 +22,7 @@ Es necesario crear un componente `Modal > Inicio` e insertarlo en el componente 
 >      necesitas escribir el contenido              
 >   <!-- contenido:fin -->
 > </div>
-```
+> ```
 
 2. Tiempo de autocierre `delay`, permite definir cuánto ***segundos*** esperar antes de que se cierre el modal por si sólo. 
 
