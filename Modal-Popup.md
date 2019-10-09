@@ -76,11 +76,11 @@ define si el modal aparecerá siempre que el cliente recargue su pagina
 </div>
 ```
 ### Plantilla modal-inicio
-
-1. Definir nombre de plantilla ***modal-inicio***.
+1. Entrar a `Diseño` > `Plantillas`.
+1. Crear una plantilla de nombre:  ***modal-inicio***.
 2. Marcar la opción ***Definir como hoja***. 
 3. Insertar componente `Modal > Inicio` con `get_component`.
-> ```
+> ```js
 > {{'Modal > Inicio' | get_component }}
 > ```
 
