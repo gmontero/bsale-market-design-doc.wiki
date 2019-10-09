@@ -62,7 +62,9 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 
 {%endcapture%}
 
-<div id="modal-inicio" class="modal fade show" data-bs="modal" data-info='{ {{config_modal}} }' tabindex="-1" role="dialog">
+<div id="modal-inicio" class="modal fade show" 
+     data-bs="modal" data-info='{ {{config_modal}} }' 
+     tabindex="-1" role="dialog">
     <div class="modal-dialog modal-{{modal_size}}" role="document">
         <div class="modal-content">
             <div>
