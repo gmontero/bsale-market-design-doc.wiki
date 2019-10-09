@@ -35,7 +35,7 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 > | `delay` | `number` permite definir cuánto ***segundos*** esperar antes de que se cierre el modal por si sólo.| 
 > | `showAlways` | `true` el modal aparece cada vez que el cliente visita la página inicio <br><br> `false` sólo se cargará la primera vez que el cliente visite el sitio, no volverá a aparece hasta que el cliente borre las cookies del navegador |
 
-> ####Definir configuración 
+> #### Definir configuración 
 > ```
 > {% capture config_modal %}
 >
