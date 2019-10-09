@@ -28,37 +28,40 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 
 > | configuración | significado |
 > | ---- | ---- |
-> | `delay` | permite definir cuánto ***segundos*** esperar antes de que se cierre el modal por si sólo.| 
+> | `delay` | `number` permite definir cuánto ***segundos*** esperar antes de que se cierre el modal por si sólo.| 
+> | `showAlways` | `true` el modal aparece cada vez que el cliente visita la página inicio <br><br> `false` sólo se cargará la primera vez que el cliente visite el sitio, no volverá a aparece hasta que el cliente borre las cookies del navegador |
+
+> ####Definir configuración 
+> ```
+> {% capture config_modal %}
+>
+>   "delay":20,
+>   "showAlways":false
+>
+> {%endcapture%}
+> ``` 
 
 
 ### Componente Modal > Inicio
 ```html
 <!-- 
-define si el modal aparecerá siempre que el cliente recargue su pagina
-    
-    aparece_siempre = TRUE  : se muestra siempre.
-    aparece_siempre = FALSE : sólo se muestra la primera vez que el cliente entra.
-    
     tamaños de modal
     'lg' = grande
     'md' = normal
     'sm' = pequeño
     
-    
-
-    "delay" corresponde a la cantidad de tiempo en segundos que demorara el modal en cerrarse. 
+    documentacion: https://github.com/gmontero/bsale-market-design-doc/wiki/Modal-Popup
 -->
 
-{% assign aparecer_siempre = true %}
 {% assign modal_size = 'md' %}
-
 {% capture config_modal %}
 
-"delay": 20
+   "delay":20,
+   "showAlways":false
 
 {%endcapture%}
 
-<div id="modal-inicio" class="modal fade show" data-bs="modal-{{aparecer_siempre | downcase}}" data-info='{ {{config_modal}} }' tabindex="-1" role="dialog">
+<div id="modal-inicio" class="modal fade show" data-bs="modal" data-info='{ {{config_modal}} }' tabindex="-1" role="dialog">
     <div class="modal-dialog modal-{{modal_size}}" role="document">
         <div class="modal-content">
             <div>
