@@ -1,6 +1,31 @@
 ## Template 2019
 
-En los nuevos template `Versión 4.0.0` es necesario crear un componente `Modal > Inicio` e insertarlo en el componente inicio utilizando `get_component`
+En los nuevos template `Versión 4.0.0` utilizan `bootstrap 4.3`.
+
+Es necesario crear un componente `Modal > Inicio` e insertarlo en el componente inicio utilizando `get_component`.
+
+#### Novedades
+
+1. El modal no se dibuja si la etiqueta `<div class="modal-body"></div>` está vacía.
+> #### No se dibuja
+> ```html
+> <div class="modal-body">
+>   <!-- contenido:inicio --> 
+>                   
+>   <!-- contenido:fin -->
+> </div>
+> ```
+> #### Se dibuja
+> ```html
+> <div class="modal-body">
+>   <!-- contenido:inicio --> 
+>      necesitas escribir el contenido              
+>   <!-- contenido:fin -->
+> </div>
+```
+
+2. Tiempo de autocierre `delay`, permite definir cuánto ***segundos*** esperar antes de que se cierre el modal por si sólo. 
+
 
 ### Componente Modal > Inicio
 ```html
@@ -15,9 +40,7 @@ define si el modal aparecerá siempre que el cliente recargue su pagina
     'md' = normal
     'sm' = pequeño
     
-    poner todo dentro de la etiqueta contenido:inicio hasta contenido:fin
     
-    si el contenido esta vacio (en blanco) no aparecerá el modal
 
     "delay" corresponde a la cantidad de tiempo en segundos que demorara el modal en cerrarse. 
 -->
