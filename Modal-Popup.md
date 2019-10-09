@@ -2,7 +2,7 @@
 
 En los nuevos template `Versión 4.0.0` utilizan `bootstrap 4.3`.
 
-Es necesario crear un componente `Modal > Inicio` e insertarlo en el componente inicio utilizando `get_component`.
+Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal > Inicio` e [[insertarlo | Modal-Popup#inserción-modal--inicio]] en el componente inicio utilizando `get_component`.
 
 #### Novedades
 
