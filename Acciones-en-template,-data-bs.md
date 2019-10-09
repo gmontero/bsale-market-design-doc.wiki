@@ -4,5 +4,5 @@ Información del carro
 
 | data-bs | acción |   uso   |
 | ------- | ------ | ---- |
-| `cart.items`| items totales del carro | `<span data-bs="cart.items"></span>` |
-| `cart.total`| precio total del carro |`<span data-bs="cart.total"></span>`|
+| `cart.items`| items totales del carro | 
+| `cart.total`| precio total del carro |
