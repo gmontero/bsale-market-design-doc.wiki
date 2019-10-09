@@ -1,6 +1,8 @@
 ## Template 2019
 
-Nueva generación de template 2019 (Versión 4.0.0) 
+En los nuevos template `Versión 4.0.0` es necesario crear un componente `Modal > Inicio` e insertarlo en el componente inicio utilizando `get_component`
+
+### Componente Modal > Inicio
 ```html
 <!-- 
 define si el modal aparecerá siempre que el cliente recargue su pagina
@@ -46,6 +48,15 @@ define si el modal aparecerá siempre que el cliente recargue su pagina
     </div>
 </div>
 ```
+### Inserción Modal > Inicio
+
+Es necesario insertar el componente en el componente `Inicio`
+
+```
+{{'Modal > Inicio' | get_component }}
+```
+
+
 ## Template Anteriores
 
 Los template hasta 2018 usaban `bootstrap 3`, su modal se construye así:
