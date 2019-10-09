@@ -2,7 +2,7 @@
 
 En los nuevos template `Versión 4.0.0` utilizan `bootstrap 4.3`.
 
-Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal > Inicio` e [[insertarlo | Modal-Popup#inserción-modal--inicio]] en el componente inicio utilizando `get_component`.
+Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal > Inicio` , y crear una [[plantilla modal-inicio | Modal-Popup#plantilla-modal-inicio]].
 
 #### Novedades
 
@@ -75,13 +75,14 @@ define si el modal aparecerá siempre que el cliente recargue su pagina
     </div>
 </div>
 ```
-### Inserción Modal > Inicio
+### Plantilla modal-inicio
 
-Es necesario insertar el componente en el componente `Inicio`
-
-```
-{{'Modal > Inicio' | get_component }}
-```
+1. Definir nombre de plantilla ***modal-inicio***.
+2. Marcar la opción ***Definir como hoja***. 
+3. Insertar componente `Modal > Inicio` con `get_component`.
+> ```
+> {{'Modal > Inicio' | get_component }}
+> ```
 
 
 ## Template Anteriores
