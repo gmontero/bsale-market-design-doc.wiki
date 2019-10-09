@@ -60,3 +60,6 @@ Desde 2019 es posible obtener los logos de los medios de pago en sus versiones b
         {% endfor %}
    </section>
 ```
+
+## Configuraciones test de medios de pago
+* [[Webpay test]]
