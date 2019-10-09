@@ -8,6 +8,7 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 
 1. El modal no se dibuja si la etiqueta `<div class="modal-body"></div>` está vacía.
 > #### No se dibuja
+>
 > ```html
 > <div class="modal-body">
 >   <!-- contenido:inicio --> 
@@ -36,7 +37,7 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 > {% capture config_modal %}
 >
 >   "delay":20,
->   "showAlways":false
+>   "showAlways":true
 >
 > {%endcapture%}
 > ``` 
@@ -57,7 +58,7 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 {% capture config_modal %}
 
    "delay":20,
-   "showAlways":false
+   "showAlways":true
 
 {%endcapture%}
 
