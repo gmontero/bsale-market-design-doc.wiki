@@ -24,7 +24,11 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 > </div>
 > ```
 
-2. Tiempo de autocierre `delay`, permite definir cuánto ***segundos*** esperar antes de que se cierre el modal por si sólo. 
+2. Cuenta con configuración
+
+> | configuración | significado |
+> | ---- | ---- |
+> | `delay` | permite definir cuánto ***segundos*** esperar antes de que se cierre el modal por si sólo.| 
 
 
 ### Componente Modal > Inicio
@@ -58,7 +62,7 @@ define si el modal aparecerá siempre que el cliente recargue su pagina
     <div class="modal-dialog modal-{{modal_size}}" role="document">
         <div class="modal-content">
             <div>
-                <button type="button position-absolute p-3" class="close" data-dismiss="modal" aria-label="Close">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
                     <span aria-hidden="true">&times;</span>
                 </button>
             </div>
