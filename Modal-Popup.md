@@ -11,7 +11,7 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 
 #### Novedades
 
-1. El modal no se dibuja si no tiene contenido, esto es si la etiqueta `<div class="modal-body"></div>` está vacía.
+1. El modal no se dibuja si no tiene contenido, esto es si la etiqueta<br>`<div class="modal-body"></div>` está vacía.
 > #### Sin Contenido, No se dibuja
 >
 > ```html
