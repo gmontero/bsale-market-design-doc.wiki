@@ -1,9 +1,10 @@
+### Tipos
 * [Template 2019 versión 4.0.0](#Template-2019)
 * [Template Anteriores](#Template-Anteriores)
 
 ## Template 2019
 
-En los nuevos template `Versión 4.0.0` utilizan `bootstrap 4.3`.
+En los nuevos [[Template versión 4]] utilizan `bootstrap 4.3`.
 
 Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal > Inicio` , y crear una [[plantilla modal-inicio | Modal-Popup#plantilla-modal-inicio]].
 
@@ -33,7 +34,8 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 > | configuración | significado |
 > | ---- | ---- |
 > | `delay` | `number` permite definir cuánto ***segundos*** esperar antes de que se cierre el modal por si sólo.| 
-> | `showAlways` | `true` el modal aparece cada vez que el cliente visita la página inicio <br><br> `false` sólo se cargará la primera vez que el cliente visite el sitio, no volverá a aparece hasta que el cliente borre las cookies del navegador |
+> | `showAlways` | `true` el modal aparece cada vez que el cliente visita la página inicio <br><br> `false` sólo se cargará la primera vez que el cliente visite el sitio, no volverá a aparece hasta que:<br> 1. ***el cliente borre las cookies del navegador*** <br> 2. ***cambie el contenido del modal*** |
+
 
 > #### Definir configuración 
 > ```
