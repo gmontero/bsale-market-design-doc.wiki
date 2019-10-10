@@ -118,6 +118,7 @@ Para poder encargar productos es necesario crea un formulario de nombre **encarg
 | _mensaje_          |  Área de texto | Texto |
 
 > Es posible agregar otros campos pero estos son obligatorios
+>
 > `nombre_producto`, `sku_producto`, `enlace_producto` son campos que el cliente no verá cuando se despliega el formulario, estos se llenan automáticamente con javascript.  
 
 ## Template Anteriores
