@@ -106,10 +106,9 @@ Es importante que el componente `Modal > Inicio` sea igual a esta configuración
 
 ## Template Anteriores
 
-Los template hasta 2018 usaban `bootstrap 3`, su modal se construye así:
+Los template hasta 2018 usaban [Bootstrap 3](https://getbootstrap.com/docs/3.4/javascript/#modals-options), su modal se construye así:
 
-```html
-
+```django
 <!-- Modal -->
 <div id="idModal" class="modal fade" role="dialog">
   <div class="modal-dialog">
@@ -134,7 +133,6 @@ Los template hasta 2018 usaban `bootstrap 3`, su modal se construye así:
         </button>
       </div>
     </div>
-
   </div>
 </div>
 
@@ -147,4 +145,5 @@ Los template hasta 2018 usaban `bootstrap 3`, su modal se construye así:
    })()
 </script>
 ```
-Más documentación en [aquí](https://getbootstrap.com/docs/3.4/javascript/#modals-options)
+
+El componente debe ser llamado en la pantalla donde se va a desplegar 
