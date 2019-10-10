@@ -10,8 +10,8 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 
 #### Novedades
 
-1. El modal no se dibuja si la etiqueta `<div class="modal-body"></div>` está vacía.
-> #### No se dibuja
+1. El modal no se dibuja si no tiene contenido, esto es si la etiqueta `<div class="modal-body"></div>` está vacía.
+> #### Sin Contenido, No se dibuja
 >
 > ```html
 > <div class="modal-body">
@@ -20,7 +20,7 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 >   <!-- contenido:fin -->
 > </div>
 > ```
-> #### Se dibuja
+> #### Con Contenido, Se dibuja
 > ```html
 > <div class="modal-body">
 >   <!-- contenido:inicio --> 
@@ -34,7 +34,7 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 > | configuración | significado |
 > | ---- | ---- |
 > | `delay` | `number` permite definir cuánto ***segundos*** esperar antes de que se cierre el modal por si sólo.| 
-> | `showAlways` | `true` el modal aparece cada vez que el cliente visita la página inicio <br><br> `false` sólo se cargará la primera vez que el cliente visite el sitio, no volverá a aparece hasta que:<br> 1. ***el cliente borre las cookies del navegador*** <br> 2. ***cambie el contenido del modal*** |
+> | `showAlways` | `true` el modal aparece cada vez que el cliente visita la página inicio <br><br> `false` sólo se cargará la primera vez que el cliente visite el sitio, no volverá a aparece hasta que:<br> 1. ***El cliente borre las cookies del navegador*** <br> 2. ***El [contenido](#sin-contenido-no-se-dibuja) del modal cambie*** |
 
 
 > #### Definir configuración 
