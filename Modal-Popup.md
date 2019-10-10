@@ -3,7 +3,7 @@
   * [Modal Encargar](#Modal-encargar)
 * [Template Anteriores](#Template-Anteriores)
 
-## Template 2019
+# Template 2019
 
 En los nuevos [[Template versión 4]] utilizan `bootstrap 4.3`.
 
@@ -121,7 +121,7 @@ Para poder encargar productos es necesario crea un formulario de nombre **encarg
 >
 > `nombre_producto`, `sku_producto`, `enlace_producto` son campos que el cliente no verá cuando se despliega el formulario, estos se llenan automáticamente con javascript.  
 
-## Template Anteriores
+# Template Anteriores
 
 Los template hasta 2018 usaban [Bootstrap 3](https://getbootstrap.com/docs/3.4/javascript/#modals-options), su modal se construye así:
 
