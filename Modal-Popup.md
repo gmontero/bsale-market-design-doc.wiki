@@ -1,5 +1,6 @@
 ### Tipos
 * [Template 2019 versión 4.0.0](#Template-2019)
+  * [Modal Encargar](#Modal-encargar)
 * [Template Anteriores](#Template-Anteriores)
 
 ## Template 2019
@@ -103,6 +104,21 @@ Es importante que el componente `Modal > Inicio` sea igual a esta configuración
 > {{'Modal > Inicio' | get_component }}
 > ```
 
+## Modal Encargar 
+
+Para poder encargar productos es necesario crea un formulario de nombre **encargar**, con los siguientes campos. 
+
+| nombre del campo | tipo de dato | Validación |
+| ---------------- | ------------ | ----------- |
+| _nombre_producto_  | Campo de texto | Texto |
+| _sku_producto_     | Campo de texto | Texto |
+| _enlace_producto_  | Campo de texto | Texto |
+| _nombre_           | Campo de texto | Texto |
+| _e-mail_           | Campo de texto | Email |
+| _mensaje_          |  Área de texto | Texto |
+
+> Es posible agregar otros campos pero estos son obligatorios
+> `nombre_producto`, `sku_producto`, `enlace_producto` son campos que el cliente no verá cuando se despliega el formulario, estos se llenan automáticamente con javascript.  
 
 ## Template Anteriores
 
