@@ -47,15 +47,23 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 > {%endcapture%}
 > ``` 
 
+3. Se puede configurar el tamaño editando la variable `{{modal_size}}`
+> ```
+>    {% assign modal_size = 'md' %}
+> ```
+
+> | formato | tamaño |
+> | ------- | ------ |
+> | `"lg"` | Grande |
+> | `"md"` | Normal, por defecto |
+> | `"sm"` | Pequeño |
 
 ### Componente Modal > Inicio
-```html
+
+Es importante que el componente `Modal > Inicio` sea igual a esta configuración 
+
+```django
 <!-- 
-    tamaños de modal
-    'lg' = grande
-    'md' = normal
-    'sm' = pequeño
-    
     documentacion: https://github.com/gmontero/bsale-market-design-doc/wiki/Modal-Popup
 -->
 
@@ -65,7 +73,7 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
    "delay":20,
    "showAlways":true
 
-{%endcapture%}
+{% endcapture %}
 
 <div id="modal-inicio" class="modal fade show" 
      data-bs="modal" data-info='{ {{config_modal}} }' 
