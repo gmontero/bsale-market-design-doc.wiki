@@ -137,6 +137,8 @@ Si por el contrario necesitas información más detalla del stock como las tiend
 | `{{st.quantityReserved}}` | Stock reservados, en carros pero no comprados |
 | `{{st.quantityAvailable}}` | Stock habiliados |
 
+ver [[Definir Mensaje de Stock | Mensaje Stock]]
+
 ## Imágenes:
 Corresponde a un grupo/arreglo de imágenes del producto.
 
