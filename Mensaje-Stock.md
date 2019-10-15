@@ -34,6 +34,7 @@ Cada atributo de la configuración debe comó estructura `JSON`:
 
 ### 2. Componente Básico
 
+Es necesario crear un componente: `Product > detalle > stock` y llamarlo dentro del componente `Producto > detalle`.
 ```django
 {% if product.classification != 1 %}
     {% capture stock %}
@@ -45,6 +46,11 @@ Cada atributo de la configuración debe comó estructura `JSON`:
     <div data-bs="product.stock" data-bs data-info='{ {{stock}} }'>
     </div>
 {% endif %}
+```
+
+#### Llamado de Componente
+```js
+   {{"Product > detalle > stock" | get_component }}
 ```
 
 
