@@ -2,7 +2,15 @@ Desde los [[template version 4.0.0 | Template-versión-4 ]] se puede configurar 
 
 ## Componente `Product > detalle > stock`
 
+1. [Estructura Básica](#1-estructura-básica)
+2. [Componente Básico](#2-componente-básico)
+3. [Break point](#3-break-point)
+4. [Mostrar cantidad de productos en stock](#4-mostrar-cantidad-de-productos-en-stock)
+5. [Agregar elementos html](#5-agregar-elementos-html)
+6. [Condicionar la configuración según atributos del producto](#condicionar-la-configuración-según-atributos-del-producto)
+
 ### 1. Estructura Básica
+
 
 Dentro de la etiqueta `capture` deben ir las configuraciones del mensaje donde:
 
