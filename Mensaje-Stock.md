@@ -7,7 +7,7 @@ Desde los [[template version 4.0.0 | Template-versión-4 ]] se puede configurar 
 3. [Break point](#3-break-point)
 4. [Mostrar cantidad de productos en stock](#4-mostrar-cantidad-de-productos-en-stock)
 5. [Agregar elementos html](#5-agregar-elementos-html)
-6. [Condicionar la configuración según atributos del producto](#condicionar-la-configuración-según-atributos-del-producto)
+6. [Condicionar la configuración según atributos del producto](#6-condicionar-la-configuración-según-atributos-del-producto)
 
 ### 1. Estructura Básica
 
