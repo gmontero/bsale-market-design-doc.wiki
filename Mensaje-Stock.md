@@ -72,9 +72,9 @@ Puedes definir mensajes según la cantidad de productos que existan como en el s
 ```
 De esta forma:
 * Si no quedan productos (`0`) mostrará **Agotado**
-* Si quedan 5 o menos productos mostrara **Últimas unidades**
-* Si quedan 10 o menos productos mostrará **Quedan pocas unidades**
-* Si hay más de 10 unidades mostrará **Con Stock**
+* Si quedan ***5 o menos productos*** mostrará **Últimas unidades**
+* Si quedan ***10 o menos productos*** mostrará **Quedan pocas unidades**
+* Si hay ***más de 10 unidades*** mostrará **Con Stock**
 
 ### 4. Mostrar cantidad de productos en stock
 
