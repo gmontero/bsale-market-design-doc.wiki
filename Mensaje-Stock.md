@@ -17,7 +17,7 @@ Dentro de la etiqueta `capture` deben ir las configuraciones del mensaje donde:
 | atributo | significado |
 | ----- | ----------- |
 | `0` | mensaje cuando el producto no tiene stock | 
-| `full` | mensaje cuando hay stock | 
+| `full` | mensaje cuando hay stock y/o el producto no controla stock | 
 
 
 Cada atributo de la configuración debe comó estructura `JSON`:
@@ -40,7 +40,7 @@ Es necesario crear un componente: `Product > detalle > stock` y llamarlo dentro 
     {% capture stock %}
 
         "0": "Agotado", 
-    	"full": "muchos"
+    	"full": "Con Stock"
 	
     {% endcapture %}
     <div data-bs="product.stock" data-bs data-info='{ {{stock}} }'>
@@ -78,57 +78,76 @@ De esta forma:
 
 ### 4. Mostrar cantidad de productos en stock
 
-También puedes personalizar el mensaje para mostrar el número exacto de productos que quedan utilizando el atributo `showUnits` dentro de esta debes definir 3 atributos
 
-| atributo | significado |
-| ----- | ----------- |
-| `before` | Mensaje que aparecerá antes de la cantidad de productos | 
-| `after` | Mensaje que aparecerá despues de la cantidad de productos | 
-|`unlimitedStock`| Mensaje que aparece cuando el producto no controla stock o permita venta con stock negativo |
-```django
-{% if product.classification != 1 %}
-    {% capture stock %}
+> #### forma antigua
+> También puedes personalizar el mensaje para mostrar el número exacto de productos que quedan utilizando el atributo `showUnits` dentro de esta debes definir 3 atributos
+>
+> | atributo | significado |
+> | ----- | ----------- |
+> | `before` | Mensaje que aparecerá antes de la cantidad de productos | 
+> | `after` | Mensaje que aparecerá despues de la cantidad de productos | 
+> |`unlimitedStock`| Mensaje que aparece cuando el producto no controla stock o permita venta con stock negativo |
+> ```
+> {% if product.classification != 1 %}
+>    {% capture stock %}
+>
+>        "0": "Agotado", 
+>    	"showUnits":{
+>    	    "before": "Quedan",
+>    	    "after": "productos",
+>    	    "unlimitedStock": "Producto en Stock"
+>    	}
+>	
+>    {% endcapture %}
+>    <div data-bs="product.stock" data-bs data-info='{ {{stock}} }'></div>
+>
+> {% endif %}
+> ```
+> ##### Ejemplo producto con 7 de stock
+> ```
+> "showUnits":{
+>    	    "before": "Sólo quedan",
+>    	    "after": "productos",
+>    	    "unlimitedStock": "Producto en Stock"
+>    	}
+> ```
+>
+> Mensaje 
+> ```
+> Sólo quedan 7 productos
+> ```
+>
+> ##### Ejemplo producto que no controla stock
+> ```
+> "showUnits":{
+>    	    "before": "Sólo quedan",
+>    	    "after": "productos",
+>    	    "unlimitedStock": "Producto en Stock"
+>    	}
+> ```
+>
+> Mensaje 
+> ```
+> Producto en Stock
+> ```
 
-        "0": "Agotado", 
-    	"showUnits":{
-    	    "before": "Quedan",
-    	    "after": "productos",
-    	    "unlimitedStock": "Producto en Stock"
-    	}
-	
-    {% endcapture %}
-    <div data-bs="product.stock" data-bs data-info='{ {{stock}} }'></div>
 
-{% endif %}
-```
- 
-#### Ejemplo producto con 7 de stock
-```
-"showUnits":{
-    	    "before": "Sólo quedan",
-    	    "after": "productos",
-    	    "unlimitedStock": "Producto en Stock"
-    	}
-```
+#### Forma nueva
+Para poder mostrar la cantidad de productos que queda en stock se utiliza la variable `{cantidad}` que es reemplazada por el stock del producto
+```json
+     "0": "agotado",
+     "1": "queda {cantidad} producto",
+     "5": "quedan {cantidad} productos",
+  "full": "en stock"
+``` 
+de esta forma:
+* si no quedan productos se mostrará el mensaje **agotado**
+* si queda un sólo producto **queda 1 producto**
+* si quedan 5 o menos productos, por ejemplo 4 se mostrará **quedan 4 productos**
+* si quedan más de 5 producto, por ejemplo 6 se mostrará el mensaje `"full"` **en stock**
 
-Mensaje 
-```
-Sólo quedan 7 productos
-```
 
-#### Ejemplo producto que no controla stock
-```
-"showUnits":{
-    	    "before": "Sólo quedan",
-    	    "after": "productos",
-    	    "unlimitedStock": "Producto en Stock"
-    	}
-```
 
-Mensaje 
-```
-Producto en Stock
-```
 
 ### 5. Agregar elementos html
 
