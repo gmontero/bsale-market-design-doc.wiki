@@ -156,9 +156,7 @@ Los template hasta 2018 usaban [Bootstrap 3](https://getbootstrap.com/docs/3.4/j
 <script>
    // modal se abre al cargar la página 
    (function(){
-      $('#idModal').modal({
-         show: 'true'
-      });
+      $('#idModal').modal('show');
    })()
 </script>
 ```
