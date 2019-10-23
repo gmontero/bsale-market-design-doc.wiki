@@ -1,4 +1,4 @@
-## En BETA
+Para cargar el robots en tu ecommerce desde ir al menú `diseño` > `archivo` y crear un archivo llamado **robots.txt** en dicho archivo debes pegar el siguiente código. 
 ```
 {% if canonical_url contains "bsalemarket" %}
     User-agent: *
