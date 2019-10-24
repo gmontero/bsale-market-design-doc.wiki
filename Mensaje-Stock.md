@@ -137,7 +137,7 @@ De esta forma:
 
 #### Forma nueva
 Para poder mostrar la cantidad de productos que queda en stock se utiliza la variable `{cantidad}` que es reemplazada por el stock del producto
-```js
+```django
 
 {% if product.classification != 1 %}
     {% capture stock %}
