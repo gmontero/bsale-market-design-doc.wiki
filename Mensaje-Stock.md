@@ -11,13 +11,13 @@ Desde los [[template version 4.0.0 | Template-versión-4 ]] se puede configurar 
 
 ### 1. Estructura Básica
 
-
 Dentro de la etiqueta `capture` deben ir las configuraciones del mensaje donde:
 
 | atributo | significado |
 | ----- | ----------- |
 | `0` | mensaje cuando el producto no tiene stock | 
 | `full` | mensaje cuando hay stock y/o el producto no controla stock | 
+| `unlimitedStock` | mensaje que se mostrará cuando el producto no controle stock, si no esta configurado mostrará mensaje de `full` | 
 
 
 Cada atributo de la configuración debe comó estructura `JSON`:
@@ -40,10 +40,11 @@ Es necesario crear un componente: `Product > detalle > stock` y llamarlo dentro 
     {% capture stock %}
 
         "0": "Agotado", 
-    	"full": "Con Stock"
+    	"full": "Con Stock",
+        "unlimitedStock": "Con Stock"
 	
     {% endcapture %}
-    <div data-bs="product.stock" data-bs data-info='{ {{stock}} }'>
+    <div data-bs="product.stock" data-info='{ {{stock}} }'>
     </div>
 {% endif %}
 ```
@@ -67,7 +68,7 @@ Puedes definir mensajes según la cantidad de productos que existan como en el s
        "full": "Con Stock"
 
    {% endcapture %}
-   <div data-bs="product.stock" data-bs data-info='{ {{stock}} }'></div>
+   <div data-bs="product.stock" data-info='{ {{stock}} }'></div>
 {% endif %}
 ```
 De esta forma:
@@ -99,7 +100,7 @@ De esta forma:
 >    	}
 >	
 >    {% endcapture %}
->    <div data-bs="product.stock" data-bs data-info='{ {{stock}} }'></div>
+>    <div data-bs="product.stock"  data-info='{ {{stock}} }'></div>
 >
 > {% endif %}
 > ```
@@ -134,17 +135,19 @@ De esta forma:
 
 #### Forma nueva
 Para poder mostrar la cantidad de productos que queda en stock se utiliza la variable `{cantidad}` que es reemplazada por el stock del producto
-```json
-     "0": "agotado",
-     "1": "queda {cantidad} producto",
-     "5": "quedan {cantidad} productos",
-  "full": "en stock"
+```js
+             "0": "agotado",
+             "1": "queda {cantidad} producto",
+             "5": "quedan {cantidad} productos",
+          "full": "en stock",
+"unlimitedStock": "producto en Stock"
 ``` 
 de esta forma:
 * si no quedan productos se mostrará el mensaje **agotado**
 * si queda un sólo producto **queda 1 producto**
 * si quedan 5 o menos productos, por ejemplo 4 se mostrará **quedan 4 productos**
 * si quedan más de 5 producto, por ejemplo 6 se mostrará el mensaje `"full"` **en stock**
+* si el producto _no controla stock_ se mostrará el mensaje **producto en Stock**
 
 
 
@@ -160,10 +163,10 @@ Puedes agregar elementos html a los mensaje, pero dejes emplear comillas escapad
     {% capture stock %}
 
         "0": "<b>Agotado</b>", 
-    	"full": "muchos"
+    	"full": "En Stock"
 	
     {% endcapture %}
-    <div data-bs="product.stock" data-bs data-info='{ {{stock}} }'>
+    <div data-bs="product.stock" data-info='{ {{stock}} }'>
     </div>
 {% endif %}
 ```
@@ -174,10 +177,10 @@ Puedes agregar elementos html a los mensaje, pero dejes emplear comillas escapad
     {% capture stock %}
 
         "0": "<span style=\" color: red; \">Agotado</span>", 
-    	"full": "muchos"
+    	"full": "En Stock"
 	
     {% endcapture %}
-    <div data-bs="product.stock" data-bs data-info='{ {{stock}} }'>
+    <div data-bs="product.stock" data-info='{ {{stock}} }'>
     </div>
 {% endif %}
 ```
@@ -186,45 +189,44 @@ Puedes agregar elementos html a los mensaje, pero dejes emplear comillas escapad
 
 También puedes condicionar el tipo de mensaje utilizando una validación `if`
  
-```django
+```js
 {% if product.classification != 1 %}
     {% capture stock %}
 
         "0": "Agotado", 
         {% if product.brand contains "huawei" %}
     	   "5": "Últimas unidades", 
-    	   "full": "Producto en Stock"
+    	   "full": "Producto en Stock",
         {% elsif product.brand contains "lg" %}
-    	   "showUnits":{
-    	       "before": "Quedan",
-    	       "after": "Celulares",
-    	       "unlimitedStock": "En Stock"
-    	   }
+    	   "full": "quedan {cantidad} celulares",
     	{% else %}
-    	   "showUnits":{
-    	       "before": "Quedan",
-    	       "after": "Productos",
-    	       "unlimitedStock": "Producto en Stock"
-    	   }
+    	   "10": "<strong>¡Sólo quedan {cantidad} productos!</strong>",
     	{% endif %}
-	
+	"unlimitedStock": "En stock"
     {% endcapture %}
     <div data-bs="product.stock" data-bs data-info='{ {{stock}} }'></div>
 {% endif %}
 ```
 
 En el ejemplo:
-Si los productos no tienen stock mostrará **"Agotado"**
-* Si la marca del producto es Huawei:
-  * Si quedan 5 o menos el mensaje será **"Últimas unidades"**.
-  * Si quedan más de 5 Unidades **"Producto en Stock"**. 
+1. Si el producto es Huawei dará este `json`
+> ```js
+> "0": "Agotado", 
+> "5": "Últimas unidades", 
+> "full": "Producto en Stock",
+> "unlimitedStock": "En stock"
+>```
 
-* Si la marca del producto es LG:
-  * Si el stock es mayor a 0 mostrará **"Quedan** `n*` **Celulares"**
-  * Si el producto no controla stock mostrará **"En Stock"** 
+2. Si el producto es LG dará este `json`
+> ```js
+> "0": "Agotado", 
+> "full": "quedan {cantidad} celulares",
+> "unlimitedStock": "En stock"
+> ```
 
-* Si el producto no es ni el Huawei ni LG:
-  * Si el stock es mayor a 0 mostrará **"Quedan** `n*` **Productos"**
-  * Si el producto no controla stock mostrará **"Producto en Stock"** 
+3. Si el producto no cumple no pertenece a ninguna de esas marcas dará este `json`
+> ```js
+> "0": "Agotado", 
+> "unlimitedStock": "En stock"
+> ```
 
-> (*)n cantidad de productos
