@@ -16,8 +16,10 @@ Dentro de la etiqueta `capture` deben ir las configuraciones del mensaje donde:
 | atributo | significado |
 | ----- | ----------- |
 | `0` | mensaje cuando el producto no tiene stock | 
-| `full` | mensaje cuando hay stock y/o el producto no controla stock | 
-| `unlimitedStock` | mensaje que se mostrará cuando el producto no controle stock, si no esta configurado mostrará mensaje de `full` | 
+| `full`<sup>1</sup> | mensaje cuando hay stock y/o el producto no controla stock | 
+| `unlimitedStock`<sup>2</sup> | mensaje que se mostrará cuando el producto no controle stock, si no esta configurado mostrará mensaje de `full` | 
+> * (1) Si no configuras el mensaje `full` se mostrará el mensaje por defecto **En Stock**
+> * (2) Si no configuras el mensaje `unlimitedStock` el mensaje de `full`, si no está configurado (1) Se mostrará mensaje por defecto **En Stock**
 
 
 Cada atributo de la configuración debe comó estructura `JSON`:
@@ -208,7 +210,7 @@ También puedes condicionar el tipo de mensaje utilizando una validación `if`
 {% endif %}
 ```
 
-En el ejemplo:
+##### En el ejemplo:
 1. Si el producto es Huawei dará este `json`
 > ```js
 > "0": "Agotado", 
@@ -216,6 +218,10 @@ En el ejemplo:
 > "full": "Producto en Stock",
 > "unlimitedStock": "En stock"
 >```
+* Si el producto tiene stock `0` mostrará **Agotado**
+* Si quedan `5` o menos productos en stock  mostrará **Últimas unidades**
+* Si quedan más de `5` productos en stock  mostrará **Producto en Stock**
+* Si el producto no controla Stock mostrará **En Stock**
 
 2. Si el producto es LG dará este `json`
 > ```js
@@ -223,10 +229,17 @@ En el ejemplo:
 > "full": "quedan {cantidad} celulares",
 > "unlimitedStock": "En stock"
 > ```
+* Si el producto tiene stock `0` mostrará **Agotado**
+* Si hay `1` o más stock  mostrará **quedan {cantidad} celulares** donde `{cantidad}` es el número de productos que hay, por ejemplo si quedan `4` productos mostrará **quedan 4 celulares**, si quedan `20` mostrará **quedan 20 celulares**
+* Si el producto no controla Stock mostrará **En Stock**
 
 3. Si el producto no cumple no pertenece a ninguna de esas marcas dará este `json`
 > ```js
 > "0": "Agotado", 
 > "unlimitedStock": "En stock"
 > ```
+* Si el producto tiene stock `0` mostrará **Agotado**
+* Si el producto no controla Stock mostrará **En Stock**
+* Si el producto tiene `1` o más en stock mostrará el mensaje por defecto **En Stock**
+
 
