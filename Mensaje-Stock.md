@@ -138,11 +138,20 @@ De esta forma:
 #### Forma nueva
 Para poder mostrar la cantidad de productos que queda en stock se utiliza la variable `{cantidad}` que es reemplazada por el stock del producto
 ```js
+
+{% if product.classification != 1 %}
+    {% capture stock %}
+
              "0": "agotado",
              "1": "queda {cantidad} producto",
              "5": "quedan {cantidad} productos",
           "full": "en stock",
 "unlimitedStock": "producto en Stock"
+	
+    {% endcapture %}
+    <div data-bs="product.stock" data-info='{ {{stock}} }'></div>
+{% endif %}
+             
 ``` 
 de esta forma:
 * si no quedan productos se mostrará el mensaje **agotado**
