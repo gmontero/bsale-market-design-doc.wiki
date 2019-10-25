@@ -3,7 +3,7 @@
 Para trabajar con tipografias diferentes puedes emplear:
 * [google fonts](https://fonts.google.com/)
 * [adobe edge fonts](https://edgewebfonts.adobe.com)
-* [cargar de tipografías mediante @font-face](#cargar-de-tipografías-mediante-@font-face)
+* [cargar de tipografías mediante @font-face](Fuentes,-Letras-y-Tipografías#cargar-de-tipografías-mediante-font-face)
 
 Cargando en el componente `style css > fuentes y letras` la tipografía y pegando el link de la fuente en este componente:
 
@@ -38,3 +38,5 @@ Si quieres que sólo los títulos (`h1`,`h2`,`h3`, etc...) usen una fuente en pa
 ```
 
 ## Cargar de tipografías mediante @font-face
+
+Si necesitas cargar una tipografía que no esté presente en ninguna librería de las antes presentadas puedes cargar una fuente directamente en el menú archivos mediante `@font-face`
