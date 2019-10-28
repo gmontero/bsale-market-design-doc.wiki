@@ -56,6 +56,15 @@ En este tutorial cargaremos la fuente **Roboto**
 >     font-weight: normal;
 > }
 > ```
+> Alternativa WOFF 2
+> ```css
+> @font-face{
+>     font-family: "Roboto";
+>     src: url("{{'Roboto-Regular.woff2'  | asset_url }}") format("woff2"),
+           url("{{'Roboto-Regular.woff'  | asset_url }}") format("woff");
+>     font-weight: normal;
+> }
+> ```
 
 > | configuración | significado |
 > | ------------- | ----------- |
@@ -78,12 +87,14 @@ Para trabajar con dos variables de una tipografía como sería `normal` y `bold`
 ```css
     @font-face{
        font-family: "Roboto";
-       src: url("{{'Roboto-Regular.woff' | asset_url }}");
+       src: url("{{'Roboto-Regular.woff2'  | asset_url }}") format("woff2"),
+            url("{{'Roboto-Regular.woff'  | asset_url }}") format("woff");
        font-weight: normal;
     }
     @font-face{
        font-family: "Roboto";
-       src: url("{{'Roboto-Bold.woff' | asset_url }}");
+       src: url("{{'Roboto-Bold.woff2'  | asset_url }}") format("woff2"),
+            url("{{'Roboto-Bold.woff'  | asset_url }}") format("woff");
        font-weight: bold;
     }
 ```
