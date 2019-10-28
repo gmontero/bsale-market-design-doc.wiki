@@ -111,7 +111,6 @@ Utilización de la fuente
        font-weight: normal;
     }
     h1{
-       font-family: "Roboto" sans-serif;
        font-weight: bold;
     }
 ```
