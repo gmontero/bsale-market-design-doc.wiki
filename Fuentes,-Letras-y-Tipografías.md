@@ -1,7 +1,7 @@
 ## Cargar tipografía 
 ***
 
-**NO SE RECOMIENDA USAR MÁS DE 3 FUENTES POR SITIO WEB**, ya que ello aumenta el tiempo de carga de tu sitio.
+**NO SE RECOMIENDA usar más de 3 Letras (fuentes, tipografías) por Sitio Web, ya que ello aumenta el tiempo de carga de tu sitio.**
 
 ***
 
