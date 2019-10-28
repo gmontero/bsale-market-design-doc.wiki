@@ -61,7 +61,7 @@ En este tutorial cargaremos la fuente **Roboto**
 > @font-face{
 >     font-family: "Roboto";
 >     src: url("{{'Roboto-Regular.woff2'  | asset_url }}") format("woff2"),
-           url("{{'Roboto-Regular.woff'  | asset_url }}") format("woff");
+>          url("{{'Roboto-Regular.woff'  | asset_url }}") format("woff");
 >     font-weight: normal;
 > }
 > ```
