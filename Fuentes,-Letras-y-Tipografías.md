@@ -48,7 +48,7 @@ En este tutorial cargaremos la fuente **Roboto**
 
 2. Carga la fuente (`Roboto-Regular.woff`) en el menú `diseño` > `archivos`
 
-3. Dentro del archivo modificaciones utiliza un código @font-face
+3. Dentro del archivo `modificaciones.css` utiliza un código @font-face
 > ```css
 > @font-face{
 >     font-family: "Roboto";
