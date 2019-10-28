@@ -39,15 +39,40 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 > | `showOnceADay` | `true` Muestra el modal una vez al dia <br>`false` |
 
 
-> #### Definir configuración 
+> #### Definir configuración
+> ```js
+> {% capture config_modal %}
+>
+>   "delay":15,
+>   "showAlways":false
+>
+> {%endcapture%}
 > ```
+> Configuración del Modal 
+> * Desaparece después de 15 segundos
+> * Sólo se carga la primera vez que el cliente visita el sitio 
+> ```js
 > {% capture config_modal %}
 >
 >   "delay":20,
 >   "showAlways":true
 >
 > {%endcapture%}
+> ```
+> Configuración del Modal 
+> * Desaparece después de 20 segundos
+> * Se carga siempre que el cliente visita al sitio. 
+> ```js
+> {% capture config_modal %}
+>
+>   "delay":30,
+>   "showOnceADay":true
+>
+> {%endcapture%}
 > ``` 
+> Configuración del Modal 
+> * Desaparece después de 30 segundos
+> * Se carga una vez al día. 
 
 3. Se puede configurar el tamaño editando la variable `{{modal_size}}`
 > ```
