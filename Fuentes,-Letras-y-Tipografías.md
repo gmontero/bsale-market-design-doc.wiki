@@ -40,3 +40,33 @@ Si quieres que sólo los títulos (`h1`,`h2`,`h3`, etc...) usen una fuente en pa
 ## Cargar de tipografías mediante @font-face
 
 Si necesitas cargar una tipografía que no esté presente en ninguna librería de las antes presentadas puedes cargar una fuente directamente en el menú archivos mediante `@font-face`
+Para esto debes hacer lo siguiente: 
+
+En este tutorial cargaremos la fuente **cream-peach**
+
+1. Obtener la fuente en formato `ttf`, en este caso `cream-peach.ttf`, y transformarla a formato `woff` ([transforma tu tipografia aquí](https://convertio.co/es/ttf-woff/)) que es el formato para fuentes de web, para un mejor desempeño también puedes usar `woff2` pero este no es soportado por algunos navegadores como safari.
+2. Carga la fuente (`cream-peach.woff`) en el menú `diseño` > `archivos`
+3. Dentro del archivo modificaciones utiliza un código @font-face
+> ```css
+> @font-face{
+>     font-family: cream-peach;
+>     src: url("{{'cream-peach.woff' | asset_url }}");
+>     font-weight: bold;
+> }
+> ```
+
+> | configuración | significado |
+> | ------------- | ----------- |
+> | font-family | nombre que tendrá la familia |
+> | src | url donde se encuentra el recurso | 
+> | font-weight | peso que tiene la fuente</br> Esto puede ser **Normal**, **Bold**, 100, 200, 300, 400, 500, 600, 700, 800, 900|
+
+4. Cargar la fuente por regla css dentro del texto que quieres que la cargue
+> ```css
+> body{
+>    font-family: "cream-peach.woff" sans-serif;
+> }
+> ```
+> `sans-serif` es según el [tipo de familia](https://developer.mozilla.org/es/docs/Web/CSS/font-family)
+
+
