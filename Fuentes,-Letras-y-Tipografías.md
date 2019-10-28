@@ -76,7 +76,7 @@ En este tutorial cargaremos la fuente **Roboto**
 > | ------------- | ----------- |
 > | font-family | nombre que tendrá la familia |
 > | src | url donde se encuentra el recurso | 
-> | font-weight | peso que tiene la fuente</br> Esto puede ser **Normal**, **Bold**, 100, 200, 300, 400, 500, 600, 700, 800, 900|
+> | font-weight | Peso que tiene la fuente.<br> Esto puede ser **Normal**, **Bold**, `100`, `200`, `300`, `400`, `500`, `600`, `700`, `800`, `900`|
 
 4. Cargar la fuente por regla css dentro del texto que quieres que la cargue
 > ```css
