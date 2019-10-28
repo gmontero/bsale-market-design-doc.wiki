@@ -23,8 +23,7 @@ Según el contenido las url del ecommerce están estructuradas de la siguiente f
 | ------ | ------- | ------- |
 | `{{canonical_url}}` | url del home/inicio | `https://misitio.com/` |
 | `{{current_url}}` | url de la pagina visitada | `https://misitio.com/pagina-visitada` |
-| `{{url_checkout}}` | página del checkout |`/checkout`
-| `{{url_checkout}}` | url del home/inicio| `/`
+| `{{url_checkout}}` | página del checkout |`/checkout` o `/checkout/login` |
 
 ## Evaluar cual es la url actual 
 
