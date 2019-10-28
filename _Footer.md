@@ -1,6 +1,7 @@
+
 ### [[Bsale wiki | Home]]
 ## _[[Liquid Bsale]]_
-* [[Estructuras Lógicas Liquid | Estructuras Lógicas]]
+<!--* [[Estructuras Lógicas Liquid | Estructuras Lógicas]]
 * [[Filtros Liquid | Filtros Bsale Liquid ]]
 * [[Variables Liquid | Variables]]
    * ___[[Blog y Artículos]]___
@@ -15,7 +16,7 @@
    * ___[[URL ecommerce Bsale]]___
    * ___[[Variables Globales | Sitio]]___ 
 
- 
+ -->
 ## _[[Plantillas]]_
 ## _[[Componentes | Componente]]_
   * [[Componentes SEO]]
