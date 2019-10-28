@@ -1,4 +1,10 @@
 ## Cargar tipografía 
+***
+
+**NO SE RECOMIENDA USAR MÁS DE 3 FUENTES POR SITIO WEB**, ya que ello aumenta el tiempo de carga de tu sitio.
+
+***
+
 
 Para trabajar con tipografías diferentes puedes emplear:
 * [google fonts](https://fonts.google.com/)
@@ -17,7 +23,6 @@ Cargando en el componente `style css > fuentes y letras` la tipografía y pegand
 <script src="//use.edgefonts.net/aclonica.js"></script>
 ```
 
-> NO SE RECOMIENDA USAR MÁS DE 3 FUENTES POR SITIO WEB, ya que ello aumenta el tiempo de carga de tu sitio
 
 ## Utilizar la tipografía
 
@@ -56,7 +61,8 @@ En este tutorial cargaremos la fuente **Roboto**
 >     font-weight: normal;
 > }
 > ```
-> Alternativa WOFF 2
+> #### Alternativa `WOFF2`
+> Para emplear woff2 es necesario cargar tanto woff como woff2 e indicar su formato, esto para que los navegadores que no soportan woff2 puedan cargar la tipografía en woff 
 > ```css
 > @font-face{
 >     font-family: "Roboto";
@@ -87,14 +93,12 @@ Para trabajar con dos variables de una tipografía como sería `normal` y `bold`
 ```css
     @font-face{
        font-family: "Roboto";
-       src: url("{{'Roboto-Regular.woff2'  | asset_url }}") format("woff2"),
-            url("{{'Roboto-Regular.woff'  | asset_url }}") format("woff");
+       src: url("{{'Roboto-Regular.woff'  | asset_url }}");
        font-weight: normal;
     }
     @font-face{
        font-family: "Roboto";
-       src: url("{{'Roboto-Bold.woff2'  | asset_url }}") format("woff2"),
-            url("{{'Roboto-Bold.woff'  | asset_url }}") format("woff");
+       src: url("{{'Roboto-Bold.woff'  | asset_url }}");
        font-weight: bold;
     }
 ```
