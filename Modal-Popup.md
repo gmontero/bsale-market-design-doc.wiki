@@ -35,8 +35,7 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 > | configuración | significado |
 > | ---- | ---- |
 > | `delay` | `number` permite definir cuánto ***segundos*** esperar antes de que se cierre el modal por si sólo.| 
-> | `showAlways` | `true` el modal aparece cada vez que el cliente visita la página inicio <br><br> `false` sólo se cargará la primera vez que el cliente visite el sitio, no volverá a aparece hasta que:<br> 1. ***El cliente borre las cookies del navegador*** <br> 2. ***El [contenido](#sin-contenido-no-se-dibuja) del modal cambie*** |
-> | `showOnceADay` | `true` Muestra el modal una vez al dia <br>`false` |
+> | `show` | `"once"` **(una vez)** carga el modal sólo la primera vez que se pueda. <br>`"day"` **(día)** se carga una vez al día. <br><br>Las condiciones se cumplen hasta que <br>1. ***El cliente borre las cookies del navegador*** <br> 2. ***El [contenido](#sin-contenido-no-se-dibuja) del modal cambie*** |
 
 
 > #### Definir configuración
