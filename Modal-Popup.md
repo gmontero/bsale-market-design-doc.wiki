@@ -43,7 +43,7 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 > {% capture config_modal %}
 >
 >   "delay":15,
->   "showAlways":false
+>   "show":"once"
 >
 > {%endcapture%}
 > ```
@@ -53,8 +53,7 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 > ```js
 > {% capture config_modal %}
 >
->   "delay":20,
->   "showAlways":true
+>   "delay":20
 >
 > {%endcapture%}
 > ```
@@ -65,7 +64,7 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 > {% capture config_modal %}
 >
 >   "delay":30,
->   "showOnceADay":true
+>   "show":"day"
 >
 > {%endcapture%}
 > ``` 
@@ -97,7 +96,7 @@ Es importante que el componente `Modal > Inicio` sea igual a esta configuración
 {% capture config_modal %}
 
    "delay":20,
-   "showAlways":true
+   "show":"day"
 
 {% endcapture %}
 
@@ -120,6 +119,7 @@ Es importante que el componente `Modal > Inicio` sea igual a esta configuración
     </div>
 </div>
 ```
+
 ### Plantilla modal-inicio
 1. Entrar a `Diseño` > `Plantillas`.
 1. Crear una plantilla de nombre:  ***modal-inicio***.
