@@ -35,7 +35,7 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 > | configuración | significado |
 > | ---- | ---- |
 > | `delay` | `number` permite definir cuánto ***segundos*** esperar antes de que se cierre el modal por si sólo.| 
-> | `show` | `"once"` **(una vez)** carga el modal sólo la primera vez que se pueda. <br>`"day"` **(día)** se carga una vez al día. <br><br>Las condiciones se cumplen hasta que <br>1. ***El cliente borre las cookies del navegador*** <br> 2. ***El [contenido](#sin-contenido-no-se-dibuja) del modal cambie*** |
+> | `show` | `"once"` **(una vez)** carga el modal sólo la primera vez que se pueda. <br>`"day"` **(día)** se carga una vez al día.<br>`"always"` **(siempre)** carga el modal siempre que se cargue la página. <br><br>Las condiciones se cumplen hasta que <br>1. ***El cliente borre las cookies del navegador*** <br> 2. ***El [contenido](#sin-contenido-no-se-dibuja) del modal cambie*** |
 
 
 > #### Definir configuración
@@ -54,6 +54,7 @@ Es necesario [[crear un componente|Modal-Popup#componente-modal--inicio]] `Modal
 > {% capture config_modal %}
 >
 >   "delay":20
+>   "show": "always"
 >
 > {%endcapture%}
 > ```
