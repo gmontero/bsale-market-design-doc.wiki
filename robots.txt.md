@@ -14,7 +14,7 @@ Para cargar el robots en tu ecommerce desde ir al menú `diseño` > `archivo` y 
     
     # Bloquea todo, para evitar directorios anteriores  
     
-    Disallow: /*
+    Disallow: /*?
     
     # permite index
     
