@@ -28,7 +28,7 @@
        <i class="fab fa-facebook" aria-hidden="true"></i>
     </a>
     <!-- twitter -->
-    <a  class="btn btn-light bs-rounded" 
+    <a  class="btn btn-light" 
         title="Compartir en Twitter"
         href="https://twitter.com/intent/tweet?text={{ msg | url_encode}}" 
         target="_blank" 
@@ -50,7 +50,7 @@
              <i class="fab fa-pinterest"></i>
     </a>
     <!-- tumblr -->
-    <a  class="btn btn-light bs-rounded"  
+    <a  class="btn btn-light"  
         title="Compartir en Tumblr" 
         href="http://tumblr.com/widgets/share/tool?canonicalUrl={{current_url}}" 
         target="_blank" 
@@ -58,7 +58,7 @@
        <i class="fab fa-tumblr"></i>
     </a>
     <!-- linkedin -->
-    <a  class="btn btn-light bs-rounded"  
+    <a  class="btn btn-light"  
         title="Compatir en Linkedin" 
         href="https://www.linkedin.com/cws/share?url={{current_url}}" 
         target="_blank" 
@@ -66,7 +66,7 @@
         <i class="fab fa-linkedin"></i>
     </a>
     <!-- whatsapp --> 
-    <a  class="btn btn-light bs-rounded"  
+    <a  class="btn btn-light"  
         href="https://api.whatsapp.com/send?text={{ msg | url_encode}}"
         rel="nofollow noopener noreferrer"
         target="_blank" 
