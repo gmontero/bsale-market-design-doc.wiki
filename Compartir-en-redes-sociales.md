@@ -1,10 +1,12 @@
 | template | iconos | 
 | -------- | ------ |
-| _viejos_ | _[font awesome 4](https://fontawesome.com/v4.7.0/icons/)_ |
-| **nuevos** | **[font awesome 5](https://fontawesome.com/)** |
+| **Nuevos** | **[font awesome 5](https://fontawesome.com/)** |
+| _Viejos_ | _[font awesome 4](https://fontawesome.com/v4.7.0/icons/)_ |
+
 
 ## Nuevos
 ```django
+
 <!-- Variables -->
 {% capture msg %}
     {% if current_url contains '/product/' %}
@@ -30,7 +32,7 @@
     <!-- twitter -->
     <a  class="btn btn-light" 
         title="Compartir en Twitter"
-        href="https://twitter.com/intent/tweet?text={{ msg | url_encode}}" 
+        href="https://twitter.com/intent/tweet?text={{ msg | strip | strip_newlines |  url_encode}}" 
         target="_blank" 
         rel="nofollow noopener noreferrer">
        <i class="fab fa-twitter" aria-hidden="true"></i>
@@ -67,7 +69,7 @@
     </a>
     <!-- whatsapp --> 
     <a  class="btn btn-light"  
-        href="https://api.whatsapp.com/send?text={{ msg | url_encode}}"
+        href="https://api.whatsapp.com/send?text={{ msg | strip | strip_newlines | url_encode}}"
         rel="nofollow noopener noreferrer"
         target="_blank" 
         title="Compartir en Whatsapp">
