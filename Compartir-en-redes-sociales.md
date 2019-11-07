@@ -3,93 +3,131 @@
 | _viejos_ | _[font awesome 4](https://fontawesome.com/v4.7.0/icons/)_ |
 | **nuevos** | **[font awesome 5](https://fontawesome.com/)** |
 
-# Redes Soportadas
-* [[facebook | Compartir-en-redes-sociales#facebook]]
-* [[twitter | Compartir-en-redes-sociales#twitter]]
-* [[pinterest | Compartir-en-redes-sociales#pinterest]]
-* [[tumblr | Compartir-en-redes-sociales#tumblr]]
-* [[linkedin | Compartir-en-redes-sociales#linkedin]]
-* [[Whatsapp | Whatsapp-share---boton-compartir ]]
+## Nuevos
+```django
+<!-- Variables -->
+{% capture msg %}
+    {% if current_url contains '/product/' %}
+        Mira lo que encontré en {{ site.url}} | {{product.title}} a {{product.finalPrice | money_filter}} {{current_url}}
+    {% elsif current_url contains '/article/' %}
+        Mira lo que encontré en {{ site.url}} | {{article.title}}  {{current_url}}
+    {% else %}
+        {{current_url}}
+    {% endif %}
+{%endcapture%}
 
+<!-- Botones -->
+<aside>
+    <small class="d-none d-md-inline-block">Compartir en:</small> 
+    <!-- facebook -->
+    <a  class="btn btn-light bs-rounded" 
+        title="Compartir en Facebook"
+        href="https://www.facebook.com/sharer/sharer.php?u={{current_url}}" 
+        target="_blank" 
+        rel="nofollow noopener noreferrer">
+       <i class="fab fa-facebook" aria-hidden="true"></i>
+    </a>
+    <!-- twitter -->
+    <a  class="btn btn-light bs-rounded" 
+        title="Compartir en Twitter"
+        href="https://twitter.com/intent/tweet?text={{ msg | url_encode}}" 
+        target="_blank" 
+        rel="nofollow noopener noreferrer">
+       <i class="fab fa-twitter" aria-hidden="true"></i>
+    </a>
+    <!-- pinterest -->
+    <a  class="btn btn-light btn-pinterest"
+        title="Compartir en Pinterest"
+        {% if current_url contains '/product/' %}
+            data-media="{{product.defaultImage | image_url: 'O'}}"
+            data-description="{{aproduct.title | url_encode}}"
+        {% elsif current_url contains '/article/' %}
+            data-media="{{ article.imagen | image_url: 'O' }}"
+            data-description="{{ article.title | url_encode }}"
+        {% endif %}
+        target="_blank" 
+        rel="nofollow noopener noreferrer">
+             <i class="fab fa-pinterest"></i>
+    </a>
+    <!-- tumblr -->
+    <a  class="btn btn-light bs-rounded"  
+        title="Compartir en Tumblr" 
+        href="http://tumblr.com/widgets/share/tool?canonicalUrl={{current_url}}" 
+        target="_blank" 
+        rel="nofollow noopener noreferrer">
+       <i class="fab fa-tumblr"></i>
+    </a>
+    <!-- linkedin -->
+    <a  class="btn btn-light bs-rounded"  
+        title="Compatir en Linkedin" 
+        href="https://www.linkedin.com/cws/share?url={{current_url}}" 
+        target="_blank" 
+        rel="nofollow noopener noreferrer">
+        <i class="fab fa-linkedin"></i>
+    </a>
+    <!-- whatsapp --> 
+    <a  class="btn btn-light bs-rounded"  
+        href="https://api.whatsapp.com/send?text={{ msg | url_encode}}"
+        rel="nofollow noopener noreferrer"
+        target="_blank" 
+        title="Compartir en Whatsapp">
+            <i class="fab fa-whatsapp"></i>
+   </a>
+</aside>
+<!-- Librerias -->
+<script async defer src="//assets.pinterest.com/js/pinit.js"></script>
+<script>
+      (function () {
+        // pinterest
+        var pinOneButton = document.querySelector('.btn-pinterest');
+        pinOneButton.addEventListener('click', function(e) {
+            PinUtils.pinOne({
+                media: e.target.getAttribute('data-media'),
+                description: e.target.getAttribute('data-description')
+            });
+        });
+         // whatsapp
+         try{
+            if(navigator.userAgent.toLowerCase().indexOf('firefox') > -1 && navigator.userAgent.toLowerCase().indexOf('mobile') < 0 ){
+               var firefox = document.querySelector('a[href^="https://api.whatsapp.com/send"]')
+               firefox.href = firefox.href.replace('api', 'web')
+            }
+         }catch(ex){console.log(ex.Message)}
+       })()
+</script>
+```
 
+## Antigua
 ## Facebook
 
-### Font awesome 4
 ```html
 <a href="https://www.facebook.com/sharer/sharer.php?u={{current_url}}" target="_blank rel="external nofollow">
    <i class="fa fa-facebook" aria-hidden="true"></i>
 </a>
 ```
 
-### Font awesome 5
-```html
-<a href="https://www.facebook.com/sharer/sharer.php?u={{current_url}}" target="_blank rel="external nofollow">
-   <i class="fab fa-facebook" aria-hidden="true"></i>
-</a>
-```
-
 ### Twitter
 
-### Font awesome 4
 ```html
 {% capture twitter_tweet%}Mira lo que encontré en {{ 'url' | site}} {{product.title}} a {{product.final_price | money_filter}} {{current_url}}{%endcapture%}
 <a href="https://twitter.com/intent/tweet?text={{twitter_tweet | escape}}" target="_blank" rel="external nofollow">
    <i class="fa fa-twitter" aria-hidden="true"></i>
 </a>
 ```
-### Font awesome 5
-```html
-{% capture twitter_tweet%}Mira lo que encontré en {{ 'url' | site}} {{product.title}} a {{product.final_price | money_filter}} {{current_url}}{%endcapture%}
-<a href="https://twitter.com/intent/tweet?text={{twitter_tweet | escape}}" target="_blank" rel="external nofollow">
-   <i class="fab fa-twitter" aria-hidden="true"></i>
-</a>
-```
-#
 
-## Pinterest
+### Tumblr
 
-### Font awesome 4
-```html
-<a href="http://pinterest.com/pin/create/button/?url={{current_url}}&media={{product.defaultImage | image_url: 'O'}}&description={{product.title}}{{' '}}{{product.description | strip_html}}" target="_blank" rel="external nofollow">
-         <i class="fa fa-pinterest"></i>
-</a>
-```
-### Font awesome 5
-```html
-<a href="http://pinterest.com/pin/create/button/?url={{current_url}}&media={{product.defaultImage | image_url: 'O'}}&description={{product.title}}{{' '}}{{product.description | strip_html}}" target="_blank" rel="external nofollow">
-         <i class="fab fa-pinterest"></i>
-</a>
-```
-
-## Tumblr
-
-### Font awesome 4
 ```html
 <a title="Compartir en Tumblr" href="http://tumblr.com/widgets/share/tool?canonicalUrl={{current_url}}" target="_blank" rel="external nofollow">
    <i class="fa fa-tumblr"></i>
 </a>
 ```
 
-### Font awesome 5
-```html
-<a title="Compartir en Tumblr" href="http://tumblr.com/widgets/share/tool?canonicalUrl={{current_url}}" target="_blank" rel="external nofollow">
-   <i class="fab fa-tumblr"></i>
-</a>
-```
+### Linkedin
 
-## Linkedin
-
-### Font awesome 4
 ```html
 <a title="Compatir en Linkedin" href="https://www.linkedin.com/cws/share?url={{current_url}}" target="_blank" rel="external nofollow">
    <i class="fa fa-linkedin"></i>
-</a>
-```
-
-### Font awesome 5
-```html
-<a title="Compatir en Linkedin" href="https://www.linkedin.com/cws/share?url={{current_url}}" target="_blank" rel="external nofollow">
-   <i class="fab fa-linkedin"></i>
 </a>
 ```
 
