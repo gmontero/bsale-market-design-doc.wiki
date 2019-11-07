@@ -22,7 +22,7 @@
 <aside>
     <small class="d-none d-md-inline-block">Compartir en:</small> 
     <!-- facebook -->
-    <a  class="btn btn-light bs-rounded" 
+    <a  class="btn btn-light" 
         title="Compartir en Facebook"
         href="https://www.facebook.com/sharer/sharer.php?u={{current_url}}" 
         target="_blank" 
