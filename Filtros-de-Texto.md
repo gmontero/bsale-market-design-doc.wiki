@@ -303,22 +303,33 @@ Productos destacados y con descuento
 
 ## Url_encode
 Convierte todos los caracteres inseguros de URL de una cadena en caracteres codificados en porcentaje.
-```js
-{{ "john@gmail.com" | url_encode }}
-```
-Resultado
-```js
-john%40gmail.com
-```
 
-Tenga en cuenta que url_encode convertirá un espacio en un signo + en lugar de un carácter codificado en porcentaje.
-```js
-{{ "Producto Destacado" | url_encode }}
-```
-Resultado
-```js
-Producto+Destacado
-```
+| filtro | resultado |
+| ------ | -------- |
+|`{{ "john@gmail.com" / url_encode }}` | john%40gmail.com |
+| `{{ "m&m" / url_encode }}` | m%26m|
+
+| carácter | valor | | carácter | valor |
+| --- | --- | --- | --- | --- |
+| espacio | %20 || `(` | %28 |
+| `!` |	%21 |    | `)` | %29 |
+| `"` | %22 |    | `*` | %2A |	
+| `#` | %23 |    | `+` | %2B |		
+| `$` | %24 |    | `,` | %2C |	
+| `%` | %25 |    | `-` | %2D |	
+| `&` | %26 |    | `.` | %2E |
+| `'` | %27 |    | `/` | %2F |
+
+para más información ver (url encode símbolos)[https://www.w3schools.com/tags/ref_urlencode.asp]
+	
+	
+
+
+
+
+	
+	
+
 
 ## String invertidos
 reverse no se puede usar directamente en una cadena, pero puede dividir una cadena en una matriz, invertir la matriz y volver a unirla al encadenar otros filtros:
