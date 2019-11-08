@@ -121,6 +121,18 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                         {% endif %}
                     ]
                 },
+                {% if product.videoUrl %}
+                {
+                    "@type": "VideoObject",
+                    "name": "{{product.title}}",
+                    "description": "video {{product.title}} {{product.videoUrl.size}}",
+                    "thumbnailUrl": [{% for i in images %}
+                            "{{ i.imagen_url}}" {%unless forloop.last%},{%endunless%}
+                        {% endfor %}],
+                    "embedUrl": "{{product.videoUrl}}",
+                    "uploadDate": "{{'today' | date: '%Y%m%d'}}"
+                },
+                {% endif %}
             {% elsif current_url contains '/collection/' or current_url contains '/brand/' %}
                 {
                     "@type": "ItemList",
@@ -136,7 +148,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                                     "name": "{{product.title | replace: '"','&#34;'}}",
                                     "url": "{{canonical_url}}{{link}}#product-{{product.id}}",
                                     "image": "{{product.defaultImage| image_url}}",
-                                    "description": "{{product.description | strip_html}}",
+                                    "description": "{% if product.description.size > 0 %}{{product.description | strip_html}}{%else%}{{product.title}} {{product.finalPrice | money_filter}} {%endif%}",
                                     "brand": {
                                         "@type": "Thing",
                                         "name": "{{product.brand.name}}"
@@ -228,6 +240,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                             "item": {
                                 "@id": "{{this.link}}",
                                 "name": "{{title}}"
+                            }
                         }
                     ]
                 },
@@ -245,6 +258,6 @@ Este componente permite que google pueda gestionar la información de tu sitio w
     }
 {%endcapture%}
 <script type="application/ld+json">
-    {{ schema | strip_newlines | replace:"  ","" }}
+    {{ schema | strip_newlines }}
 </script>
 ```
