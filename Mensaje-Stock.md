@@ -8,6 +8,7 @@ Desde los [[template version 4.0.0 | Template-versión-4 ]] se puede configurar 
 4. [Mostrar cantidad de productos en stock](#4-mostrar-cantidad-de-productos-en-stock)
 5. [Agregar elementos html](#5-agregar-elementos-html)
 6. [Condicionar la configuración según atributos del producto](#6-condicionar-la-configuración)
+7. [Detalle por sucursal](#7-detalle-por-sucursal)
 
 ### 1. Estructura Básica
 
@@ -251,4 +252,6 @@ También puedes condicionar el tipo de mensaje utilizando una validación `if`
 * Si el producto no controla Stock mostrará **En Stock**
 * Si el producto tiene `1` o más en stock mostrará el mensaje por defecto **En Stock**
 
+### 7. Detalle por sucursal
 
+Es posible entregar un mensaje personalizado por sucursal para ello se utiliza el selector </br>`data-bs="product.stock.detail"`
