@@ -285,31 +285,31 @@ Es posible entregar un mensaje personalizado por sucursal para ello se utiliza e
 {% endif %}
 ```
 
-Resultado
+> Resultado
 
-```html
-<div class="bs-table" data-bs="product.stock.detail" data-info='...'>
-   <table>
-      <tr>
-         <th> sucursal</th>
-         <th> stock</th>
-     </tr>
-     <tr>
-        <td> Casa matriz </td>
-        <td> 5 </td>
-     </tr>
-     <tr>
-        <td> Capital </td>
-        <td> 15 </td>
-     </tr>
-   </table>
-</div>
-
-```
-| sucursal | stock |
-| -------- | ----- |
-| Casa matriz | 5 |
-| Capital | 15 |
+> ```html
+> <div class="bs-table" data-bs="product.stock.detail" data-info='...'>
+>   <table>
+>      <tr>
+>         <th> sucursal</th>
+>         <th> stock</th>
+>     </tr>
+>     <tr>
+>        <td> Casa matriz </td>
+>        <td> 5 </td>
+>     </tr>
+>     <tr>
+>        <td> Capital </td>
+>        <td> 15 </td>
+>     </tr>
+>   </table>
+> </div>
+>
+> ```
+> | sucursal | stock |
+> | -------- | ----- |
+> | Casa matriz | 5 |
+> | Capital | 15 |
 
 2. Con div, sin tabla
 
@@ -327,14 +327,14 @@ Resultado
 {% endif %}
 ```
 
-Resultado
-
-```html
-<div class="bs-table" data-bs="product.stock.detail" data-info='...'>
-        <div> Casa matriz </div>
-        <div> 5 </div>
-        <div> Capital </div>
-        <div> 15 </div>
-</div>
-
-```
+> Resultado
+> 
+> ```html
+> <div class="bs-table" data-bs="product.stock.detail" data-info='...'>
+>        <div> Casa matriz </div>
+>        <div> 5 </div>
+>        <div> Capital </div>
+>        <div> 15 </div>
+> </div>
+>
+> ```
