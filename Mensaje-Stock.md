@@ -254,4 +254,87 @@ También puedes condicionar el tipo de mensaje utilizando una validación `if`
 
 ### 7. Detalle por sucursal
 
-Es posible entregar un mensaje personalizado por sucursal para ello se utiliza el selector </br>`data-bs="product.stock.detail"`
+Es posible entregar un mensaje personalizado por sucursal para ello se utiliza el selector <br>`data-bs="product.stock.detail"`
+
+| atributo | significado |
+| ----- | ----------- |
+| `0` | mensaje cuando el producto no tiene stock | 
+| `full`<sup>1</sup> | mensaje cuando hay stock y/o el producto no controla stock | 
+| `unlimitedStock`<sup>2</sup> | mensaje que se mostrará cuando el producto no controle stock, si no esta configurado mostrará mensaje de `full` | 
+| `table`| `boolean: true` devuelve la estructura con forma de tabla<br>`boolean: false` devuelve la estructura con forma de div`| 
+|`tableTitle`| `array` define títulos que tendrá la tabla, el formato es el siguiente: <br>["titulo1","titulo2"] | 
+> * (1) Si no configuras el mensaje `full` se mostrará el mensaje por defecto **En Stock**
+> * (2) Si no configuras el mensaje `unlimitedStock` el mensaje de `full`, si no está configurado (1) Se mostrará mensaje por defecto **En Stock**
+
+#### Ejemplos
+
+1. Con tabla
+
+```django
+{% if product.classification != 1 %}
+    {% capture stock %}
+
+        "0": "<span style=\" color: red; \">Agotado</span>", 
+    	"full": "{cantidad}",
+        "table": true,
+        "tableTitle":["sucursal", "stock"]
+	
+    {% endcapture %}
+    <div class="bs-table" data-bs="product.stock.detail" data-info='{ {{stock}} }'>
+    </div>
+{% endif %}
+```
+
+Resultado
+
+```html
+<div class="bs-table" data-bs="product.stock.detail" data-info='...'>
+   <table>
+      <tr>
+         <th> sucursal</th>
+         <th> stock</th>
+     </tr>
+     <tr>
+        <td> Casa matriz </td>
+        <td> 5 </td>
+     </tr>
+     <tr>
+        <td> Capital </td>
+        <td> 15 </td>
+     </tr>
+   </table>
+</div>
+
+```
+| sucursal | stock |
+| -------- | ----- |
+| Casa matriz | 5 |
+| Capital | 15 |
+
+2. Con div, sin tabla
+
+```django
+{% if product.classification != 1 %}
+    {% capture stock %}
+
+        "0": "<span style=\" color: red; \">Agotado</span>", 
+    	"full": "{cantidad}",
+        "table": false
+	
+    {% endcapture %}
+    <div class="bs-table" data-bs="product.stock.detail" data-info='{ {{stock}} }'>
+    </div>
+{% endif %}
+```
+
+Resultado
+
+```html
+<div class="bs-table" data-bs="product.stock.detail" data-info='...'>
+        <div> Casa matriz </div>
+        <div> 5 </div>
+        <div> Capital </div>
+        <div> 15 </div>
+</div>
+
+```
