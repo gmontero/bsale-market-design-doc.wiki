@@ -11,8 +11,8 @@ Este componente permite que google pueda gestionar la información de tu sitio w
         "@graph": [
             {
                 "@type": "Store",
-                "name": "{{site.name}}",
-                "description": "{{site.description | replace: '"','&#34;'}}.",
+                "name": "{{site.name | replace: '"','\"'}}",
+                "description": "{{site.description | replace: '"','\"'}}.",
 		        "telephone": [{% for tel in site.contact_numbers %}"{{tel}}"{% unless forloop.last%},{%endunless%}{%endfor%}],
                 "priceRange": "$$",
                 "image": "{{ site.logo| image_url: 'O' }}",
@@ -42,8 +42,8 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                 {
 
                     "@type": "Product",
-                    "name": "{{ product.title | replace: '"','&#34;' }}",
-                    "description": "{{product.description | strip_html | replace: '"',''}}",
+                    "name": "{{ product.title | replace: '"','\"' }}",
+                    "description": "{{product.description | strip_html | replace: '"','\"'}}",
                     "url": "{{product.link}}",
                     "image":[
                         {% for i in images %}
@@ -53,7 +53,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                     {% if brand.br_name %}
                         "brand": {
                             "@type": "Thing",
-                            "name": "{{ brand.br_name }}"
+                            "name": "{{ brand.br_name | replace: '"','\"'}}"
                         },
                     {% endif %}
                     "sku": [
@@ -86,7 +86,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                         "url": "{{product.link}}",
                         "seller": {
                             "@type": "Organization",
-                            "name": "{{ site.name }}",
+                            "name": "{{ site.name | replace: '"','\"' }}",
                             "url": "{{canonical_url}}"
                         }
                     }
@@ -99,14 +99,14 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                                 "position": 1,
                                 "item": {
                                     "@id": "{{brand.link}}",
-                                    "name": "{{ brand.br_name }}"
+                                    "name": "{{ brand.br_name | replace: '"','\"'}}"
                                 }
                             },{
                                 "@type": "ListItem",
                                 "position": 2,
                                 "item": {
                                     "@id": "{{product.link}}",
-                                    "name": "{{title}}"
+                                    "name": "{{title | replace: '"','\"'}}"
                                 }
                             }
                         {% else %}
@@ -115,7 +115,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                                 "position": 1,
                                 "item": {
                                     "@id": "{{product.link}}",
-                                    "name": "{{product.title}}"
+                                    "name": "{{product.title | replace: '"','\"'}}"
                                 }
                             }
                         {% endif %}
@@ -124,7 +124,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                 {% if product.videoUrl %}
                 {
                     "@type": "VideoObject",
-                    "name": "{{product.title}}",
+                    "name": "{{product.title | replace: '"','\"'}}",
                     "description": "video {{product.title}} {{product.videoUrl.size}}",
                     "thumbnailUrl": [{% for i in images %}
                             "{{ i.imagen_url}}" {%unless forloop.last%},{%endunless%}
@@ -136,8 +136,8 @@ Este componente permite que google pueda gestionar la información de tu sitio w
             {% elsif current_url contains '/collection/' or current_url contains '/brand/' %}
                 {
                     "@type": "ItemList",
-                    "name": "{{title| replace: '"','&#34;'}}",
-                    "description": "{%if collection.description.size > 0%}{{collection.description | replace: '"','&#34;'}}{%else%}{{collection_description | replace: '"','&#34;'}}{%endif%}",
+                    "name": "{{ title | replace: '"','\"'}}",
+                    "description": "{%if collection.description.size > 0%}{{collection.description | strip_html | replace: '"','\"'}}{%else%}{{collection_description | strip_html | replace: '"','\"' }}{%endif%}",
                     "itemListElement": [
                         {% for product in collection %}
                             {
@@ -145,13 +145,13 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                                 "position": "{{forloop.index}}",
                                 "item": {
                                     "@type": "product",
-                                    "name": "{{product.title | replace: '"','&#34;'}}",
+                                    "name": "{{product.title | replace: '"','\"'}}",
                                     "url": "{{canonical_url}}{{link}}#product-{{product.id}}",
                                     "image": "{{product.defaultImage| image_url}}",
-                                    "description": "{% if product.description.size > 0 %}{{product.description | strip_html}}{%else%}{{product.title}} {{product.finalPrice | money_filter}} {%endif%}",
+                                    "description": "{% if product.description.size > 0 %}{{product.description | strip_html | replace: '"','\"'}}{%else%}{{product.title | replace: '"','\"'}} {{product.finalPrice | money_filter}} {%endif%}",
                                     "brand": {
                                         "@type": "Thing",
-                                        "name": "{{product.brand.name}}"
+                                        "name": "{{product.brand.name | replace: '"','\"'}}"
                                     },
                                     "offers": {
                                         "@type": "Offer",
@@ -163,7 +163,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                                         "url": "{{product.link}}",
                                         "seller": {
                                             "@type": "Organization",
-                                            "name": "{{ site.name }}",
+                                            "name": "{{ site.name | replace: '"','\"'}}",
                                             "url": "{{canonical_url}}"
                                         }
                                     }
@@ -179,7 +179,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                                         "position": 1,
                                         "item": {
                                             "@id": "{{collection.link}}",
-                                            "name": "{{title}}"
+                                            "name": "{{title | replace: '"','\"'}}"
                                         }
                                     }
                     ]
@@ -191,7 +191,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                         "@type": "WebPage",
                         "@id": "{{article.link}}"
                     },
-                    "headline": "{{article.title}}",
+                    "headline": "{{article.title | replace: '"','\"'}}",
                     "image": [
                         "{%if article.image %} {{article.image}} {%else%} {{site.logo}} {%endif%}"
                     ],
@@ -199,17 +199,17 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                     "dateModified": "{{article.modify_date | date: "%Y-%m-%d %H:%M"}}",
                     "author": {
                         "@type": "Person",
-                        "name": "{{site.name}}"
+                        "name": "{{site.name | replace: '"','\"'}}"
                     },
                     "publisher": {
                         "@type": "Organization",
-                        "name": "{{site.name}}",
+                        "name": "{{site.name | replace: '"','\"'}}",
                         "logo": {
                             "@type": "ImageObject",
                             "url": "{{site.logo}}"
                         }
                     },
-                    "description": "{{article.content | strip_html | replace:'"', '&#34;' | truncate: 100, "..."}}"
+                    "description": "{{article.content | strip_html | replace: '"','\"' | truncate: 100, "..."}}"
                 },{
                     "@type": "BreadcrumbList",
                     "itemListElement": [
@@ -225,7 +225,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                             "position": 2,
                             "item": {
                                 "@id": "{{article.link}}",
-                                "name": "{{title}}"
+                                "name": "{{title | replace: '"','\"'}}"
                             }
                         }
                     ]
@@ -239,7 +239,7 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                             "position": 1,
                             "item": {
                                 "@id": "{{this.link}}",
-                                "name": "{{title}}"
+                                "name": "{{ title | replace: '"','\"'}}"
                             }
                         }
                     ]
