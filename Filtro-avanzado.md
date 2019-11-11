@@ -1,4 +1,4 @@
-```
+```django
 {% assign deleteAttibutes = "Atributo_borrado1,Atributo_borrado2" | split: ',' %}
 
 <aside class="col-lg-3">
@@ -14,13 +14,15 @@
                         <i class="fas fa-undo-alt"></i>
                         <span class="d-none d-sm-inline">Limpiar</span>
                     </a>
-                    <a class="d-lg-none btn btn-link" href="#filter-toggle" data-toggle="collapse" role="button" title="Filtros">
+                    <a class="d-lg-none btn btn-link" 
+                       href="#filter-toggle" 
+                       data-toggle="collapse" role="button"
+                       title="Filtros">
                         <h3 class="bs-filter-title">
                             Filtros
                             <i class="fas fa-caret-down"></i>
                         </h3>
                     </a>
-                    
                     <button class="btn btn-primary" type="submit">
                         <i class="d-none d-lg-inline fas fa-filter"></i>
                         Filtrar
@@ -31,8 +33,7 @@
                     {% if collection.limitPrice.minPrice != collection.limitPrice.maxPrice %}
                     <div>
                         <div class="panel-heading my-1">
-                            <a
-                                class="btn btn-light d-flex justify-content-between align-items-center bs-filter-btn bs-rounded" 
+                            <a class="btn btn-light d-flex justify-content-between align-items-center bs-filter-btn bs-rounded" 
                                 data-toggle="collapse" 
                                 href="#bs-collection-filter-price">
                                 Precio
