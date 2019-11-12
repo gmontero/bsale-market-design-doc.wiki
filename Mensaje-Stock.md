@@ -365,16 +365,24 @@ Es posible entregar un mensaje personalizado por sucursal para ello se utiliza e
 </div>
 
 <!-- Modal -->
-<div class="modal fade" id="modalStock" tabindex="-1" role="dialog" aria-labelledby="modalStockLabel" aria-hidden="true">
+<div class="modal fade" id="modalStock" tabindex="-1"
+     role="dialog" aria-labelledby="modalStockLabel"
+     aria-hidden="true">
     <div class="modal-dialog" role="document">
         <div class="modal-content">
             <div class="modal-header">
-                <h5 class="modal-title" id="exampleModalLabel">Stock por sucursal</h5>
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <h5 class="modal-title" id="exampleModalLabel">
+                   Stock por sucursal
+                </h5>
+                <button type="button" class="close"
+                        data-dismiss="modal" aria-label="Close">
                 </button>
             </div>
             <div class="modal-body">
-                <div data-bs="product.stock.detail" class="bs-table" data-info='{ {{sucursal}} }'></div>
+                <div class="bs-table" 
+                     data-bs="product.stock.detail"
+                     data-info='{ {{sucursal}} }'>
+                </div>
             </div>
             <div class="modal-footer">
                 <button type="button" class="btn btn-primary" data-dismiss="modal">Cerrar</button>
