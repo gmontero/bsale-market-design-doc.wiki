@@ -224,7 +224,7 @@ Es posible entregar un mensaje personalizado por sucursal para ello se utiliza e
 {% if product.classification != 1 %}
     {% capture stock %}
 
-        "0": "<span style=\" color: red; \">Agotado</span>", 
+        "0": "<span style='color: red;'>Agotado</span>", 
     	"full": "{cantidad}",
         "table": true,
         "tableTitle":["sucursal", "stock"]
@@ -267,7 +267,7 @@ Es posible entregar un mensaje personalizado por sucursal para ello se utiliza e
 {% if product.classification != 1 %}
     {% capture stock %}
 
-        "0": "<span style=\" color: red; \">Agotado</span>", 
+        "0": "<span style='color: red;'>Agotado</span>", 
     	"full": "{cantidad}",
         "table": false
 	
