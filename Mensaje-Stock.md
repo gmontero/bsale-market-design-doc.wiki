@@ -348,7 +348,11 @@ Es posible entregar un mensaje personalizado por sucursal para ello se utiliza e
    
   "0": "no hay nada", 
   "5": "quedan muy pocos",
-  "table": false,
+  "6": "{cantidad}",
+  "50": "{cantidad}",
+  "full": "50+",
+  "unlimitedStock": "producto en Stock",
+  "table": true,
   "tableTitle": ["Sucursal", "Stock" ]
    
 {% endcapture %}
