@@ -346,3 +346,28 @@ Es posible entregar un mensaje personalizado por sucursal para ello se utiliza e
     </div>
 </div>
 ```
+
+### Css Básico tabla por sucursales
+
+```css
+/******************
+        Sucursales 
+*******************/
+.bs-table{
+    display:flex;
+    flex-wrap:wrap;
+}
+.bs-table table{
+    width: 100%;
+    margin-bottom: 1rem;
+    color: #212529;
+}
+.bs-table table td{
+    vertical-align: top;
+    border-top:1px solid #dee2e6;
+}
+.bs-table div {
+    width:50%;
+} 
+
+```
