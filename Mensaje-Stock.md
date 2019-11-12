@@ -48,7 +48,7 @@ Es necesario crear un componente: `Product > detalle > stock` y llamarlo dentro 
         "unlimitedStock": "Con Stock"
 	
     {% endcapture %}
-    <div data-bs="product.stock" data-info='{ {{stock}} }'>
+    <div data-bs="product.stock" data-info='{ {{stock | replace: "'",'\"'}} }'>
     </div>
 {% endif %}
 ```
@@ -72,7 +72,7 @@ Puedes definir mensajes según la cantidad de productos que existan como en el s
        "full": "Con Stock"
 
    {% endcapture %}
-   <div data-bs="product.stock" data-info='{ {{stock}} }'></div>
+   <div data-bs="product.stock" data-info='{ {{stock | replace: "'",'\"'}} }'></div>
 {% endif %}
 ```
 De esta forma:
@@ -83,61 +83,6 @@ De esta forma:
 
 ### 4. Mostrar cantidad de productos en stock
 
-
-> #### forma antigua
-> También puedes personalizar el mensaje para mostrar el número exacto de productos que quedan utilizando el atributo `showUnits` dentro de esta debes definir 3 atributos
->
-> | atributo | significado |
-> | ----- | ----------- |
-> | `before` | Mensaje que aparecerá antes de la cantidad de productos | 
-> | `after` | Mensaje que aparecerá despues de la cantidad de productos | 
-> |`unlimitedStock`| Mensaje que aparece cuando el producto no controla stock o permita venta con stock negativo |
-> ```
-> {% if product.classification != 1 %}
->    {% capture stock %}
->
->        "0": "Agotado", 
->    	"showUnits":{
->    	    "before": "Quedan",
->    	    "after": "productos",
->    	    "unlimitedStock": "Producto en Stock"
->    	}
->	
->    {% endcapture %}
->    <div data-bs="product.stock"  data-info='{ {{stock}} }'></div>
->
-> {% endif %}
-> ```
-> ##### Ejemplo producto con 7 de stock
-> ```
-> "showUnits":{
->    	    "before": "Sólo quedan",
->    	    "after": "productos",
->    	    "unlimitedStock": "Producto en Stock"
->    	}
-> ```
->
-> Mensaje 
-> ```
-> Sólo quedan 7 productos
-> ```
->
-> ##### Ejemplo producto que no controla stock
-> ```
-> "showUnits":{
->    	    "before": "Sólo quedan",
->    	    "after": "productos",
->    	    "unlimitedStock": "Producto en Stock"
->    	}
-> ```
->
-> Mensaje 
-> ```
-> Producto en Stock
-> ```
-
-
-#### Forma nueva
 Para poder mostrar la cantidad de productos que queda en stock se utiliza la variable `{cantidad}` que es reemplazada por el stock del producto
 ```django
 
@@ -151,7 +96,7 @@ Para poder mostrar la cantidad de productos que queda en stock se utiliza la var
 "unlimitedStock": "producto en Stock"
 	
     {% endcapture %}
-    <div data-bs="product.stock" data-info='{ {{stock}} }'></div>
+    <div data-bs="product.stock" data-info='{ {{stock | replace: "'",'\"'}} }'></div>
 {% endif %}
              
 ``` 
@@ -179,21 +124,25 @@ Puedes agregar elementos html a los mensaje, pero dejes emplear comillas escapad
     	"full": "En Stock"
 	
     {% endcapture %}
-    <div data-bs="product.stock" data-info='{ {{stock}} }'>
+    <div data-bs="product.stock" data-info='{ {{stock | replace: "'",'\"'}} }'>
     </div>
 {% endif %}
 ```
 
-#### Texto con etiqueta y comillas escapadas
+#### Texto con etiqueta html
+
+Puedes agregar etiquetas html en la estructura siempre y cuando utilices comillas simple `'`. Esta forma sirve para definir etiquetas `style`, `class` u otras que necesites 
+
+
 ```django
 {% if product.classification != 1 %}
     {% capture stock %}
 
-        "0": "<span style=\" color: red; \">Agotado</span>", 
+        "0": "<span style='color: red;'>Agotado</span>", 
     	"full": "En Stock"
 	
     {% endcapture %}
-    <div data-bs="product.stock" data-info='{ {{stock}} }'>
+    <div data-bs="product.stock" data-info='{ {{stock | replace: "'",'\"'}} }'>
     </div>
 {% endif %}
 ```
@@ -217,7 +166,7 @@ También puedes condicionar el tipo de mensaje utilizando una validación `if`
     	{% endif %}
 	"unlimitedStock": "En stock"
     {% endcapture %}
-    <div data-bs="product.stock" data-bs data-info='{ {{stock}} }'></div>
+    <div data-bs="product.stock" data-bs data-info='{ {{stock | replace: "'",'\"'}} }'></div>
 {% endif %}
 ```
 
@@ -281,7 +230,7 @@ Es posible entregar un mensaje personalizado por sucursal para ello se utiliza e
         "tableTitle":["sucursal", "stock"]
 	
     {% endcapture %}
-    <div class="bs-table" data-bs="product.stock.detail" data-info='{ {{stock}} }'>
+    <div class="bs-table" data-bs="product.stock.detail" data-info='{ {{stock | replace: "'",'\"'}} }'>
     </div>
 {% endif %}
 ```
@@ -323,7 +272,7 @@ Es posible entregar un mensaje personalizado por sucursal para ello se utiliza e
         "table": false
 	
     {% endcapture %}
-    <div class="bs-table" data-bs="product.stock.detail" data-info='{ {{stock}} }'>
+    <div class="bs-table" data-bs="product.stock.detail" data-info='{ {{stock | replace: "'",'\"'}} }'>
     </div>
 {% endif %}
 ```
