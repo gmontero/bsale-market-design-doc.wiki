@@ -359,7 +359,9 @@ Es posible entregar un mensaje personalizado por sucursal para ello se utiliza e
 
 <!-- Button trigger modal -->
 <div class="mt-2">
-    <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#modalStock">
+    <button type="button" class="btn btn-primary" 
+            data-toggle="modal" 
+            data-target="#modalStock">
         Stock por sucursal
     </button>
 </div>
@@ -385,7 +387,11 @@ Es posible entregar un mensaje personalizado por sucursal para ello se utiliza e
                 </div>
             </div>
             <div class="modal-footer">
-                <button type="button" class="btn btn-primary" data-dismiss="modal">Cerrar</button>
+                <button type="button" 
+                        class="btn btn-primary" 
+                        data-dismiss="modal">
+                        Cerrar
+                </button>
             </div>
         </div>
     </div>
