@@ -360,11 +360,10 @@ Es posible entregar un mensaje personalizado por sucursal para ello se utiliza e
 .bs-table table{
     width: 100%;
     margin-bottom: 1rem;
-    color: #212529;
 }
 .bs-table table td{
     vertical-align: top;
-    border-top:1px solid #dee2e6;
+    border-top:1px solid;
 }
 .bs-table div {
     width:50%;
