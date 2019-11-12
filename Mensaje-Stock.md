@@ -9,6 +9,7 @@ Desde los [[template version 4.0.0 | Template-versión-4 ]] se puede configurar 
 5. [Agregar elementos html](#5-agregar-elementos-html)
 6. [Condicionar la configuración según atributos del producto](#6-condicionar-la-configuración)
 7. [Detalle por sucursal](#7-detalle-por-sucursal)
+8. [Modal detalle por sucursal](#8-modal-detalle-por-sucursal)
 
 ### 1. Estructura Básica
 
@@ -338,3 +339,43 @@ Es posible entregar un mensaje personalizado por sucursal para ello se utiliza e
 > </div>
 >
 > ```
+
+### 8. Modal Detalle por Sucursal
+
+```django
+
+{% capture sucursal %}
+   
+  "0": "no hay nada", 
+  "5": "quedan muy pocos",
+  "table": false,
+  "tableTitle": ["Sucursal", "Stock" ]
+   
+{% endcapture %}
+
+<!-- Button trigger modal -->
+<div class="mt-2">
+    <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#modalStock">
+        Stock por sucursal
+    </button>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="modalStock" tabindex="-1" role="dialog" aria-labelledby="modalStockLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel">Stock por sucursal</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                </button>
+            </div>
+            <div class="modal-body">
+                <div data-bs="product.stock.detail" class="bs-table" data-info='{ {{sucursal}} }'></div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-primary" data-dismiss="modal">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+```
