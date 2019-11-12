@@ -295,9 +295,8 @@ Es posible entregar un mensaje personalizado por sucursal para ello se utiliza e
 
 {% capture sucursal %}
    
-  "0": "no hay nada", 
-  "5": "quedan muy pocos",
-  "6": "{cantidad}",
+  "0": "Agotado", 
+  "5": "ultimas unidades",
   "50": "{cantidad}",
   "full": "50+",
   "unlimitedStock": "producto en Stock",
