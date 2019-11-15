@@ -3,8 +3,11 @@ los componente Load fueron agregados para cargar información en una variable gl
 
 ## load head
 
-Debe ir dentro del componente `head`
-
+El componente **load head** debe ir dentro del componente `head` mediante 
+```
+{{"load head" | get_component}}
+```
+#### Componente
 ```django
 <script>
     window.INIT = {
