@@ -5,6 +5,20 @@ Para acceder a la variable sólo debes entrar a la consola del navegador y digit
 > Bsale
 ```
 
+### Objeto
+```js
+{ 
+  Bsale:{
+     cart: Cart {items: 0, total: undefined, detail: Array(0), created: undefined}
+     collections: […]
+     config: {currency: {…}, country: "Chile", lang: "es-CL", addToCartLimit: 10, product: {…}, …}
+     products: […]
+  }
+}
+```
+
+### Tipos de componente load
+
 * [load head](#load-head)
 * [load product](#load-product)
 * [load collection](#load-collection)
