@@ -3,6 +3,8 @@ los componente Load fueron agregados para cargar información en una variable gl
 * [load head](#load-head)
 * [load product](#load-product)
 * [load collection](#load-collection)
+* [load cart](#load-cart)
+* [load collection](#load-collection)
 
 
 ## load head
@@ -69,7 +71,7 @@ El componente **load product** debe ir dentro del componente `product` mediante
 
 ## load collection
 
-El componente **load product** debe ir dentro del componente que cargue una colección (_calección busqueda, marcas, relacionados, accesorios_) mediante 
+El componente **load collection** debe ir dentro del componente que cargue una colección (_calección busqueda, marcas, relacionados, accesorios_) mediante 
 ```js
 {{"load collection" | get_component}}
 ```
@@ -85,3 +87,36 @@ El componente **load product** debe ir dentro del componente que cargue una cole
 <!----------------------------------------------------------->
 ```
 
+## load cart
+
+El componente **load cart** debe ir dentro del componente `carro` mediante 
+```js
+{{"load cart" | get_component}}
+```
+#### Componente
+```django
+<!--- load cart ----------------------------------------->
+<script>
+    window.INIT.cart = {
+        "detail" : {{ cart_d | json_encode }},
+        "items" : {{ 1 | plus: items | minus: 1 }} ,
+        "total" : "{{ subtotal }}"
+    }
+</script>
+<!----------------------------------------------------------->
+```
+## load checkout 
+
+El componente **load checkout** debe ir dentro del componente `checkout exito` mediante 
+```js
+{{"load checkout" | get_component}}
+```
+#### Componente
+```django
+<!--- load checkout ----------------------------------------->
+<script>
+    window.INIT.checkout = {{ checkout | json_encode }};
+    window.INIT.checkout.detail = {{cart | json_encode }};
+</script>
+<!----------------------------------------------------------->
+```
