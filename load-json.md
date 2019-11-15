@@ -1,14 +1,19 @@
 los componente Load fueron agregados para cargar información en una variable global que puede ser consultada desde cualquier página en los template 4.0.0.
 
+* [load head](#load-head)
+* [load product](#load-product)
+* [load collection](#load-collection)
+
 
 ## load head
 
 El componente **load head** debe ir dentro del componente `head` mediante 
-```
+```js
 {{"load head" | get_component}}
 ```
 #### Componente
 ```django
+<!--- load head ---------------------------------------------->
 <script>
     window.INIT = {
         cart: {},
@@ -32,4 +37,51 @@ El componente **load head** debe ir dentro del componente `head` mediante
         }
     }
 </script>
+<!----------------------------------------------------------->
 ```
+
+## load product
+
+El componente **load product** debe ir dentro del componente `product` mediante 
+```js
+{{"load product" | get_component}}
+```
+#### Componente
+```django
+<!--- load product ----------------------------------------->
+<script>
+    window.INIT.products.push({
+        "product" : {{ product | json_encode }},
+        "attributes": {{product.attributes | replace: "=>", ":"}},
+        "variants": {{ variant | json_encode }},
+        "related": {
+            "name": "Relacionados - {{ title }}",
+            "items": {{ related | json_encode}}
+        },
+        "accessories": {
+            "name": "Accesorios - {{ title }}",
+            "items": {{ accessories | json_encode }}
+        }
+    });
+</script>
+<!----------------------------------------------------------->
+```
+
+## load collection
+
+El componente **load product** debe ir dentro del componente que cargue una colección (_calección busqueda, marcas, relacionados, accesorios_) mediante 
+```js
+{{"load collection" | get_component}}
+```
+#### Componente
+```django
+<!--- load collection ----------------------------------------->
+<script>
+    window.INIT.collections.push({
+        "name": "{{title}}",
+        "items":{{collection | json_encode }}
+    });
+</script>
+<!----------------------------------------------------------->
+```
+
