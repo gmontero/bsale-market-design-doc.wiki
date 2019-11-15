@@ -1,4 +1,9 @@
-los componente Load fueron agregados para cargar información en una variable global que puede ser consultada desde cualquier página en los template 4.0.0.
+Los componente Load fueron agregados para cargar información en una variable global `Bsale` que puede ser consultada desde cualquier página en los template 4.0.0.
+
+Para acceder a la variable sólo debes entrar a la consola del navegador y digitar:
+```
+> Bsale
+```
 
 * [load head](#load-head)
 * [load product](#load-product)
