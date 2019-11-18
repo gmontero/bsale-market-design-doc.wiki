@@ -39,6 +39,7 @@ Corresponde al detalle de la venta.
 |`{{checkout.totalCart}}`| Total de Compra|
 |`{{checkout.shippingCost}}`|Costo del Despacho|
 |`{{checkout.total}}`| Valor total de compra carro + despacho |
+|`{{total_discount}}`| Suma de todos los descuentos | 
 | **Compra**| |
 |`{{cart}}`| `object` [detalle de carro](#detalle-de-tarro) |
 
