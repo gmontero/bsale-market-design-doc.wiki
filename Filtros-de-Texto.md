@@ -320,7 +320,7 @@ Convierte todos los caracteres inseguros de URL de una cadena en caracteres codi
 | `&` | %26 |    | `.` | %2E |
 | `'` | %27 |    | `/` | %2F |
 
-para más información ver (url encode símbolos)[https://www.w3schools.com/tags/ref_urlencode.asp]
+para más información ver [url encode símbolos](https://www.w3schools.com/tags/ref_urlencode.asp)
 	
 	
 
