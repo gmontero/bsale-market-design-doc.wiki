@@ -9,6 +9,7 @@ Cada sitio tiene ___variables globales___ que pueden ser utilizadas en cualquier
 | `{{ site.logo }}` | enlace de la imagen del [logo](#Logo) |
 | `{{ site.favicon }}` | enlace de la imagen del [favicon](#favicon) |
 | `{{ site.description }}` | descripción del sitio |
+| `{{site.offices}}` | `array` [sucursales](#Sucursales) del cliente | 
 | `{{site.country}}` | nombre del pais*: `Chile`, `Perú` |
 | `{{site.countryIso}}` | sigla ISO del país*: `cl`, `pe` |
 | `{{ site.currency }}` | `array` configuración de [moneda](#Moneda)* |
@@ -66,6 +67,19 @@ Ej.:
    {{tel}}
 {% endfor %}
 ```
+## Sucursales 
+```
+   {% for of in offices %}
+      {{of.id}}
+      {{of.name}}
+      {{of.alias}}
+   {% endfor %}
+```
+| variable | significado | 
+| ----- | -----|
+| `of.id` | id de la oficina dentro de Bsale | 
+| `of.name`| nombre de la oficina |
+| `of.alias` |  |
 
 ## También te puede interesar
  
