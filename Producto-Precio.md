@@ -25,6 +25,7 @@
 |`{price}`| precio del producto sin descuento | 
 |`{finalPrice}`| precio final del producto, precio final menos descuento | 
 |`{discountCant}`| cantidad del descuento en porcentaje | 
+**importante: ** las variables dinámicas van sin espacios, acentos, con camelCase y llaves simples `{variableDinamica}`
 
 ## Estructura Completa del componente
 
