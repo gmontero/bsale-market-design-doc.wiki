@@ -1,15 +1,53 @@
+| variable | significado 
+| ---- | --- | 
+| {{ product.finalPrice | money_filter }}| precio final del producto, `money_filter` le agregar el formato |
+
+| variables liquid | significado | 
+| --- | --- |
+| `discProgresive` | estructura html que se mostrará cuando el producto tenga descuento progresivo según la cantidad de productos a comprar |
+| `discSingle` | estructura html que se mostrará cuando el producto tenga descuentos desde la primera unidad|
+
 ```django
-<!-- define plantilla segun tipo de descuento -->
+{% capture discProgresive %}
+   <!-- pega aquí cómo quieres que se muestre el código, carga variables dinámicas  -->
+
+   <!---->
+{% endcapture %}
+{% capture discSingle %}
+   <!-- pega aquí cómo quieres que se muestre el código, carga variables dinámicas -->
+
+   <!---->
+{% endcapture %}
+```
+
+| variables dinámicas | significado |
+| ---- | ---- |
+|`{price}`| precio del producto sin descuento | 
+|`{finalPrice}`| precio final del producto, precio final menos descuento | 
+|`{discountCant}`| cantidad del descuento en porcentaje | 
+
+## Estructura Completa del componente
+```django
+<!-- define plantilla según tipo de descuento -->
 
     {% capture discProgresive %}
+        <!-- pega aquí cómo quieres que se muestre el código, carga variables dinámicas -->
+        
         <div class="h5"> Precio Normal {price}</div>
         <div class="h3">Sólo {finalPrice}</div>
         <small>Por compras sobre {discountCant} unidades</small>
+
+        <!-- -->
     {% endcapture %}
         
     {% capture discSingle %}
-        <div>Antes <strong style="color:red"><del>{price}</del></strong></div>
-        <div> Ahora <span class="h2">{finalPrice}<span></div>
+        <!-- pega aquí cómo quieres que se muestre el código, carga variables dinámicas -->
+
+        Antes<del>{price}</del>
+        </br>
+        <span class="h2">{finalPrice}<span>
+
+        <!-- -->
     {% endcapture %}
         
 <!-- donde se carga el precio --> 
@@ -20,10 +58,13 @@
         "single": "{{ discSingle | strip_newlines | replace: '"','\"' | replace: "'" , '\"'}}"}'>
         
         <!-- plantilla precio por defecto -->
-        plantilla de carga
-        <span class="h2" data-bs="product.finalPrice">{{ product.finalPrice | money_filter }}</span>
-        chao
+
+        <span class="h2" data-bs="product.finalPrice">
+          {{ product.finalPrice | money_filter }}
+        </span>
+  
         <!-- pantilla precio por defecto // fin --> 
     
 </div>
 ```
+
