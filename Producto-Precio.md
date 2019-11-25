@@ -27,6 +27,8 @@
 |`{discountCant}`| cantidad del descuento en porcentaje | 
 
 ## Estructura Completa del componente
+
+Toda las estructuras html se pueden cambiar o editar, sólo se deben conservar las etiquetas `data-bs` y `data-info` sin modificaciones
 ```django
 <!-- define plantilla según tipo de descuento -->
 
