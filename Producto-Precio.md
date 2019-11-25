@@ -24,8 +24,14 @@
 | ---- | ---- |
 |`{price}`| precio del producto sin descuento | 
 |`{finalPrice}`| precio final del producto, precio final menos descuento | 
-|`{discountCant}`| cantidad del descuento en porcentaje | 
-**importante: ** las variables dinámicas van sin espacios, acentos, con camelCase y llaves simples `{variableDinamica}`
+|`{discountCant}`| cantidad del descuento en porcentaje |
+ 
+***importante:*** las variables dinámicas deben respectar las siguientes reglas para ser leídas por _javascript_
+ * NO tener espacios, tildes o similares
+ * ser escritos en camelCase
+ * llevar llaves simples
+
+ `{variableDinamica}`
 
 ## Estructura Completa del componente
 
