@@ -1,6 +1,6 @@
 | variable | 
 ``` 
-{{ product.finalPrice &#124; money_filter }}
+{{ product.finalPrice | money_filter }}
 ```
 Precio final del producto, `money_filter` le agrega el formato de la moneda |
 
