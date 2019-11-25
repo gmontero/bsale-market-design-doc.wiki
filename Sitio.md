@@ -77,9 +77,9 @@ Ej.:
 ```
 | variable | significado | 
 | ----- | -----|
-| `of.id` | id de la oficina dentro de Bsale | 
-| `of.name`| nombre de la oficina |
-| `of.alias` |  |
+| `of.id` | id de la sucursal dentro de Bsale | 
+| `of.name`| nombre de la sucursal en el sistema |
+| `of.alias` |  nombre visible para el cliente |
 
 ## También te puede interesar
  
