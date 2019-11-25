@@ -1,6 +1,6 @@
 | variable | significado 
 | ---- | --- | 
-| {{ product.finalPrice | money_filter }}| precio final del producto, `money_filter` le agregar el formato |
+| {{ product.finalPrice &#124; money_filter }}| precio final del producto, `money_filter` le agregar el formato de la moneda |
 
 | variables liquid | significado | 
 | --- | --- |
