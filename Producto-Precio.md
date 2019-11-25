@@ -1,4 +1,4 @@
-| variable | 
+## Variables 
 ``` 
 {{ product.finalPrice | money_filter }}
 ```
