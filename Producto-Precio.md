@@ -13,6 +13,7 @@
 
    <!---->
 {% endcapture %}
+
 {% capture discSingle %}
    <!-- pega aquí cómo quieres que se muestre el código, carga variables dinámicas -->
 
