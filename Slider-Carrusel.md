@@ -1,7 +1,7 @@
 En Bsale existe 2 formas de ímplementar los  Slider o Carruseles 
 
 ## Slider nuevo, sólo templates nuevos
-## Slider versión 2020
+
 Junto con el lanzamiento de campañas se reestructuró el slider para permitir agregar imágenes mobile, descripciones y una gestión dinámica 
 Para esto se cambió el selector por `tag`, para que un slider aparezca en el home es necesario asignarle un **tag** 
 
@@ -72,6 +72,18 @@ Para esto se cambió el selector por `tag`, para que un slider aparezca en el ho
 ```
 
 ### Variantes
+
+| nueva variable               | descripción                    |
+| ---------------------------- | ------------------------------ |
+| `{{ slider.options }}`       | `json` opciones del slider para inicializarlo mediante `js`| 
+| `{{ slider.slide }}`         | `array` contiene todos los slide del slider (carrusel) |
+| `{{ slide.id }}`             |   id del slide                 |
+| `{{ slide.imageUrl }}`       | url imagen desktop             |
+| `{{ slide.imageMobileUrl }}` | url imagen mobile              |
+| `{{ slide.description }}`    | descripción / título del slide |
+| `{{ slide.itemUrl }}`        | url de destino del slide       |
+
+
 
 
 
