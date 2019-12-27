@@ -15,10 +15,9 @@ No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesit
 
 ## Componente 
 ```django
-<!-- version 27 diciembre 2019 -->
-<section data-bs='slider' data-info='{{ slider.options }}' class="owl-carousel bs-owl-compact owl-theme">
+<section data-bs='slider' data-info='{{ slider.options | replace_first: ',' , ', "lazyLoad":true,'}}' class="owl-carousel bs-owl-compact owl-theme">
     {% for slide in slider.slides %}
-        <!-- descripcion ---------------------------------------------------------------------------------------------->
+        
         {% if slide.description != "" %}
             {% assign title = slide.description %}
         {% elsif slide.itemUrl != "" %}
@@ -29,53 +28,68 @@ No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesit
             {% assign title = slide.imageMobileUrl | slice: 45 , slide.imageMobileUrl.size | replace: ".jpg","" | replace: ".png","" | replace: ".gif","" | replace: "_"," " | replace: "-", " " %}
         {% endif %}
         
-        <!-- imagen -------------------------------------------------------------------------------------------------->
+        
         {% capture imgSource %}
-            {% if slide.imageMobileUrl.size > 0  and slide.imageUrl.size > 0 %}
+            <picture>
+                {% if slide.imageMobileUrl.size > 0  and slide.imageUrl.size > 0 %}
                 <!--tiene desktop y mobile -->
-                <picture>
-                    <source media="(min-width: 1201px)" srcset="{{ slide.imageUrl | image_url: 'O' }}">
-                    <source media="(min-width: 801px)"  srcset="{{ slide.imageUrl | image_url: 'X' }}">
-                    <source media="(min-width: 768px)"  srcset="{{ slide.imageUrl | image_url: 'L' }}">
-                    <source media="(min-width: 401px)"  srcset="{{ slide.imageMobileUrl | image_url: 'L' }}">
-                    <source media="(min-width: 241px)"  srcset="{{ slide.imageMobileUrl | image_url: 'M' }}">
-                    <source media="(min-width: 101px)"  srcset="{{ slide.imageMobileUrl | image_url: 'S' }}">
-                    <source srcset="{{ slide.imageMobileUrl | image_url: 'T' }}">
-                    <img loading="lazy" title="{{title}}" alt="{{title}}" src="{{ slide.imageUrl | image_url: 'T' }}">
-                </picture>
-            {% elsif slide.imageMobileUrl.size > 0 %}
+                    <source media="(min-width: 1201px)" data-srcset="{{ slide.imageUrl | image_url: 'O' }}">
+                    <source media="(min-width: 801px)"  data-srcset="{{ slide.imageUrl | image_url: 'X' }}">
+                    <source media="(min-width: 768px)"  data-srcset="{{ slide.imageUrl | image_url: 'L' }}">
+                    <source media="(min-width: 401px)"  data-srcset="{{ slide.imageMobileUrl | image_url: 'L' }}">
+                    <source media="(min-width: 241px)"  data-srcset="{{ slide.imageMobileUrl | image_url: 'M' }}">
+                    <source media="(min-width: 101px)"  data-srcset="{{ slide.imageMobileUrl | image_url: 'S' }}">
+                    <source media="(min-width: 0px)"    data-srcset="{{ slide.imageMobileUrl | image_url: 'T' }}">
+                    <img class="owl-lazy" title="{{title}}" alt="{{title}}" src="{{ slide.imageUrl | image_url: 'T' }}" data-src="{{ slide.imageUrl | image_url: 'L' }}">
+                {% elsif slide.imageMobileUrl.size > 0 %}
                 <!--tiene sólo mobile -->
-                <picture>
-                    <source media="(min-width: 1201px)" srcset="{{ slide.imageMobileUrl | image_url: 'O' }}">
-                    <source media="(min-width: 801px)"  srcset="{{ slide.imageMobileUrl | image_url: 'X' }}">
-                    <source media="(min-width: 401px)"  srcset="{{ slide.imageMobileUrl | image_url: 'L' }}">
-                    <source media="(min-width: 241px)"  srcset="{{ slide.imageMobileUrl | image_url: 'M' }}">
-                    <source media="(min-width: 101px)"  srcset="{{ slide.imageMobileUrl | image_url: 'S' }}">
-                    <source srcset="{{ slide.imageMobileUrl | image_url: 'T' }}">
-                    <img loading="lazy" title="{{title}}" alt="{{title}}" src="{{ slide.imageUrl | image_url: 'T' }}">
-                </picture>
-            {% elsif slide.imageUrl.size > 0 %}
+                    <source media="(min-width: 1201px)" data-srcset="{{ slide.imageMobileUrl | image_url: 'O' }}">
+                    <source media="(min-width: 801px)"  data-srcset="{{ slide.imageMobileUrl | image_url: 'X' }}">
+                    <source media="(min-width: 401px)"  data-srcset="{{ slide.imageMobileUrl | image_url: 'L' }}">
+                    <source media="(min-width: 241px)"  data-srcset="{{ slide.imageMobileUrl | image_url: 'M' }}">
+                    <source media="(min-width: 101px)"  data-srcset="{{ slide.imageMobileUrl | image_url: 'S' }}">
+                    <source media="(min-width: 0px)"    data-srcset="{{ slide.imageMobileUrl | image_url: 'T' }}">
+                    <img class="owl-lazy" title="{{title}}" alt="{{title}}" src="{{ slide.imageMobileUrl | image_url: 'T' }}" data-src="{{ slide.imageMobileUrl | image_url: 'L' }}">
+                {% elsif slide.imageUrl.size > 0 %}
                 <!--tiene sólo desktop -->
-                <picture>
-                    <source media="(min-width: 1201px)" srcset="{{ slide.imageUrl | image_url: 'O' }}">
-                    <source media="(min-width: 801px)"  srcset="{{ slide.imageUrl | image_url: 'X' }}">
-                    <source media="(min-width: 401px)"  srcset="{{ slide.imageUrl | image_url: 'L' }}">
-                    <source media="(min-width: 241px)"  srcset="{{ slide.imageUrl | image_url: 'M' }}">
-                    <source media="(min-width: 101px)"  srcset="{{ slide.imageUrl | image_url: 'S' }}">
-                    <source srcset="{{ slide.imageUrl | image_url: 'T' }}">
-                    <img loading="lazy" title="{{title}}" alt="{{title}}" src="{{ slide.imageUrl | image_url: 'T' }}">
-                </picture>
-            {% endif %}
+                    <source media="(min-width: 1201px)" data-srcset="{{ slide.imageUrl | image_url: 'O' }}">
+                    <source media="(min-width: 801px)"  data-srcset="{{ slide.imageUrl | image_url: 'X' }}">
+                    <source media="(min-width: 401px)"  data-srcset="{{ slide.imageUrl | image_url: 'L' }}">
+                    <source media="(min-width: 241px)"  data-srcset="{{ slide.imageUrl | image_url: 'M' }}">
+                    <source media="(min-width: 101px)"  data-srcset="{{ slide.imageUrl | image_url: 'S' }}">
+                    <source media="(min-width: 0px)"    data-srcset="{{ slide.imageUrl | image_url: 'T' }}">
+                    <img class="owl-lazy" title="{{title}}" alt="{{title}}" src="{{ slide.imageUrl | image_url: 'T' }}" data-src="{{ slide.imageUrl | image_url: 'L' }}">
+                {% endif %}
+            </picture>
         {% endcapture %}
         
-        <!-- agrega enlace ------------------------------------------------------------------------------------------->
-        {%if slide.itemUrl != "" %}
-            <a href="{{slide.imageUrl}}" title="{{title}}">{{imgSource}}</a>
-        {% else %}
-            {{imgSource}}
-        {% endif %}
+        
+        <div class="item">
+            {%if slide.itemUrl != "" %}
+                <a href="{{slide.itemUrl}}" title="{{title}}">{{imgSource}}</a>
+            {% else %}
+                {{imgSource}}
+            {% endif %}
+        </div>
     {% endfor %}
 </section>
+
+<style>
+    /*para que aparezca primera diapo al cargar*/
+    .owl-carousel{
+        display:block;
+    }
+    .owl-carousel img{
+        width:100%;
+        height:auto;
+    }
+    .owl-carousel .item:first-child img{
+        display:block
+    }
+    .owl-carousel .item:not(:first-child) img{
+        display:none
+    }
+</style>
 ```
 
 ### Variantes
