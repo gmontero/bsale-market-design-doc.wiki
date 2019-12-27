@@ -119,17 +119,14 @@ No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesit
    {{ slide.id }}
    {{ slide.item_url }}
    {{ slide.url }}
-   {{ slide.is_video }}
 {% endfor %}
 ```
 
-| viejas | nueva variable | descripción |
-| ------ | -------------- | ----------- |
-| `{{ slide.id }}`       | `{{ slide.id }}`             |   id del slide                 |
-| `{{ slide.item_url }}` | `{{ slide.imageUrl }}`       | url imagen desktop             |
-|                        | `{{ slide.imageMobileUrl }}` | url imagen mobile              |
-|                        | `{{ slide.description }}`    | descripción / título del slide |
-| `{{ slide.url }}`      | `{{ slide.itemUrl }}`        | url de destino del slide       |
+|variable | descripción |
+| ------ | ----------- |
+| `{{ slide.id }}`       |   id del slide                 |
+| `{{ slide.item_url }}`        | url imagen desktop             |
+| `{{ slide.url }}`             | url de destino del slide       |
 
 
 ### templates antiguos
