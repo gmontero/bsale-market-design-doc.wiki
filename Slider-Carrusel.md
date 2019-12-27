@@ -1,11 +1,11 @@
  
 
-## Slider nuevo, sólo templates nuevos
+# Slider nuevo, sólo templates nuevos
 
 Junto con el lanzamiento de campañas se reestructuró el slider para permitir agregar imágenes mobile, descripciones y una gestión dinámica 
 Para esto se cambió el selector por `tag`, para que un slider aparezca en el home es necesario asignarle un **tag**
 
-### Nuevas funciones 
+## Nuevas funciones 
 1. Permite carga de imagen mobile y desktop por slide(diapositiva).
 2. Permite agregar descripción a la imagen para mejorar `SEO`.
 3. Implementación de **tag** para dinamizar la administración de los slider(carruseles). Ahora sólo necesitas definir el tag que usará el slider sin necesidad de editar el componente dentro del cual se cargará 
@@ -13,7 +13,7 @@ Para esto se cambió el selector por `tag`, para que un slider aparezca en el ho
 ### Limitantes
 No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesitas cargas slider(carruseles) diferentes para cada versión del sitio debes cargar dos componentes y ocultar mediante css según dimensión de la pantalla 
 
-### Componente 
+## Componente 
 ```django
 <!-- version 27 diciembre 2019 -->
 <section data-bs='slider' data-info='{{ slider.options }}' class="owl-carousel bs-owl-compact owl-theme">
@@ -78,7 +78,7 @@ No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesit
 </section>
 ```
 
-#### Variantes
+### Variantes
 
 | nueva variable               | descripción                    |
 | ---------------------------- | ------------------------------ |
@@ -90,7 +90,7 @@ No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesit
 | `{{ slide.description }}`    | descripción / título del slide |
 | `{{ slide.itemUrl }}`        | url de destino del slide       |
 
-### Implementación 
+## Implementación 
 
 ```js
 {{ "tag" | new_get_slider: "componente del slider" }}
@@ -102,7 +102,7 @@ No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesit
 
 
 
-## Slider antiguo 
+# Slider antiguo 
 
 ```django
 {{ 'Nombre del Carrusel' | get_slider: 'nombre del componente' }}
