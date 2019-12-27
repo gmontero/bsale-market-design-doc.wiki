@@ -15,16 +15,21 @@ No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesit
 
 ### Componente 
 ```django
-<div data-bs='slider' data-info='{{ slider.options }}' class='owl-carousel bs-owl-compact owl-theme'>
+<!-- version 27 diciembre 2019 -->
+<section data-bs='slider' data-info='{{ slider.options }}' class="owl-carousel bs-owl-compact owl-theme">
     {% for slide in slider.slides %}
-        <!-- descripcion -->
-        {% if slide.descripction != "" %}
-             {% assign title = slide.descripction %}
-        {%else %}
-             {% assign title = slide.url | replace:canonical_url, "" | replace:"/collection/" ,"" | replace:"/product/" ,""  | replace:"/brand/" ,""  | replace:"-" ," " | replace:"/" ," " %}
+        <!-- descripcion ---------------------------------------------------------------------------------------------->
+        {% if slide.description != "" %}
+            {% assign title = slide.description %}
+        {% elsif slide.itemUrl != "" %}
+            {% assign title = slide.itemUrl | replace:canonical_url, "" | replace:"/collection/" ,"" | replace:"/product/" ,""  | replace:"/brand/" ,""  | replace:"-" ," " | replace:"/" ," " %}
+        {% elsif slide.imageUrl.size > 0 %}
+            {% assign title = slide.imageUrl | slice: 45 , slide.imageUrl.size | replace: ".jpg","" | replace: ".png","" | replace: ".gif","" | replace: "_"," " | replace: "-", " " %}
+        {% elsif slide.imageMobileUrl.size > 0 %}
+            {% assign title = slide.imageMobileUrl | slice: 45 , slide.imageMobileUrl.size | replace: ".jpg","" | replace: ".png","" | replace: ".gif","" | replace: "_"," " | replace: "-", " " %}
         {% endif %}
         
-        <!-- imagen -->
+        <!-- imagen -------------------------------------------------------------------------------------------------->
         {% capture imgSource %}
             {% if slide.imageMobileUrl.size > 0  and slide.imageUrl.size > 0 %}
                 <!--tiene desktop y mobile -->
@@ -63,15 +68,14 @@ No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesit
             {% endif %}
         {% endcapture %}
         
-        <!-- agrega enlace -->
-        {%if slide.imageUrl.size > 0 %}
+        <!-- agrega enlace ------------------------------------------------------------------------------------------->
+        {%if slide.itemUrl != "" %}
             <a href="{{slide.imageUrl}}" title="{{title}}">{{imgSource}}</a>
         {% else %}
             {{imgSource}}
         {% endif %}
-        
     {% endfor %}
-</div>
+</section>
 ```
 
 #### Variantes
