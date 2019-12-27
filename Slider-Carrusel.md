@@ -15,8 +15,7 @@ No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesit
 
 ### Componente 
 ```django
-<!-- version 27 diciembre 2019 -->
-<div data-bs='slider'class="owl-carousel bs-owl-compact owl-theme" data-info='{{ slider.options }}'>
+<div data-bs='slider' data-info='{{ slider.options }}' class='owl-carousel bs-owl-compact owl-theme'>
     {% for slide in slider.slides %}
         <!-- descripcion -->
         {% if slide.descripction != "" %}
