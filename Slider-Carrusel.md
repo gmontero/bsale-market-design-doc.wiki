@@ -1,13 +1,17 @@
-En Bsale existe 2 formas de ímplementar los  Slider o Carruseles 
+ 
 
 ## Slider nuevo, sólo templates nuevos
 
 Junto con el lanzamiento de campañas se reestructuró el slider para permitir agregar imágenes mobile, descripciones y una gestión dinámica 
-Para esto se cambió el selector por `tag`, para que un slider aparezca en el home es necesario asignarle un **tag** 
+Para esto se cambió el selector por `tag`, para que un slider aparezca en el home es necesario asignarle un **tag**
 
-```js
-{{ "tag" | new_get_slider: "componente del slider" }}
-```
+### Nuevas funciones 
+1. Permite carga de imagen mobile y desktop por slide(diapositiva).
+2. Permite agregar descripción a la imagen para mejorar `SEO`.
+3. Implementación de **tag** para dinamizar la administración de los slider(carruseles). Ahora sólo necesitas definir el tag que usará el slider sin necesidad de editar el componente dentro del cual se cargará 
+
+### Limitantes
+No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesitas cargas slider(carruseles) diferentes para cada versión del sitio debes cargar dos componentes y ocultar mediante css según dimensión de la pantalla 
 
 ### Componente 
 ```django
@@ -71,7 +75,7 @@ Para esto se cambió el selector por `tag`, para que un slider aparezca en el ho
 </div>
 ```
 
-### Variantes
+#### Variantes
 
 | nueva variable               | descripción                    |
 | ---------------------------- | ------------------------------ |
@@ -83,7 +87,15 @@ Para esto se cambió el selector por `tag`, para que un slider aparezca en el ho
 | `{{ slide.description }}`    | descripción / título del slide |
 | `{{ slide.itemUrl }}`        | url de destino del slide       |
 
+### Implementación 
 
+```js
+{{ "tag" | new_get_slider: "componente del slider" }}
+```
+#### Ejemplo
+```js
+{{ "slider_inicio" | new_get_slider: "Inicio > Slider Principal" }}
+```
 
 
 
