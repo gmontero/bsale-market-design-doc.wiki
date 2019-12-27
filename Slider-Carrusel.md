@@ -13,6 +13,12 @@ Crea un carousel utilizando [owl.carousel](http://owlcarousel2.github.io/OwlCaro
 {{ 'Nombre del Carrusel' | get_slider: 'nombre del componente' }}
 ```
 
+| variable | descripción |
+| -------- | ----------- |
+| `{{slider.slides}}` | slides del el slider contiene imágenes, enlaces y descripciones de cada slide |
+| `{{slider.options}}`| `json` opciones del slider para inicializarlo mediante `js`| 
+
+
 ```django
 {% for slide in slides %}
    {{ slide.id }}
