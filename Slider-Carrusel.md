@@ -40,7 +40,7 @@ No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesit
                     <source media="(min-width: 241px)"  data-srcset="{{ slide.imageMobileUrl | image_url: 'M' }}">
                     <source media="(min-width: 101px)"  data-srcset="{{ slide.imageMobileUrl | image_url: 'S' }}">
                     <source media="(min-width: 0px)"    data-srcset="{{ slide.imageMobileUrl | image_url: 'T' }}">
-                    <img class="owl-lazy" title="{{title}}" alt="{{title}}" src="{{ slide.imageUrl | image_url: 'T' }}" data-src="{{ slide.imageUrl | image_url: 'L' }}">
+                    <img class="owl-lazy" title="{{title}}" alt="{{title}}" src="{% if forloop.first%}{{ slide.imageUrl | image_url: 'T' }}{%else%}data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII={%endif%}" data-src="{{ slide.imageUrl | image_url: 'L' }}">
                 {% elsif slide.imageMobileUrl.size > 0 %}
                 <!--tiene sólo mobile -->
                     <source media="(min-width: 1201px)" data-srcset="{{ slide.imageMobileUrl | image_url: 'O' }}">
@@ -49,7 +49,7 @@ No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesit
                     <source media="(min-width: 241px)"  data-srcset="{{ slide.imageMobileUrl | image_url: 'M' }}">
                     <source media="(min-width: 101px)"  data-srcset="{{ slide.imageMobileUrl | image_url: 'S' }}">
                     <source media="(min-width: 0px)"    data-srcset="{{ slide.imageMobileUrl | image_url: 'T' }}">
-                    <img class="owl-lazy" title="{{title}}" alt="{{title}}" src="{{ slide.imageMobileUrl | image_url: 'T' }}" data-src="{{ slide.imageMobileUrl | image_url: 'L' }}">
+                    <img class="owl-lazy" title="{{title}}" alt="{{title}}" src="{% if forloop.first%}{{ slide.imageMobileUrl | image_url: 'T' }}{%else%}data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII={%endif%}" data-src="{{ slide.imageMobileUrl | image_url: 'L' }}">
                 {% elsif slide.imageUrl.size > 0 %}
                 <!--tiene sólo desktop -->
                     <source media="(min-width: 1201px)" data-srcset="{{ slide.imageUrl | image_url: 'O' }}">
@@ -58,7 +58,7 @@ No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesit
                     <source media="(min-width: 241px)"  data-srcset="{{ slide.imageUrl | image_url: 'M' }}">
                     <source media="(min-width: 101px)"  data-srcset="{{ slide.imageUrl | image_url: 'S' }}">
                     <source media="(min-width: 0px)"    data-srcset="{{ slide.imageUrl | image_url: 'T' }}">
-                    <img class="owl-lazy" title="{{title}}" alt="{{title}}" src="{{ slide.imageUrl | image_url: 'T' }}" data-src="{{ slide.imageUrl | image_url: 'L' }}">
+                    <img class="owl-lazy" title="{{title}}" alt="{{title}}" src="{% if forloop.first%}{{ slide.imageUrl | image_url: 'T' }}{%else%}data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII={%endif%}" data-src="{{ slide.imageUrl | image_url: 'L' }}">
                 {% endif %}
             </picture>
         {% endcapture %}
@@ -79,15 +79,16 @@ No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesit
     .owl-carousel{
         display:block;
     }
-    .owl-carousel img{
+    .owl-carousel .item:first-child img{
+        display:block;
         width:100%;
         height:auto;
     }
-    .owl-carousel .item:first-child img{
-        display:block
-    }
     .owl-carousel .item:not(:first-child) img{
         display:none
+    }
+    .owl-carousel .item img[src*="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="]{
+        width:auto;
     }
 </style>
 ```
