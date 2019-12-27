@@ -1,13 +1,81 @@
 En Bsale existe 2 formas de ímplementar los  Slider o Carruseles 
 
-## Forma Automática 
+## Slider nuevo, sólo templates nuevos
+## Slider versión 2020
+Junto con el lanzamiento de campañas se reestructuró el slider para permitir agregar imágenes mobile, descripciones y una gestión dinámica 
+Para esto se cambió el selector por `tag`, para que un slider aparezca en el home es necesario asignarle un **tag** 
 
-```django
-{{ 'Nombre del Carrusel' | get_slider }}
+```js
+{{ "tag" | new_get_slider: "componente del slider" }}
 ```
-Crea un carousel utilizando [owl.carousel](http://owlcarousel2.github.io/OwlCarousel2/) 
 
-## Forma Manual 
+### Componente 
+```django
+<!-- version 27 diciembre 2019 -->
+<div data-bs='slider'class="owl-carousel bs-owl-compact owl-theme" data-info='{{ slider.options }}'>
+    {% for slide in slider.slides %}
+        <!-- descripcion -->
+        {% if slide.descripction != "" %}
+             {% assign title = slide.descripction %}
+        {%else %}
+             {% assign title = slide.url | replace:canonical_url, "" | replace:"/collection/" ,"" | replace:"/product/" ,""  | replace:"/brand/" ,""  | replace:"-" ," " | replace:"/" ," " %}
+        {% endif %}
+        
+        <!-- imagen -->
+        {% capture imgSource %}
+            {% if slide.imageMobileUrl.size > 0  and slide.imageUrl.size > 0 %}
+                <!--tiene desktop y mobile -->
+                <picture>
+                    <source media="(min-width: 1201px)" srcset="{{ slide.imageUrl | image_url: 'O' }}">
+                    <source media="(min-width: 801px)"  srcset="{{ slide.imageUrl | image_url: 'X' }}">
+                    <source media="(min-width: 768px)"  srcset="{{ slide.imageUrl | image_url: 'L' }}">
+                    <source media="(min-width: 401px)"  srcset="{{ slide.imageMobileUrl | image_url: 'L' }}">
+                    <source media="(min-width: 241px)"  srcset="{{ slide.imageMobileUrl | image_url: 'M' }}">
+                    <source media="(min-width: 101px)"  srcset="{{ slide.imageMobileUrl | image_url: 'S' }}">
+                    <source srcset="{{ slide.imageMobileUrl | image_url: 'T' }}">
+                    <img loading="lazy" title="{{title}}" alt="{{title}}" src="{{ slide.imageUrl | image_url: 'T' }}">
+                </picture>
+            {% elsif slide.imageMobileUrl.size > 0 %}
+                <!--tiene sólo mobile -->
+                <picture>
+                    <source media="(min-width: 1201px)" srcset="{{ slide.imageMobileUrl | image_url: 'O' }}">
+                    <source media="(min-width: 801px)"  srcset="{{ slide.imageMobileUrl | image_url: 'X' }}">
+                    <source media="(min-width: 401px)"  srcset="{{ slide.imageMobileUrl | image_url: 'L' }}">
+                    <source media="(min-width: 241px)"  srcset="{{ slide.imageMobileUrl | image_url: 'M' }}">
+                    <source media="(min-width: 101px)"  srcset="{{ slide.imageMobileUrl | image_url: 'S' }}">
+                    <source srcset="{{ slide.imageMobileUrl | image_url: 'T' }}">
+                    <img loading="lazy" title="{{title}}" alt="{{title}}" src="{{ slide.imageUrl | image_url: 'T' }}">
+                </picture>
+            {% elsif slide.imageUrl.size > 0 %}
+                <!--tiene sólo desktop -->
+                <picture>
+                    <source media="(min-width: 1201px)" srcset="{{ slide.imageUrl | image_url: 'O' }}">
+                    <source media="(min-width: 801px)"  srcset="{{ slide.imageUrl | image_url: 'X' }}">
+                    <source media="(min-width: 401px)"  srcset="{{ slide.imageUrl | image_url: 'L' }}">
+                    <source media="(min-width: 241px)"  srcset="{{ slide.imageUrl | image_url: 'M' }}">
+                    <source media="(min-width: 101px)"  srcset="{{ slide.imageUrl | image_url: 'S' }}">
+                    <source srcset="{{ slide.imageUrl | image_url: 'T' }}">
+                    <img loading="lazy" title="{{title}}" alt="{{title}}" src="{{ slide.imageUrl | image_url: 'T' }}">
+                </picture>
+            {% endif %}
+        {% endcapture %}
+        
+        <!-- agrega enlace -->
+        {%if slide.imageUrl.size > 0 %}
+            <a href="{{slide.imageUrl}}" title="{{title}}">{{imgSource}}</a>
+        {% else %}
+            {{imgSource}}
+        {% endif %}
+        
+    {% endfor %}
+</div>
+```
+
+### Variantes
+
+
+
+## Slider antiguo 
 
 ```django
 {{ 'Nombre del Carrusel' | get_slider: 'nombre del componente' }}
