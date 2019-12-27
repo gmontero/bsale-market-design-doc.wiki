@@ -22,12 +22,14 @@ Crea un carousel utilizando [owl.carousel](http://owlcarousel2.github.io/OwlCaro
 {% endfor %}
 ```
 
-| variables | descripción |
-| --------- | ----------- |
-| `{{ slide.id }}`  |    id del slide       |
-| `{{ slide.item_url }}`  |  url del contenido del slide  |
-| `{{ slide.url }}`  |     url de destino del slide      |
-| `{{ slide.is_video }}`  | `boolean`  Para saber si `{{ slide.item_url }}` es un video     |
+| viejas | nueva variable | descripción |
+| ------ | -------------- | ----------- |
+| `{{ slide.id }}`       | `{{ slide.id }}`             |   id del slide                 |
+| `{{ slide.item_url }}` | `{{ slide.imageUrl }}`       | url imagen desktop             |
+|                        | `{{ slide.imageMobileUrl }}` | url imagen mobile              |
+|                        | `{{ slide.description }}`    | descripción / título del slide |
+| `{{ slide.url }}`      | `{{ slide.itemUrl }}`        | url de destino del slide       |
+
 
 ### templates antiguos
 
