@@ -7,5 +7,4 @@ Información del carro
 
 | data-bs | función | data-info | función |
 | -----   | -----   | -----     | -----   |
-| `cart.items`| items totales del carro | Si | scsacsa 
-| `cart.total`| precio total del carro | No | sadsad
+| `header`| cabecera del sitio | Si | fija la cabecera al scrollear  
