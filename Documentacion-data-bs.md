@@ -19,6 +19,12 @@ Desde la versión `4.0.0` los elementos que gatillan eventos en los templates de
 | `cart.quantity.plus`|  suma unidad del producto | No |   |
 | `cart.item.finalPrice`|  Precio final del producto | No |   |
 | `cart.remove`|  Elimina producto del carro | No |   |
+| `cart.filled`|  Carro lleno | No |   |
+| `cart.subtotal`|  Subtotal del carro | No |   |
+| `cart.keepbuying`|  Seguir comprando | No |   |
+| `cart.checkout`|  Redirige al checkout | No |   |
+
+
 
 
 
