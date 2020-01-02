@@ -6,6 +6,6 @@ Desde la versión `4.0.0` los elementos que gatillan eventos en los templates de
 Información del carro
 
 | data-bs | función | data-info | función |
-| ----- | ----- | ----- | -----
+| -----   | -----   | -----     | -----   |
 | `cart.items`| items totales del carro | Si | scsacsa 
 | `cart.total`| precio total del carro | No | sadsad
