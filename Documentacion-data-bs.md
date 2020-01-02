@@ -5,6 +5,6 @@ Desde la versión `4.0.0` los elementos que gatillan eventos en los templates de
 ```
 Información del carro
 
-| data-bs | función | data-info | función |
+| data-bs | función | ```data-info``` | función |
 | -----   | -----   | -----     | -----   |
 | `header`| cabecera del sitio | Si | fija la cabecera al scrollear  
