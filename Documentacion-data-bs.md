@@ -37,16 +37,18 @@ Desde la versión `4.0.0` los elementos que gatillan eventos en los templates de
 | `product.quantity.plus`| Suma unidad del producto | No |  |
 | `product.quantity`| cantidad del producto para agregar al carro  | No |  |
 | `cart.add`| Agrega producto al carro  | No |  |
-
-| `product.order`|   | No |  |
-
+| `product.order`|   | No | corregir |
 | `product.attributes`|  Obtiene atributos del producto | Si | arreglo con atributos del producto |
 | `product.variant`|  Obtiene las variantes del producto | Si | id de la variante |
 | `product.completePrice`| Obtiene precio completo del producto | Si | descuento normal y progresivo en formato JSON |
 | `product.stock`|  Obtiene stock del producto | Si | String con stock del producto |
+| `product.discount`|  Obtiene descuento del producto | No | corregir |
+| `product.discount.value`|  Obtiene descuento del producto | No | corregir|
+| `zoom`| Realiza zoom a la imagen del producto  | No |  |
+| `chat.whatsapp`| Realiza zoom a la imagen del producto  | No |  corregir|
+| `chat.facebook`| Realiza zoom a la imagen del producto  | No |  corregir|
 
-| `product.discount`|  Obtiene descuento del producto | No |  |
-| `product.discount.value`|  Obtiene descuento del producto | No |  |
+
 
 
 
