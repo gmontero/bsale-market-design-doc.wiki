@@ -8,7 +8,7 @@ Desde la versión `4.0.0` los elementos que gatillan eventos en los templates de
 | `header`| Inicializa cabecera  | Si | Fija la cabecera al scrollear (sticky) |
 | `search`| Inicializa buscador  | Si | Oculta el buscador (hidden) |
 | `cart.items`| Obtiene cantidad de productos en el carro | No |  |
-| `cart.totalItems`| Cantidad de productos en el carro | Si | ??? |
+| `cart.totalItems`| Cantidad de productos en el carro | Si | productos |
 | `cart.empty`| Valida si el carro esta vacío | No |  |
 | `offer.alert`| Inicializa la alerta | Si | Configuración de la alerta formato JSON |
 | `cart.item`| Productos totales en el carro | Si | String id del producto |
