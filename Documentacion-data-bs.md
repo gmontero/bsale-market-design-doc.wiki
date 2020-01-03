@@ -7,22 +7,63 @@ Desde la versión `4.0.0` los elementos que gatillan eventos en los templates de
 | -----   | -----   | -----     | -----   |
 | `header`| Inicializa cabecera  | Si | fija la cabecera al scrollear |
 | `search`| Inicializa buscador  | Si | oculta el buscador |
-| `cart.items`| productos totales en el carro | No |  |
-| `cart.totalItems`| cantidad de productos en el carro | Si | productos en el carro |
-| `cart.empty`| verifica si el carro esta vacío | No |  |
+| `cart.items`| Productos totales en el carro | No |  |
+| `cart.totalItems`| Cantidad de productos en el carro | Si | productos en el carro |
+| `cart.empty`| Valida si el carro esta vacío | No |  |
 | `offer.alert`| Inicializa la alerta | Si | configuración de la alerta  |
-| `cart.item`| productos totales en el carro | Si |  id del producto |
-| `cart.item.discount`| porcentaje descuento producto | No |   |
-| `cart.item.oldPrice`|  precio sin descuento | No |   |
-| `cart.item.unitPrice`|  precio con descuento | No |   |
-| `cart.quantity.minus`|  resta unidad del producto  | No |   |
-| `cart.quantity.plus`|  suma unidad del producto | No |   |
-| `cart.item.finalPrice`|  Precio final del producto | No |   |
+| `cart.item`| Productos totales en el carro | Si |  id del producto |
+| `cart.item.discount`| Porcentaje descuento producto | No |   |
+| `cart.item.oldPrice`| Obtiene precio sin descuento del producto en el carro | No |   |
+| `cart.item.unitPrice`| Obtiene precio con descuento del producto en el carro| No |   |
+| `cart.quantity.minus`|  Resta unidad del producto en el carro  | No |   |
+| `cart.quantity.plus`|  Suma unidad del producto en el carro | No |   |
+| `cart.item.finalPrice`| Obtiene precio final del producto en el carro | No |   |
 | `cart.remove`|  Elimina producto del carro | No |   |
-| `cart.filled`|  Carro lleno | No |   |
-| `cart.subtotal`|  Subtotal del carro | No |   |
-| `cart.keepbuying`|  Seguir comprando | No |   |
+| `cart.filled`|  Valida si el carro esta lleno | No |   |
+| `cart.subtotal`|  Obtiene el Subtotal del carro | No |   |
+| `cart.keepbuying`| Seguir comprando | No |   |
 | `cart.checkout`|  Redirige al checkout | No |   |
+| `cart.checkout.check`|  valida que se acepten términos y condiciones| No |   |
+| `product`|  Obtiene datos del producto | Si | id producto |
+| `filter.range`|  filtro por rango de precio | No |  |
+| `collection.sort`|  Ordena productos en la colección | No |  |
+| `slider`|  Inicializa el slider | Si | Configuración del slider |
+| `modal`|  Inicializa el modal | Si | Configuración del modal |
+| `contact.phone`|  Obtiene numeros de teléfono de la tienda | Si | números de teléfono |
+| `video`|  Inicializa video descriptivo del producto | Si | enlace del vídeo (url) |
+| `product.detail`| Obtiene detalle del producto | No |  |
+| `product.sku`| Obtiene sku del producto | No |  |
+| `product.quantity.minus`| Resta unidad del producto  | No |  |
+| `product.quantity.plus`| Suma unidad del producto | No |  |
+| `product.quantity`| cantidad del producto para agregar al carro  | No |  |
+| `cart.add`| Agrega producto al carro  | No |  |
+
+| `product.order`|   | No |  |
+
+| `product.attributes`|  Obtiene atributos del producto | Si | arreglo con atributos del producto |
+| `product.variant`|  Obtiene las variantes del producto | Si | id de la variante |
+| `product.completePrice`| Obtiene precio completo del producto | Si | descuento normal y progresivo en formato JSON |
+| `product.stock`|  Obtiene stock del producto | Si | String con stock del producto |
+
+| `product.discount`|  Obtiene descuento del producto | No |  |
+| `product.discount.value`|  Obtiene descuento del producto | No |  |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
