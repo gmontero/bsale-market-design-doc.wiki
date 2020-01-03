@@ -8,7 +8,7 @@ Desde la versión `4.0.0` los elementos que gatillan eventos en los templates de
 | `header`| Inicializa cabecera  | Si | Fija la cabecera al scrollear (sticky) |
 | `search`| Inicializa buscador  | Si | Oculta el buscador (hidden) |
 | `cart.items`| Obtiene cantidad de productos en el carro | No |  |
-| `cart.totalItems`| Cantidad de productos en el carro | Si | productos |
+| `cart.totalItems`| Obtiene antidad de productos en el carro | Si | productos |
 | `cart.empty`| Valida si el carro esta vacío | No |  |
 | `offer.alert`| Inicializa la alerta | Si | Configuración de la alerta formato JSON |
 | `cart.item`| Productos totales en el carro | Si | String id del producto |
@@ -21,11 +21,11 @@ Desde la versión `4.0.0` los elementos que gatillan eventos en los templates de
 | `cart.remove`|  Elimina producto del carro | No |   |
 | `cart.filled`|  Valida si el carro esta lleno | No |   |
 | `cart.subtotal`|  Obtiene el Subtotal del carro | No |   |
-| `cart.keepbuying`| Seguir comprando | No |   |
+| `cart.keepbuying`| Sale del carro para continuar comprando | No |   |
 | `cart.checkout`|  Redirige al checkout | No |   |
-| `cart.checkout.check`|  valida que se acepten términos y condiciones| No |   |
+| `cart.checkout.check`|  Valida aceptación de términos y condiciones | No |   |
 | `product`|  Obtiene datos del producto | Si | String id producto |
-| `filter.range`|  filtro por rango de precio | No |  |
+| `filter.range`|  Filtra por rango de precio | No |  |
 | `collection.sort`|  Ordena productos en la colección | No |  |
 | `slider`|  Inicializa el slider | Si | Configuración del slider formato JSON |
 | `modal`|  Inicializa el modal | Si | Configuración del modal formato JSON|
