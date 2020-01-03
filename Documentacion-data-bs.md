@@ -5,13 +5,13 @@ Desde la versión `4.0.0` los elementos que gatillan eventos en los templates de
 ```
 | data-bs | función | data-info | función |
 | -----   | -----   | -----     | -----   |
-| `header`| Inicializa cabecera  | Si | ??? (sticky) |
-| `search`| Inicializa buscador  | Si | ??? (hidden) |
-| `cart.items`| Productos totales en el carro | No |  |
+| `header`| Inicializa cabecera  | Si | Fija la cabecera al scrollear (sticky) |
+| `search`| Inicializa buscador  | Si | Oculta el buscador (hidden) |
+| `cart.items`| Obtiene cantidad de productos en el carro | No |  |
 | `cart.totalItems`| Cantidad de productos en el carro | Si | ??? |
 | `cart.empty`| Valida si el carro esta vacío | No |  |
 | `offer.alert`| Inicializa la alerta | Si | Configuración de la alerta formato JSON |
-| `cart.item`| Productos totales en el carro | Si |  String id del producto |
+| `cart.item`| Productos totales en el carro | Si | String id del producto |
 | `cart.item.discount`| Porcentaje descuento producto | No |   |
 | `cart.item.oldPrice`| Obtiene precio sin descuento del producto en el carro | No |   |
 | `cart.item.unitPrice`| Obtiene precio con descuento del producto en el carro| No |   |
@@ -42,12 +42,12 @@ Desde la versión `4.0.0` los elementos que gatillan eventos en los templates de
 | `product.variant`|  Obtiene las variantes del producto | Si | String id de la variante |
 | `product.completePrice`| Obtiene precio completo del producto | Si | descuento normal y progresivo en formato JSON |
 | `product.stock`|  Obtiene stock del producto | Si | String con stock del producto |
-| `product.discount`|  Obtiene descuento del producto | No | corregir |
-| `product.discount.value`|  Obtiene descuento del producto | No | corregir |
+| `product.discount`|  Obtiene la forma del descuento | No | |
+| `product.discount.value`|  Obtiene el valor de descuento del producto | No | |
 | `zoom`| Realiza zoom a la imagen del producto  | No |  |
-| `chat.whatsapp`| Realiza zoom a la imagen del producto  | No |  corregir |
-| `chat.facebook`| Realiza zoom a la imagen del producto  | No |  corregir |
-| `product.stock.detail`|  Obtiene stock del producto por sucursal | Si | corregir |
+| `chat.whatsapp`| Obtiene red social  | No |   |
+| `chat.facebook`| Obtiene red social  | No |   |
+| `product.stock.detail`|  Obtiene stock del producto por sucursal | Si | stock formato JSON |
 
 
 
