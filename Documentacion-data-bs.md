@@ -5,13 +5,13 @@ Desde la versión `4.0.0` los elementos que gatillan eventos en los templates de
 ```
 | data-bs | función | data-info | función |
 | -----   | -----   | -----     | -----   |
-| `header`| Inicializa cabecera  | Si | fija la cabecera al scrollear |
-| `search`| Inicializa buscador  | Si | oculta el buscador |
+| `header`| Inicializa cabecera  | Si | ??? (sticky) |
+| `search`| Inicializa buscador  | Si | ??? (hidden) |
 | `cart.items`| Productos totales en el carro | No |  |
-| `cart.totalItems`| Cantidad de productos en el carro | Si | productos en el carro |
+| `cart.totalItems`| Cantidad de productos en el carro | Si | ??? |
 | `cart.empty`| Valida si el carro esta vacío | No |  |
-| `offer.alert`| Inicializa la alerta | Si | configuración de la alerta  |
-| `cart.item`| Productos totales en el carro | Si |  id del producto |
+| `offer.alert`| Inicializa la alerta | Si | Configuración de la alerta formato JSON |
+| `cart.item`| Productos totales en el carro | Si |  String id del producto |
 | `cart.item.discount`| Porcentaje descuento producto | No |   |
 | `cart.item.oldPrice`| Obtiene precio sin descuento del producto en el carro | No |   |
 | `cart.item.unitPrice`| Obtiene precio con descuento del producto en el carro| No |   |
@@ -24,13 +24,13 @@ Desde la versión `4.0.0` los elementos que gatillan eventos en los templates de
 | `cart.keepbuying`| Seguir comprando | No |   |
 | `cart.checkout`|  Redirige al checkout | No |   |
 | `cart.checkout.check`|  valida que se acepten términos y condiciones| No |   |
-| `product`|  Obtiene datos del producto | Si | id producto |
+| `product`|  Obtiene datos del producto | Si | String id producto |
 | `filter.range`|  filtro por rango de precio | No |  |
 | `collection.sort`|  Ordena productos en la colección | No |  |
-| `slider`|  Inicializa el slider | Si | Configuración del slider |
-| `modal`|  Inicializa el modal | Si | Configuración del modal |
-| `contact.phone`|  Obtiene numeros de teléfono de la tienda | Si | números de teléfono |
-| `video`|  Inicializa video descriptivo del producto | Si | enlace del vídeo (url) |
+| `slider`|  Inicializa el slider | Si | Configuración del slider formato JSON |
+| `modal`|  Inicializa el modal | Si | Configuración del modal formato JSON|
+| `contact.phone`|  Obtiene números de teléfono de la tienda | Si | String número de teléfono |
+| `video`|  Inicializa video descriptivo del producto | Si | String url del vídeo |
 | `product.detail`| Obtiene detalle del producto | No |  |
 | `product.sku`| Obtiene sku del producto | No |  |
 | `product.quantity.minus`| Resta unidad del producto  | No |  |
@@ -38,15 +38,17 @@ Desde la versión `4.0.0` los elementos que gatillan eventos en los templates de
 | `product.quantity`| cantidad del producto para agregar al carro  | No |  |
 | `cart.add`| Agrega producto al carro  | No |  |
 | `product.order`|   | No | corregir |
-| `product.attributes`|  Obtiene atributos del producto | Si | arreglo con atributos del producto |
-| `product.variant`|  Obtiene las variantes del producto | Si | id de la variante |
+| `product.attributes`|  Obtiene atributos del producto | Si | String con atributos del producto |
+| `product.variant`|  Obtiene las variantes del producto | Si | String id de la variante |
 | `product.completePrice`| Obtiene precio completo del producto | Si | descuento normal y progresivo en formato JSON |
 | `product.stock`|  Obtiene stock del producto | Si | String con stock del producto |
 | `product.discount`|  Obtiene descuento del producto | No | corregir |
-| `product.discount.value`|  Obtiene descuento del producto | No | corregir|
+| `product.discount.value`|  Obtiene descuento del producto | No | corregir |
 | `zoom`| Realiza zoom a la imagen del producto  | No |  |
-| `chat.whatsapp`| Realiza zoom a la imagen del producto  | No |  corregir|
-| `chat.facebook`| Realiza zoom a la imagen del producto  | No |  corregir|
+| `chat.whatsapp`| Realiza zoom a la imagen del producto  | No |  corregir |
+| `chat.facebook`| Realiza zoom a la imagen del producto  | No |  corregir |
+| `product.stock.detail`|  Obtiene stock del producto por sucursal | Si | corregir |
+
 
 
 
