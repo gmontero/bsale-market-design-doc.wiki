@@ -2,9 +2,9 @@
 | -------- | ----- |
 | `assign discount_format` | tipo de descuento |
 | `assign pixel_white` | imagen 1px base64 | 
-| `capture option_slider` | según [slick slider](https://kenwheeler.github.io/slick/#settings) | 
+| `capture option_slider` | según [slick slider](https://kenwheeler.github.io/slick/#settings) formato json | 
 | `assign slidesToShow` | cantidad de imagenes para mostrar en thumbnails |
-| `capture option_slider_thumbnail` | según [slick slider](https://kenwheeler.github.io/slick/#settings), es importante definir:<br> `"slidesToShow" : {{slidesToShow}}` para que funcione 
+| `capture option_slider_thumbnail` | según [slick slider](https://kenwheeler.github.io/slick/#settings), es importante definir:<br> `"slidesToShow" : {{slidesToShow}}` para que funcione, formato json
 
 ## Slider Básico
 
