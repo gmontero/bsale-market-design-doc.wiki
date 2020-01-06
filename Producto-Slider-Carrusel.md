@@ -1,3 +1,62 @@
+| variable | valor |
+| -------- | ----- |
+| `assign discount_format` | tipo de descuento |
+| `assign pixel_white` | imagen 1px base64 | 
+| `capture option_slider` | según [slick slider](https://kenwheeler.github.io/slick/#settings) | 
+| `assign slidesToShow` | cantidad de imagenes para mostrar en thumbnails |
+| `capture option_slider_thumbnail` | según [slick slider](https://kenwheeler.github.io/slick/#settings), es importante definir:<br> `"slidesToShow" : {{slidesToShow}}` para que funcione 
+
+## Slider Básico
+
+```django
+{% capture option_slider %}
+    "lazyLoad": "ondemand",
+    "arrows": true,
+    "nav":true,
+    "fade": true,
+    "pauseOnFocus": true
+{% endcapture %}
+
+<div id="bs-product-slider" data-bs="slider" data-info='{ {{option_slider | strip_newlines }} }'>
+...
+</div>
+```
+
+## Slider con thumbnails
+
+```django
+{% capture option_slider %}
+    "lazyLoad": "ondemand",
+    "asNavFor": "#bs-product-thumbnail",
+    "arrows": false,
+    "nav":true,
+    "fade": true,
+    "draggable": false,
+    "pauseOnFocus": true
+{% endcapture %}
+
+{% assign slidesToShow = 3 %}
+{% capture option_slider_thumbnail %}
+    "lazyLoad"      : "ondemand",
+    "asNavFor"      : "#bs-product-slider",
+    "centerMode"    : true,
+    "focusOnSelect" : true, 
+    "slidesToScroll": 1,
+    "nextArrow"     : "<div class=\"slick-next\"><i class=\"fas fa-arrow-circle-right\"></i></div>",
+    "prevArrow"     : "<div class=\"slick-prev\"><i class=\"fas fa-arrow-circle-left\"></i></div>",
+    "slidesToShow"  : {{slidesToShow}}
+{% endcapture %}
+
+<div id="bs-product-slider" data-bs="slider" data-info='{ {{option_slider | strip_newlines }} }'>
+...
+</div>
+
+<div id="#bs-product-thumbnail" data-bs="slider" data-info='{ {{option_slider_thumbnail | strip_newlines }} }'>
+...
+</div>
+```
+
+
 ## Componente vertical thumbnails
 ```django
 {% assign discount_format = "star left"%}
