@@ -8,7 +8,8 @@
 
 > 1. para qué una marca aparezca en la lista necesita que exista al menos un producto de dicha marca en el ecommerce 
 
-## Componente template nuevos
+# Componente 
+## template nuevos
 
 **Usa [Slick Slider ](https://kenwheeler.github.io/slick/#settings)**
 
@@ -85,7 +86,8 @@
 ```
 
 
-## Componente template antiguos
+## template antiguos
+usa owl carousel 2.3.4
 ```django
 <div class=" owl-carousel home-brand">
    {% for brand in brand_list%}
@@ -133,7 +135,7 @@ $(document).ready(function(){
 </script>
 ```
 
-## Método de llamado
+# Método de llamado
 
 Llamar con `get_brands` de esta forma
 
