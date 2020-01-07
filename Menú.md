@@ -7,9 +7,9 @@
 | `{{ item.ml_link }}` | enlace del elemento en el menú |
 | `{{item.ty_id}}` | tipo de enlace | 
 
-| tipo de enlace | |
+| tipo de enlace | descripción  |
 | ------- | ------- |
-| | |
+| 0 | |
 
 ```js
    {% for item in menu %}
