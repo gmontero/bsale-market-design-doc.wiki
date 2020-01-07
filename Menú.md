@@ -5,6 +5,11 @@
 |`{{ item.ml_id }}` | id del elemento en el menú |
 | `{{ item.ml_name }}` | nombre del elemento en el menú |
 | `{{ item.ml_link }}` | enlace del elemento en el menú |
+| `{{item.ty_id}}` | tipo de enlace | 
+
+| tipo de enlace | |
+| ------- | ------- |
+| | |
 
 ```js
    {% for item in menu %}
