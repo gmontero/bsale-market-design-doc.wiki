@@ -1,6 +1,7 @@
-> Slider por tipo
-> * [[ Producto | Producto Slider Carrusel ]]
-> * [[Marcas | Marcas Slider Carousel ]]
+> **Para slider de otro tipo ver:**
+> * [[ Página de Producto | Producto Slider Carrusel ]]
+> * [[ Marcas | Marcas Slider Carousel ]]
+> * [[ Productos | Colección Slider Carrusel ]]
 
 # Slider nuevo, sólo templates nuevos
 
