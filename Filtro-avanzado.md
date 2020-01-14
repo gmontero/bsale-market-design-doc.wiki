@@ -1,9 +1,22 @@
+### Requisitos
+* Es necesario que el template tenga cargado **bsale 4.3.0**, para saber la versión de bsale debes revisar la consola de tu navegador. 
+
+### Configuraciones
+| variable | significado | 
+| -------- | ----------- |
+| `deleteAttibutes` | entre comillas `"` debes escribir el nombre de los atributos que no quieres mostrar | 
+
+| data-bs | data-info | significado |
+| ------- | --------- | ----------- | 
+| ****collection.filter**** | ****auto**** | si data-info es `auto` cada vez que un usuario seleccione un atributo para filtrar se refrescará la página, si data no tiene valor, se necesario presionar el botón filtrar |
+
+## Componente "Coleccion - Buscador - Marca > filtros"
 ```django
 {% assign deleteAttibutes = "Atributo_borrado1,Atributo_borrado2" | split: ',' %}
 
-<aside class="col-lg-3">
-    <div class="bs-collection-filter">
-        <form id="bs-collection-filter-form">
+<div class="col-lg-3">
+    <aside class="bs-collection-filter">
+        <form data-bs="collection.filter" data-info="auto" >
             <div class="row  mb-3">
                 <h3 class="col-12 d-none d-lg-block">
                         Filtros
@@ -11,18 +24,19 @@
                 <div class="col-12 d-flex d-lg-block align-items-center justify-content-between">
                     <a  class="btn btn-secondary order-lg-2"
                         href="{{ paginate.link }}">
-                        <i class="fas fa-undo-alt"></i>
-                        <span class="d-none d-sm-inline">Limpiar</span>
+                        <i class="fas fa-undo-alt"></i><span class="d-none d-sm-inline">Limpiar</span>
                     </a>
-                    <a class="d-lg-none btn btn-link" 
-                       href="#filter-toggle" 
-                       data-toggle="collapse" role="button"
-                       title="Filtros">
-                        <h3 class="bs-filter-title">
+                    <button class="d-lg-none btn btn-link" 
+                            aria-controls="filter-toggle" 
+                            data-target="#filter-toggle" 
+                            data-toggle="collapse" 
+                            type="button" title="Filtros">
+                        <span class="bs-filter-title h3">
                             Filtros
                             <i class="fas fa-caret-down"></i>
-                        </h3>
-                    </a>
+                        </span>
+                    </button>
+                    
                     <button class="btn btn-primary" type="submit">
                         <i class="d-none d-lg-inline fas fa-filter"></i>
                         Filtrar
@@ -30,30 +44,30 @@
                 </div>
             </div>
             <div class="collapse d-lg-block" id="filter-toggle" >
-                    {% if collection.limitPrice.minPrice != collection.limitPrice.maxPrice %}
-                    <div>
-                        <div class="panel-heading my-1">
-                            <a class="btn btn-light d-flex justify-content-between align-items-center bs-filter-btn bs-rounded" 
-                                data-toggle="collapse" 
-                                href="#bs-collection-filter-price">
-                                Precio
-                                <i class="fas fa-angle-down"></i>
-                            </a>
-                        </div>
-                        <div id="bs-collection-filter-price" class="panel-collapse collapse my-1">
-                            <ul class="list-group">
-                                <li class="list-group-item border-0">
-                                    <div
-                                        data-bs="filter.range"
-                                        data-min="{{ collection.limitPrice.minPrice }}"
-                                        data-max="{{ collection.limitPrice.maxPrice }}"
-                                >
-                                    </div>
-                                </li>
-                            </ul>
-                        </div>
+                {% if collection.limitPrice.minPrice != collection.limitPrice.maxPrice %}
+                    <button
+                        class="btn btn-light d-flex justify-content-between align-items-center bs-filter-btn w-100 mb-1" 
+                        type="button"
+                        data-toggle="collapse" 
+                        data-target="#bs-collection-filter-price"
+                        aria-expanded="false" 
+                        aria-controls="bs-collection-filter-price">
+                        Precio
+                        <i class="fas fa-angle-down"></i>
+                    </button>
+                    <div id="bs-collection-filter-price" class="panel-collapse collapse my-1">
+                        <ul class="list-group">
+                            <li class="list-group-item border-0">
+                                <div
+                                    data-bs="filter.range"
+                                    data-min="{{ collection.limitPrice.minPrice }}"
+                                    data-max="{{ collection.limitPrice.maxPrice }}"
+                            >
+                                </div>
+                            </li>
+                        </ul>
                     </div>
-                    {% endif%}
+                {% endif%}
            
                 {% for attr in collection.attributes %}
                     {%assign flagAttr = false %}
@@ -70,46 +84,45 @@
                     <!---------------------------->
                     {% if flagAttr == false %}
                         {% if attr[1].values.size > 0 %}
-                            <div>
-                                <div class="panel-heading my-1">
-                                    <a
-                                        class="btn btn-light d-flex justify-content-between align-items-center bs-filter-btn bs-rounded" 
-                                        data-toggle="collapse" 
-                                        href="#{{ attr[1].code }}">
-                                        {{ attr[1].name }}<i class="fas fa-angle-down"></i>
-                                    </a>
-                                </div>
-                                <div id="{{ attr[1].code }}" class="panel-collapse collapse my-1">
-                                    <ul class="list-group">
-                                        {% assign data = attr[1].code %}
-                                        {% for item in attr[1].values %}
-                                            {% if item.size > 0 %}
-                                                <li class="list-group-item border-0">
-                                                    <div class="custom-control custom-checkbox">
-                                                        <input
-                                                            id="{{ attr[1].code | url_encode}}-{{ forloop.index }}"
-                                                            class="custom-control-input bs-collection-filter-input"
-                                                            type="checkbox"
-                                                            value="{{ item | url_encode }}"
-                                                            data-filter="{{ attr[1].code | url_encode }}[]">
-                                                        <label class="custom-control-label" for="{{ attr[1].code | url_encode }}-{{ forloop.index }}">
-                                                            {{ item }}
-                                                        </label>
-                                                    </div>
-                                                </li>
-                                            {% endif %}
-                                        {% endfor %}
-                                    </ul>
-                                </div>
-                            </div>
+                            <button
+                                class="btn btn-light d-flex justify-content-between align-items-center bs-filter-btn w-100 mb-1" 
+                                type="button"
+                                data-toggle="collapse" 
+                                data-target="#{{ attr[1].code }}"
+                                aria-expanded="false" 
+                                aria-controls="{{ attr[1].code }}">
+                               {{ attr[1].name }}<i class="fas fa-angle-down"></i>
+                            </button>
+                            <ul id="{{ attr[1].code }}" class="panel-collapse collapse list-group my-1">
+                                {% for item in attr[1].values %}
+                                    {% if item.size > 0 %}
+                                        <li class="list-group-item border-0">
+                                            <div class="custom-control custom-checkbox">
+                                                <input
+                                                    id="{{ attr[1].code | url_encode}}-{{ forloop.index }}"
+                                                    class="custom-control-input"
+                                                    type="checkbox"
+                                                    value="{{ item | url_encode }}"
+                                                    data-bs="collection.filter.attr"
+                                                    data-filter="{{ attr[1].code | url_encode }}[]" 
+                                                    disabled
+                                                    >
+                                                <label class="custom-control-label" for="{{ attr[1].code | url_encode }}-{{ forloop.index }}">
+                                                    {{ item }}
+                                                </label>
+                                            </div>
+                                        </li>
+                                    {% endif %}
+                                {% endfor %}
+                            </ul>
                         {% endif %}
                     {% endif %}
                     {%assign flagAttr = false %}
                 {%endfor%}
             </div>
         </form>
-    </div>
-</aside>
+    </aside>
+</div>
 ```
 
 ## Ocultar atributos en los filtros
