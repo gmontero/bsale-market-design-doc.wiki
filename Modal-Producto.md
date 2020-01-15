@@ -1,6 +1,11 @@
 # Models por defecto
 
+
 ## Modal Agregar al Carro
+
+Cada vez que se agregue un producto al carro se desplegará un modal (popup) con la información del producto agregado, este modal es configurable simplemente generando un componente con el data selector `data-bs="modal.add"` y agregandolo a la plantilla del producto. 
+
+**Si no creas el componente siempre se levantará el modal por defecto que tiene la siguiente estructura**. 
 
 ```django
 <aside class="modal" id="modalAdd" data-bs="modal.add" tabindex="-1" role="dialog" aria-hidden="true">
@@ -27,6 +32,12 @@
     </div>
 </aside>
 ```
+
+Las variables dentro de este componente son dinámicas, por lo que sólo llevan una llave `{`,`}` de esta forma 
+```
+{variable}
+```
+
 | variable | valor | 
 | -------- | ------ | 
 |`{product.image}`| imagen del producto, imagen por defecto. no funciona dentro de la colección | 
