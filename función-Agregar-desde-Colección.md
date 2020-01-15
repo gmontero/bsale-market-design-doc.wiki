@@ -49,9 +49,9 @@ Dentro de las estructura `{% for %}`, que dibuja los productos de la colección,
 
 ## Funcionamiento
 
-Al hacer click sobre el botón: 
-1. Si el producto no tiene más de 1 variante agrega la variante por defecto.
-2. Si el producto tiene variantes, se dibuja un selector con las variantes. 
+Al hacer click sobre el botón hay 2 posibles casos: 
+1. Si el producto no tiene más de 1 variante agrega la variante por defecto al carro.
+2. Si el producto tiene más variantes, se dibuja un selector con las variantes, el cliente debe seleccionar la variante y volver a dar click al boton agregar al carro. 
 
 Estado inicial 
 
