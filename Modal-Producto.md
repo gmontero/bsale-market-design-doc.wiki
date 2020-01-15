@@ -1,4 +1,5 @@
-Para poder usar estas funciones debes tener Bsale.js 4.3.0
+> **Para poder usar estas funciones debes tener Bsale.js 4.3.0**
+
 En esta página se listan los modals (popup) que se despliegan en las interacciones con el producto. 
 
 ### Estos modales se deben cargar en el componente del producto
