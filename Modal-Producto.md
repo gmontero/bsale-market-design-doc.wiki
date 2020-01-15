@@ -1,11 +1,10 @@
-# Models por defecto
-
+En esta página se listan los modals (popup) que se despliegan en las interacciones con el producto. 
 
 ## Modal Agregar al Carro
 
 Cada vez que se agregue un producto al carro se desplegará un modal (popup) con la información del producto agregado, este modal es configurable simplemente generando un componente con el data selector `data-bs="modal.add"` y agregandolo a la plantilla del producto. 
 
-**Si no creas el componente siempre se levantará el modal por defecto que tiene la siguiente estructura**. 
+_Si no creas el componente **Modal > agregar carro**, siempre se levantará el modal por defecto que tiene la siguiente estructura._
 
 ```django
 <aside class="modal" id="modalAdd" data-bs="modal.add" tabindex="-1" role="dialog" aria-hidden="true">
@@ -47,21 +46,27 @@ Las variables dentro de este componente son dinámicas, por lo que sólo llevan 
 
 
 ## Modal Encargar 
-```django
-<!-- 
-    IMPORTANTE
-    necesita un formulario encargar con los siguiente campos:
-    
-    1.- nombre_producto     (campo)
-    2.- sku_producto        (campo)
-    3.- enlace_producto     (campo)
-    4.- nombre              (campo)
-    5.- e-mail              (campo)
-    6.- mensaje             (area)
-    
-    NO SE PUEDEN CAMBIAR LOS NOMBRES, se pueden agregar otros campos pero necesita estos para funcionar 
--->
 
+En Bsale es posible encargar una variante sin stock, para ello:
+
+1. Se debe crear un formulario de nombre `Encargar`.
+2. Se deben agregar los siguientes campos
+
+| campo           | tipo  |
+| --------------- | ----- |
+| nombre_producto | campo |
+| sku_producto    | campo |
+| enlace_producto | campo |
+| nombre          | campo |
+| e-mail          | campo |
+| mensaje         | area  |
+
+3. Insertar el formulario dentro del modal con el selector `data-bs="modal.order"`
+``` css 
+{{ "encargar" | print_form: "Gracias por contactarnos", "Encargar", "", "false" }}
+``` 
+4. crear componente **Modal > encargar producto**
+```django
 <aside class="modal" id="modalOrder" data-bs="modal.order" tabindex="-1" role="dialog" aria-hidden="true">
     <div class="modal-dialog" role="document">
         <div class="modal-content">
