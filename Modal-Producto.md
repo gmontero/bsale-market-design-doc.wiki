@@ -27,6 +27,14 @@
     </div>
 </aside>
 ```
+| variable | valor | 
+| -------- | ------ | 
+|`{product.image}`| imagen del producto, imagen por defecto. no funciona dentro de la colección | 
+| `{product.name}` | nombre del producto (producto + variante)| 
+|`{product.sku}`| sku de la variante agregada | 
+|`{product.quantity}`| cantidad agregada | 
+
+
 ## Modal Encargar 
 ```django
 <!-- 
