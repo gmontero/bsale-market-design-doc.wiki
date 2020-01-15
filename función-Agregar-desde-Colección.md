@@ -1,7 +1,12 @@
 > **Necesitas tener cargado Bsale 4.3.0**
 
+| variables | significado |
+| --------- | ----------- |
+| `{% assign addToCart %}` | `true`  muestra boton de agregar el carro<br> `false` oculta botón de agregar al carro |
+| `{% assign stock %}` | stock del producto utiliza filtro `get_stock_product`|
+
 ```django
-{% assign agregarCarro = true %}
+{% assign addToCart = true %}
 {% for product in collection %}
     {% if product.classification != 1 %}
         {% assign stock = product.id | get_product_stock %}
