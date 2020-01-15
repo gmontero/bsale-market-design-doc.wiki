@@ -1,6 +1,13 @@
 En esta página se listan los modals (popup) que se despliegan en las interacciones con el producto. 
 
-## Modal Agregar al Carro
+### Estos modales se deben cargar en el componente del producto
+
+```css
+   {{ "Modal > agregar carro"    | get component }}
+   {{ "Modal > encargar producto"| get_component }}
+``` 
+
+## Modal Agregar al Carro, `Modal > agregar carro`
 
 Cada vez que se agregue un producto al carro se desplegará un modal (popup) con la información del producto agregado, este modal es configurable simplemente generando un componente con el data selector `data-bs="modal.add"` y agregandolo a la plantilla del producto. 
 
@@ -45,7 +52,7 @@ Las variables dentro de este componente son dinámicas, por lo que sólo llevan 
 |`{product.quantity}`| cantidad agregada | 
 
 
-## Modal Encargar 
+## Modal Encargar `Modal > encargar producto`
 
 En Bsale es posible encargar una variante sin stock, para ello:
 
