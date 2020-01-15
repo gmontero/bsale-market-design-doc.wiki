@@ -1,5 +1,17 @@
 > **Necesitas tener cargado Bsale 4.3.0**
 
+Para poder agregar productos desde una colección es necesario que el producto esté dentro de un componente de tipo colección.
+
+Dentro de las estructura `{% for %}`, que dibuja los productos de la colección, debes agregar un botón con el data selector `data-bs="cart.add.collection"`
+
+```django
+<button class="btn btn-primary"
+        data-bs="cart.add.collection">
+        Agregar al carro
+</button>
+```
+### Ejemplo de Componente 
+
 | variables | significado |
 | --------- | ----------- |
 | `{% assign addToCart %}` | `true`  muestra boton de agregar el carro<br> `false` oculta botón de agregar al carro |
@@ -32,3 +44,5 @@
 </div>
 {% endfor %}
 ```
+
+El botón no debe ir dentro de una etiqueta `<a>`. 
