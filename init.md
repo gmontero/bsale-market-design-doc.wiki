@@ -74,7 +74,7 @@ init es una estructura json a la que puede acceder entrando a la consola y digit
 ```django
 <script>
     window.INIT.cart = {
-        "detail" : {{ cart_d | json_encode }},
+        "detail" : {% if cart_d.size > 0%}{{ cart_d | json_encode }} {% else %}[]{% endif %},
         "items" : {{ 1 | plus: items | minus: 1 }} ,
         "total" : "{{ subtotal }}"
     }
