@@ -82,8 +82,8 @@ No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesit
     {% endfor %}
 </section>
 
-<style>/*para que aparezca primera diapo al cargar*/.owl-carousel{display:block;}.owl-carousel .item:first-child img{display:block;width:100%;height:auto;}.owl-carousel .item:not(:first-child) img{display:none}.owl-carousel:not(.owl-loaded) img.owl-lazy{filter: blur(10px)}.owl-carousel:not(.owl-loaded) .item:first-child{overflow:hidden;}</style>
-<script>function owlLazyIExplorer(){var pic = document.querySelectorAll(".owl-carousel picture");for(var i = 0; i < pic.length; i++){var p = pic[i];var source =  p.querySelector("source");var img = p.querySelector("img");img.src = source.dataset.srcset;img.classList.remove("owl-lazy");}}(function(){if(navigator.userAgent.indexOf("Trident") > -1){owlLazyIExplorer();}})()</script>
+<style>.owl-carousel{display:block;}.owl-carousel .item:first-child img{display:block;width:100%;height:auto;}.owl-carousel .item:not(:first-child) img{display:none}.owl-carousel:not(.owl-loaded) img.owl-lazy{filter: blur(10px)}.owl-carousel:not(.owl-loaded) .item:first-child{overflow:hidden;}</style>
+<script>(function(){if(navigator.userAgent.indexOf("Trident") > -1){var pic = document.querySelectorAll(".owl-carousel picture");for(var i = 0; i < pic.length; i++){var p = pic[i];var source = p.querySelector("source");var img = p.querySelector("img");img.src = source.dataset.srcset;img.classList.remove("owl-lazy");}}})()</script>
 ```
 
 ### Variantes
