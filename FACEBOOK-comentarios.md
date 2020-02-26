@@ -37,6 +37,6 @@ Para saber cual es el USER_ID de tu cuenta en facebook:
 2. Haz clic en _**Apps y sitios web**_ en el menú izquierdo.
 3. Pasa el mouse por una app o un juego, y haz clic en _****Ver y editar****_.
 4. Desplázate hacia abajo hasta Más información. Tu identificador de usuario aparecerá en el párrafo siguiente.
-   > Tu identificador de usuario es: ` TU_USER_ID  
+   > Tu identificador de usuario es: ` TU_USER_ID ` 
 
                `
