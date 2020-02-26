@@ -31,7 +31,7 @@ Puedes moderar los comentarios asignando administradores a los comentarios de tu
 ```
 
 Puedes agregar tantos tag como administradores tenga el sitio.
-Para saber cual es el USER_ID de tu cuenta en facebook:
+Para saber cual es el `USER_ID` de tu cuenta en facebook:
 
 1. Haz clic en  en la parte superior derecha de Facebook y selecciona _**Configuración**_.
 2. Haz clic en _**Apps y sitios web**_ en el menú izquierdo.
