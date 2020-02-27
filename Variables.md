@@ -1,5 +1,6 @@
-<sub><sup>[[Home]] > [[Liquid Bsale]] > Variables </sup></sub>
+### Información Básica 
 
+* [[Liquid Bsale]]
 * [[¿Cómo usar Variables? | Cómo usar Variables]]
 
 ### Variables según Tipo
