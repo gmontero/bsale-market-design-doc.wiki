@@ -1,13 +1,16 @@
 <sub><sup>[[Home]] > [[Liquid Bsale]] > Variables </sup></sub>
 
 
-
 * [Tipos de Variables](Variables#tipos-de-variables)
 * [Definir una nueva Variable](Variables#definir-una-nueva-variable)
 * [Capturar una nueva Variable](Variables#capturar-una-nueva-variable)
 * [Arreglos y Objetos](Variables#arreglos-y-objetos)
 * [Tipos de variables, arreglos y Objetos en Bsale](Variables#tipos-de-variables-arreglos-y-objetos-en-bsale)
 
+### Variables según Tipo
+* [[Variables de Colección]]
+* [[Variables de Productos]]
+* [[Variables Globales | Sitio]]
 
 
 ## Tipos de Variables
