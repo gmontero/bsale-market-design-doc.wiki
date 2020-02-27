@@ -4,10 +4,14 @@
 
 ### Variables según Tipo
 
-* [[Sitio, Variables Globales]]
-* [[Colección, Marcas y Búsqueda]]
-* [[Productos]]
+
+
+
+* [[Blog y Artículos]]
 * [[Carro]]
 * [[Checkout Compra exitosa]]
+* [[Colección, Marcas y Búsqueda]]
 * [[Lista de Marcas | Marcas Slider Carousel]]
-* [[Blog y Artículos]]
+* [[Productos]]
+* [[Sitio, Variables Globales]]
+
