@@ -1,1 +1,2 @@
-[[Variables de Colección | Variables]]
+
+[[Variables de Colección]]
