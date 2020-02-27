@@ -5,10 +5,10 @@ Según el contenido las url del ecommerce están estructuradas de la siguiente f
 | 1.| `https://misitio.cl` | home/inicio |
 | 2.| `https://misitio.cl/blog` | [[Blog]], muestra artículos de tipo blog |
 | 3.| `https://misitio.cl/article/nombre-articulo` | artículo |
-| 4.| `https://misitio.cl/collection/nombre-coleccion` | [Colección](Variables-de-Colección) |
-| 5.| `https://misitio.cl/brand/nombre-coleccion` | [Colección según Marca](Variables-de-Colección) |
-| 6.| `https://misitio.cl/search?search_text=` `valor-de-busqueda` | [Busqueda](Variables-de-Colección) |
-| 7.| `https://misitio.cl/product/nombre-producto` | [Productos](Variables-para-Productos) |
+| 4.| `https://misitio.cl/collection/nombre-coleccion` | [Colección](Colección,-Marcas-y-Búsqueda) |
+| 5.| `https://misitio.cl/brand/nombre-coleccion` | [Colección según Marca](Colección,-Marcas-y-Búsqueda) |
+| 6.| `https://misitio.cl/search?search_text=` `valor-de-busqueda` | [Búsqueda](Colección,-Marcas-y-Búsqueda) |
+| 7.| `https://misitio.cl/product/nombre-producto` | [Productos](Productos) |
 | 8.| `https://misitio.cl/cart/display/` | [[Carro]] |
 | 9.| `https://misitio.cl/form/nombre-formulario/` | [[Formularios]]  |
 | 10.| `https://misitio.cl/form/save/nombre-formulario/` | [Formulario enviado](Formularios) |
