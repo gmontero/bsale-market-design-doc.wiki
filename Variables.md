@@ -10,3 +10,4 @@
 * [[Carro]]
 * [[Checkout Compra exitosa]]
 * [[Lista de Marcas | Marcas Slider Carousel]]
+* [[Blog y Artículos]]
