@@ -5,6 +5,7 @@
 * [[Cabecera | Componente Cabecera]]
   * [[Buscador | Componente Buscador]]
   * [[Menú | Componente de Menú]]
+  * [[Cabecera Oferta]]
 * [[Body | Componente BODY]]
 * [[Head | Componente HEAD]]
   * [[Componentes SEO]]
