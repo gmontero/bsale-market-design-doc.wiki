@@ -8,9 +8,10 @@
 * [Tipos de variables, arreglos y Objetos en Bsale](Variables#tipos-de-variables-arreglos-y-objetos-en-bsale)
 
 ### Variables según Tipo
+* [[Sitio, Variables Globales]]
 * [[Colección, Marcas y Búsqueda]]
 * [[Productos]]
-* [[Variables Globales | Sitio]]
+
 
 
 ## Tipos de Variables
