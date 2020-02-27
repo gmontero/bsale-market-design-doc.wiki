@@ -9,10 +9,9 @@
 * [[Head | Componente HEAD]]
   * [[Componentes SEO]]
 * [[Carro]]
-
-* [[Copyright]]
 * [[Formulario | Formularios ]]
 * [[Load JSON | load json Bsale ]]
 
 * [[Paginación]]
 * [[Pie de página]]
+  * [[Copyright]]
