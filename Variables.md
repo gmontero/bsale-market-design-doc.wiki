@@ -11,6 +11,8 @@
 * [[Sitio, Variables Globales]]
 * [[Colección, Marcas y Búsqueda]]
 * [[Productos]]
+* [[Carro]]
+* [[Checkout Compra exitosa]]
 
 
 
