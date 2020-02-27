@@ -1,15 +1,18 @@
 <sub><sup>[[Home]] > Componentes </sup></sub>
 
 ## Componentes Básicos
-* [[Buscador]]
-* [[Cabecera | Cabecera]]
+
+* [[Cabecera | Componente Cabecera]]
+  * [[Buscador | Componente Buscador]]
+  * [[Menú | Componente de Menú]]
 * [[Body | Componente BODY]]
 * [[Head | Componente HEAD]]
-* [[Componente de Carro]]
-* [[Componentes SEO  | Componentes SEO ]]
+  * [[Componentes SEO]]
+* [[Carro]]
+
 * [[Copyright]]
 * [[Formulario | Formularios ]]
-* [[load json Bsale | Load JSON]]
-* [[Componente de Menú | Menú]]
+* [[Load JSON | load json Bsale ]]
+
 * [[Paginación]]
 * [[Pie de página]]
