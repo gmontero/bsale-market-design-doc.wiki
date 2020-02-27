@@ -44,6 +44,7 @@ Los Componentes que utilices en varias páginas y que son únicos llámalos sól
 * [[Componente de Menú]]
 * [[Componente de Colección]]
 * [[Componente de Carro]]
+* [[Copyright]]
 ## Componentes Básicos
 * [[Componentes SEO  | Componentes SEO ]]
 * [[Head | Componente HEAD]]
