@@ -1,25 +1,5 @@
 ## Tipos de Plantillas
-| tipo | 
-| ---- | 
-| Artículos|
-| Blog |
-| Buscador |
-| Carro |
-| Checkout Éxito |
-| Colección |
-| ~Creación de Cuenta~ `no editable*` |
-| ~Cuenta de Usuario~ `no editable*`|
-| Error checkout |
-| Formulario |
-| Formulario error |
-| Formulario ok |
-| Inicio|
-| ~Login~ `no editable*` |
-| Marca |
-| Página no encontrada |
-| Productos |
-| ~Recuperar Contraseña~ `no editable*` |
-> *Plantilla por defecto Bsale
+* [[ Tipo de Plantillas | Plantillas URL ecommerce Bsale ]]
 
 ## Estructura Básica
 La estructura básica de una plantilla debe utilizar los componentes [[head | componente head]], [[body| componente body]], [[Cabecera | componente cabecera]] y [[Pie de Página | Componente pie de página]].
@@ -39,4 +19,4 @@ La estructura básica de una plantilla debe utilizar los componentes [[head | co
 </html>
 ```
 Cada plantilla tiene una estructura única de [url](Url-ecommerce-Bsale) que permite identificar el tipo de contenido 
-> [URL plantillas](Url-ecommerce-Bsale)
+
