@@ -16,6 +16,11 @@
 * [[Pie de página]]
   * [[Copyright]]
 
+* **Slider Carousel**
+  * [[ Slider Carrusel ]]
+  * [[ Producto | Producto Slider Carrusel ]]
+  * [[ Marcas | Marcas Slider Carousel ]]
+
 ## Componentes Funcionales
 
 Son componentes los cuales cargan datos que posteriormente serán consumidos por javascript
