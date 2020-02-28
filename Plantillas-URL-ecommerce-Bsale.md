@@ -1,22 +1,24 @@
 Según el contenido las url del ecommerce están estructuradas de la siguiente forma:
 
-|    | URL*|Plantilla|
-| --- | ------ | ------- |
-| 1. | `https://misitio.cl` | **Inicio** |
-| 2. | `/blog` | [**Blog**](Blog-y-Artículos), muestra artículos de tipo blog |
-| 3. | `/article/nombre-articulo` | [**Artículo**](Blog-y-Artículos) |
-| 4. | `/collection/nombre-coleccion` | [**Colección**](Colección,-Marcas-y-Búsqueda) |
-| 5. | `/brand/nombre-coleccion` | [**Marca**](Colección,-Marcas-y-Búsqueda) |
-| 6. | `/search?search_text=` `valor-de-busqueda` | [**Búsqueda**](Colección,-Marcas-y-Búsqueda) |
-| 7. | `/product/nombre-producto` | [**Productos**](Productos) |
-| 8. | `/cart/display/` | [**Carro**](Carro) |
-| 9. | `/form/nombre-formulario/` | [**Formularios**](Formularios)  |
-| 10.| `/form/save/nombre-formulario/` | [**Formulario** enviado](Formularios) |
-| 11.| `/form/error/nombre-formulario/` | [**Formulario** error de envio](Formularios) |
-| 12.| `/sheet/nombre-pagina` | [Páginas tipo sheet](Variables-de-Paginas-Sheet) |
-| 13.| `/checkout` | página de pago `externo` |
-| 14.| `/checkout/success/[código validación {token}]`|[**Checkout Éxito**](Checkout-Éxito) |
-| 15.| `/login/`  | Login `externo`
+| URL*|Plantilla|
+| ------ | ------- |
+| `https://misitio.cl` | [**Inicio**](Inicio) |
+| `/article/nombre-articulo` | [**Artículo**](Blog-y-Artículos) |
+| `/blog` | [**Blog**](Blog-y-Artículos), muestra artículos de tipo blog |
+| `/collection/nombre-coleccion` | [**Colección**](Colección,-Marcas-y-Búsqueda) |
+| `/brand/nombre-coleccion` | [**Marca**](Colección,-Marcas-y-Búsqueda) |
+| `/search?search_text=` `valor-de-busqueda` | [**Búsqueda**](Colección,-Marcas-y-Búsqueda) |
+| `/cart/display/` | [**Carro**](Carro) |
+| `/checkout` | página de pago `externo` |
+| `/checkout/success/[código validación {token}]`|[**Checkout Éxito**](Checkout-Éxito) |
+| `/form/nombre-formulario/` | [**Formularios**](Formularios)  |
+| `/form/save/nombre-formulario/` | [**Formulario** enviado](Formularios) |
+| `/form/error/nombre-formulario/` | [**Formulario** error de envio](Formularios) |
+| `/login/`  | Login `externo` |
+| `/product/nombre-producto` | [**Productos**](Productos) |
+| `/sheet/nombre-pagina` | [Páginas tipo sheet](Variables-de-Paginas-Sheet) |
+
+
 > * Todos los sitios en `Bsale` son `https`
 > * Las plantillas **Externas** no son editables
 
