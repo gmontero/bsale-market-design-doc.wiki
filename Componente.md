@@ -13,7 +13,7 @@
 * [[Carro]]
 * [[Formulario | Formularios ]]
 * [[Paginación | Componente Paginación]]
-* [[Pie de página]]
+* [[Pie de página | Componente Pie de Página]]
   * [[Copyright]]
 * **Slider / Carousel**
   * [[ Slider Carrusel ]]
