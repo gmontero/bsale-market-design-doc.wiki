@@ -31,6 +31,7 @@
   * [[Facebook Pixel]]
   * [[Facebook messenger Whatsapp]]
   * [[Facebook comentarios]]
+* [[Compartir en redes sociales]]
 
 ## Componentes Funcionales
 
