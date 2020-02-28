@@ -11,7 +11,7 @@
 
 * [[Blog y Artículos]]
 * [[Carro]]
-* [[Checkout Compra exitosa]]
+* [[Checkout Éxito]]
 * [[Colección, Marcas y Búsqueda]]
 * [[Lista de Marcas | Marcas Slider Carousel]]
 * [[Productos]]
