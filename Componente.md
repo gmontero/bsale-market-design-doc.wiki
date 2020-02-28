@@ -20,7 +20,8 @@
   * [[ Producto | Producto Slider Carrusel ]]
   * [[ Marcas | Marcas Slider Carousel ]]
 * **Modals / PopUp**
-  * [[Modal Producto]]
+  * [[Modal Popup]]
+  * [[Modals de Producto | Modal Producto]]
 
 ## Componentes Funcionales
 
