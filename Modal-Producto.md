@@ -58,7 +58,7 @@ Las variables dentro de este componente son dinámicas, por lo que sólo llevan 
 
 En Bsale es posible encargar una variante sin stock, para ello:
 
-1. Se debe crear un formulario de nombre `Encargar`.
+1. Se debe crear un [[formulario| Formularios]] de nombre `Encargar`.
 2. Se deben agregar los siguientes campos
 
 | campo           | tipo  |
