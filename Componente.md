@@ -1,4 +1,5 @@
-<sub><sup>[[Home]] > Componentes </sup></sub>
+## Estructura
+* [[¿Cómo usar Componentes? | Cómo usar Componentes]]
 
 ## Componentes Básicos
 
@@ -11,8 +12,12 @@
   * [[Componentes SEO]]
 * [[Carro]]
 * [[Formulario | Formularios ]]
-* [[Load JSON | load json Bsale ]]
-
-* [[Paginación]]
+* [[Paginación | Componente Paginación]]
 * [[Pie de página]]
   * [[Copyright]]
+
+## Componentes Funcionales
+
+Son componentes los cuales cargan datos que posteriormente serán consumidos por javascript
+
+* [[Load JSON | load json Bsale ]]
