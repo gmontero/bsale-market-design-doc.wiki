@@ -27,6 +27,10 @@
     * [Modal Encargar Producto](Modal-Producto#modal-encargar-modal--encargar-producto)
 * **Producto**
   * [[Mensaje Stock]]
+* **Facebook**
+  * [[Facebook Pixel]]
+  * [[Facebook messenger Whatsapp]]
+  * [[Facebook comentarios]]
 
 ## Componentes Funcionales
 
