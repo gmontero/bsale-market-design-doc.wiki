@@ -2,3 +2,4 @@
 * [[ Variables ]]
 * [[ Componentes | Componente ]]
 * [[ Plantillas ]]
+* [[ Funciones ]]
