@@ -15,8 +15,10 @@ Según el contenido las url del ecommerce están estructuradas de la siguiente f
 | 11.| `/form/error/nombre-formulario/` | [**Formulario** error de envio](Formularios) |
 | 12.| `/sheet/nombre-pagina` | [Páginas tipo sheet](Variables-de-Paginas-Sheet) |
 | 13.| `/checkout` | página de pago `externo` |
-| 14.| `/checkout/success/[código validación {token}]`|[Checkout Éxito](Checkout-Éxito) |
-> Todos los sitios en `Bsale` son `https`
+| 14.| `/checkout/success/[código validación {token}]`|[**Checkout Éxito**](Checkout-Éxito) |
+| 15.| `/login/`  | Login `externo`
+> * Todos los sitios en `Bsale` son `https`
+> * Las plantillas **Externas** no son editables
 
 ### Variables de url
 
