@@ -1,7 +1,6 @@
-url: `/checkout/success/[código validación {token}]`
-
 Corresponde a la compra completada.
 
+Sobre el componente ver aquí [[Componente Checkout Éxito]]
 
 ## Checkout:
 Corresponde al detalle de la venta.
