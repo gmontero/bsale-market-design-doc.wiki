@@ -17,7 +17,7 @@ Para más información [[Plantillas]]
 
 `Tienda en Linea > Diseño > Componentes`
 
-Los componentes son estructuras `html` que construyen las diferentes partes de una [plantilla](wiki#1-plantillas). Por ejemplo la **Cabecera** o **Pie de Página** que deben ir en la mayoría de las plantillas.
+Los componentes son estructuras `html` que construyen las diferentes partes de una [[Plantilla|Plantillas]]. Por ejemplo la **Cabecera** o **Pie de Página** que deben ir en la mayoría de las plantillas.
 
 Para más información ver [[ Componente ]]
 
