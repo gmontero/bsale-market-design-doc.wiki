@@ -1,3 +1,5 @@
+Cada template de bsale se construye en base diferentes tipos de plantillas, cada una de estas representa una tipo de página dentro de tu sitio
+
 ## Tipos de Plantillas
 * [[ Tipo de Plantillas | Plantillas URL ecommerce Bsale ]]
 
@@ -18,5 +20,5 @@ La estructura básica de una plantilla debe utilizar los componentes [[head | co
    </body>
 </html>
 ```
-Cada plantilla tiene una estructura única de [url](Url-ecommerce-Bsale) que permite identificar el tipo de contenido 
+Cada plantilla tiene una estructura única de [url](Plantillas-URL-ecommerce-Bsale) que permite identificar el tipo de contenido 
 
