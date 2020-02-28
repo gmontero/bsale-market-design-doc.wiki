@@ -3,7 +3,7 @@ Según el contenido las url del ecommerce están estructuradas de la siguiente f
 |    | URL*|Plantilla|
 | --- | ------ | ------- |
 | 1. | `https://misitio.cl` | **Inicio** |
-| 2. | `https://misitio.cl/blog` | [**Blog **](Blog-y-Artículos), muestra artículos de tipo blog |
+| 2. | `https://misitio.cl/blog` | [**Blog**](Blog-y-Artículos), muestra artículos de tipo blog |
 | 3. | `https://misitio.cl/article/nombre-articulo` | [**Artículo**](Blog-y-Artículos) |
 | 4. | `https://misitio.cl/collection/nombre-coleccion` | [**Colección**](Colección,-Marcas-y-Búsqueda) |
 | 5. | `https://misitio.cl/brand/nombre-coleccion` | [**Marca**](Colección,-Marcas-y-Búsqueda) |
