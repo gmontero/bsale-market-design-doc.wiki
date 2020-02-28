@@ -2,8 +2,14 @@ El pie de página o footer es un componente de apoyo que se ubica en la parte in
 
 En la definición de `HTML 5` se agregó una etiqueta footer que le indica a los buscares que la información contenida dentro de footer es secundaria, es por ello que se recomienda usar dicha etiqueta para definir el **pie de página**  
 
-```
+```html
 <footer>
-   ...
+   ... 
 </footer>
+```
+
+Después de definir el componente puedes llamarlo así: 
+
+```django
+{{ "pie de página" | get_component}}
 ```
