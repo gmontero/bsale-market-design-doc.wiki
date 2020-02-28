@@ -7,6 +7,7 @@
   * [[Buscador | Componente Buscador]]
   * [[Menú | Componente de Menú]]
   * [[Cabecera Oferta]]
+* [[Checkout Compra exitosa]]
 * [[Body | Componente BODY]]
 * [[Head | Componente HEAD]]
   * [[Componentes SEO]]
