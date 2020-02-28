@@ -15,11 +15,12 @@
 * [[Paginación | Componente Paginación]]
 * [[Pie de página]]
   * [[Copyright]]
-
-* **Slider Carousel**
+* **Slider / Carousel**
   * [[ Slider Carrusel ]]
   * [[ Producto | Producto Slider Carrusel ]]
   * [[ Marcas | Marcas Slider Carousel ]]
+* **Modals / PopUp**
+  * [[Modal Producto]]
 
 ## Componentes Funcionales
 
