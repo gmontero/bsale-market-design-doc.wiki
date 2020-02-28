@@ -19,7 +19,9 @@ _**JSON Bsale**_ es una `variable global` que puede ser consultada desde cualqui
 
 Para acceder a los diferentes niveles de **JSON Bsale** sólo debes agregar un `.` y el nivel al que quieres ingresar, por ejemplo
 
+
 #### Consultar Producto 
+> Es necesario que esté parado en una página de producto para acceder a toda la información del producto, se hago esta misma consulta es una pagina que no tenga un producto la respuesta puede ser [vacía](#vacia)
 
 ```console
  Bsale.products
@@ -35,4 +37,14 @@ Para acceder a los diferentes niveles de **JSON Bsale** sólo debes agregar un `
 
 ```console
  Bsale.products[0].variants[0].stock
+```
+## Tipos de Respuestas
+#### Vacía
+* Si es un array 
+```console
+[]
+```
+* Variable inexistente 
+```console
+Uncaught TypeError:
 ```
