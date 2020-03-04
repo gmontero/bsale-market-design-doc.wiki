@@ -1,4 +1,5 @@
-url: `/cart/display/[nombre plantilla carro]`
+> Para [[Checkout Éxito]]
+
 
 ## Variantes generales 
 
