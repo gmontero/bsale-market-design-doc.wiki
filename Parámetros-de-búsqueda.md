@@ -7,9 +7,9 @@
 * [Ruta general](Parámetros-de-búsqueda#ruta-general)
 * [Atributos](Parámetros-de-búsqueda#filtros-por-atributos)
 * [Límites](Parámetros-de-búsqueda#limitar-resultados)
-* **Estructura**
 
-`tusitio.com/search?search_text=`[{termino de busqueda}](Parámetros-de-búsqueda#ruta-general)&[atributos](Parámetros-de-búsqueda#filtros-por-atributos)&[Limites](Parámetros-de-búsqueda#limitar-resultados)
+> **Estructura**<br>
+> tusitio.com/search?**search_text=**[{termino de búsqueda}](Parámetros-de-búsqueda#ruta-general)**&**[atributos](Parámetros-de-búsqueda#filtros-por-atributos)**&**[límites](Parámetros-de-búsqueda#limitar-resultados)
 
 # Contenido
 
