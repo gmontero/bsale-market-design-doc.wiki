@@ -1,4 +1,4 @@
-> Para [[Checkout Éxito]]
+> Para ver las variables de  [[Checkout Éxito, click aquí | Checkout Éxito]]
 
 
 ## Variantes generales 
