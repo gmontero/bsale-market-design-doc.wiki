@@ -1,3 +1,10 @@
+## Índice
+ 
+* [Ruta General](Parámetros-de-búsqueda#ruta-general)
+* [Limitar Resultados](Parámetros-de-búsqueda#limitar-resultados)
+
+## Contenido
+
 ### Ruta General 
 
 ```js
