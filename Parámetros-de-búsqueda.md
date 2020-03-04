@@ -1,8 +1,11 @@
 # Índice
- 
-* [Ruta General](Parámetros-de-búsqueda#ruta-general)
-* [Limitar Resultados](Parámetros-de-búsqueda#limitar-resultados)
-* [Filtros por Atributos](Parámetros-de-búsqueda#filtros-por-atributos)
+
+* [Ruta general](Parámetros-de-búsqueda#ruta-general)
+* [Atributos](Parámetros-de-búsqueda#filtros-por-atributos)
+* [Límites](Parámetros-de-búsqueda#limitar-resultados)
+* **Estructura**
+
+`tusitio.com/search?search_text=`[{termino de busqueda}](Parámetros-de-búsqueda#ruta-general)&[atributos](Parámetros-de-búsqueda#filtros-por-atributos)&[Limites](Parámetros-de-búsqueda#limitar-resultados)
 
 # Contenido
 
@@ -15,16 +18,6 @@ tusitio.com/search?search_text={termino de busqueda}
 * **Ejemplo**: Buscar productos de nombre _**"camisa"**_
 ```js
 tusitio.com/search?search_text=camisa
-```
-
-## Limitar Resultados
-
-```js
-&limit={number}
-```
-* **Ejemplo**: Buscar productos de nombre _**"camisa"**_ y mostrar sólo los 5 primeros
-```js
-tusitio.com/search?search_text=camisa&limit=5
 ```
 
 ## Filtros por Atributos 
@@ -49,4 +42,16 @@ Filtrar producto que contengan _**A**_ en su nombre, de color _**Azul**_ y _**Bl
 
 ```js
 /search?search_text=a&attr_color[]=Azul&attr_color[]=Blanco&attr_memoriaram[]=20
+```
+
+## Limitar Resultados
+
+Es el último filtro que debes poner en la _url_
+
+```js
+&limit={number}
+```
+* **Ejemplo**: Buscar productos de nombre _**"camisa"**_ y mostrar sólo los 5 primeros
+```js
+tusitio.com/search?search_text=camisa&limit=5
 ```
