@@ -1,3 +1,7 @@
+**Ver también** 
+* [[Componente Buscador]]
+* [[Variables de Búsqueda | Colección, Marcas y Búsqueda]]
+
 # Índice
 
 * [Ruta general](Parámetros-de-búsqueda#ruta-general)
