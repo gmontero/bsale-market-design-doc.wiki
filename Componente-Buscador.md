@@ -15,6 +15,6 @@
 ## Ruta de Búsqueda
 
 ```js
-https://tupagina.com/search?search_text={termino_de_busqueda}
+tupagina.com/search?search_text={termino_de_busqueda}
 ```
 * Para más información revisar [[Parámetros de búsqueda]]
