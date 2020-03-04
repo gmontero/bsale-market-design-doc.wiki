@@ -1,4 +1,6 @@
->Las variables de colección las puedes usar en 4 tipos de páginas [[Colección | Plantilla Colección]], [[Marca | Plantilla Marca]], [[Búsqueda | Plantilla Búsqueda ]] e [[Inicio | Plantilla Inicio]]
+>Las variables de colección las puedes usar en 4 tipos de páginas _**Colección**_, _**Marca**_, _**Búsqueda**_ e [[Inicio | Plantilla Inicio]]
+
+> Para más detalles de Búsqueda revisar _[[Parámetros de búsqueda]]_
 
 Se utiliza:
 ```css
