@@ -119,23 +119,23 @@ Si por el contrario necesitas información más detalla del stock como las tiend
 
 ```css
 {% for var in variant %}
-   {% for st in var.stock %}
-      {{st.officeId}}
-      {{st.office}}
-      {{st.quantity}}
-      {{st.quantityReserved}}
-      {{st.quantityAvailable}}
+   {% for stock in var.stock %}
+      {{stock.officeId}}
+      {{stock.office}}
+      {{stock.quantity}}
+      {{stock.quantityReserved}}
+      {{stock.quantityAvailable}}
    {% endfor %}
 {% endfor %}
 
 ```
 | Código | Descripción |
 | --------------------- | ------------------- |
-| `{{st.officeId}}` | ID de la Sucursal |
-| `{{st.office}}` | Nombre de la Sucursal |
-| `{{st.quantity}}` | Stock en la Sucursal |
-| `{{st.quantityReserved}}` | Stock reservados, en carros pero no comprados |
-| `{{st.quantityAvailable}}` | Stock habiliados |
+| `{{stock.officeId}}` | ID de la Sucursal |
+| `{{stock.office}}` | Nombre de la Sucursal |
+| `{{stock.quantity}}` | Stock en la Sucursal |
+| `{{stock.quantityReserved}}` | Stock reservados, en carros pero no comprados |
+| `{{stock.quantityAvailable}}` | Stock habiliados |
 
 ver [[Definir Mensaje de Stock | Mensaje Stock]]
 
