@@ -66,7 +66,7 @@ Banners es un componente basado en el administrador de slider pero que no emplea
                 {% assign fullImage = slide.imageUrl | image_url: 'M'  %}
                 col-6 col-{{breakpoint}}-3
         {% endcase %}
-            {%if margenes %} p-3 {%else%} p-0 {%endif%}bs-banner-single" href="{{slide.url}}" title="{{title}}">
+            {%if margenes %} p-3 {%else%} p-0 {%endif%}bs-banner-single" href="{{slide.itemUrl}}" title="{{title}}">
             
                 
                 <div class="bs-banner-content">
