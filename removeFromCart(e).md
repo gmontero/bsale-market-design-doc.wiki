@@ -1,6 +1,6 @@
 ### Descripción
 
-Esta función se ejecuta a cuando se hace click en el botón eliminar en la vista del carro. En primer lugar obtiene el id del item y se deshabilita el botón de eliminar. Además se deshabilitan todos lo elementos de tipo botón de la vista, evitando así alguna interacción del usuario Mientras se genera el proceso de la eliminación del producto del carro de compras. Una vez se elimina el items del carro, de recarga la vista y se vuelven a activar los botones.  
+Esta función se ejecuta a cuando se hace click en el botón eliminar en la vista del carro. En primer lugar obtiene el id del item y se deshabilita el botón de eliminar. Además se deshabilitan todos lo elementos de tipo botón e input de la vista, evitando así alguna interacción del usuario Mientras se genera el proceso de la eliminación del producto del carro de compras. Una vez se elimina el items del carro, de recarga la vista y se vuelven a activar los botones.  
 
 ```js
 async function removeFromCart(e) {
