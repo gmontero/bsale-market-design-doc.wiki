@@ -8,6 +8,7 @@
 * [[removeFromCart(e)]]
 * [[continueToCheckout()]]
 * [[disabledOption(boolean)]]
+* [[offices()]]
 
 ### Archivo: collection.js
 
