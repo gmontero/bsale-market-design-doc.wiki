@@ -30,8 +30,6 @@
 * [[definePrice(variant)]]
 * [[updateQuantity(e)]]
 * [[defineStock(newSelectVariant)]]
-  * [[StockMsg(obj, stock)]]
-  * [[sucursalStock(stock)]]
 * [[addToCart(e)]]
 * [[alertAttr()]]
 * [[orderForm()]]
