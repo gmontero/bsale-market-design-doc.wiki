@@ -1,7 +1,6 @@
 ### Descripción
 
-Esta función actualiza la cantidad de items y el monto total de los productos agregados al carro  
-Muestra la información en los elementos correspondientes al carro en el header del sitio.
+Esta función actualiza la cantidad de items y el monto total de los productos agregados al carro, itera sobre cada items y muestra la información en los elementos correspondientes al carro en el header del sitio.
 ```js
 export function updateHeader(){
     let cartItems = document.querySelectorAll("[data-bs='cart.items']");
