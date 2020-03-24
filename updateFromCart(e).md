@@ -1,6 +1,6 @@
 ### Descripción
-Esta función actualiza las cantidad de items que se van agregando o quitando del carro de compras.
-recibe por parametro un evento de tipo click. 
+Esta función actualiza la cantidad de items que se van agregando o quitando del carro de compras.
+recibe por parámetro un evento de tipo click. 
 valida el botón que fue clickeado para quitar o sumar productos al carro y llamar a la función que actualiza la vista.
 
 ```js
