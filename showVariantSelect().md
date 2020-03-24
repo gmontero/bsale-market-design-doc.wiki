@@ -4,7 +4,7 @@ Esta función muestra en la vista el selector de variantes.
 Si el producto tiene al menos un atributo y mas de una variante se ejecuta esta función,
 recorre las variantes del producto, y despues evalúa si el selector de variantes es un Input y va dibujando en la vista un selector por cada una de las variantes del producto. 
 
-variantSelectParent se evalua para dar soporte a estructura antigua de templates. y Lo que hace es mostrar el selector de variantes.
+variantSelectParent se evalua para dar soporte a estructura antigua de templates. Lo que hace es mostrar el selector de variantes.
 
 ```js
 function showVariantSelect() {
