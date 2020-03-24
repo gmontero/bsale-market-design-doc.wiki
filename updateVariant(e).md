@@ -1,6 +1,7 @@
 ### Descripción
 
-Esta función se ejecuta para actualizar la variante, en primer lugar se obtiene la variante del producto, y almacena el precio y el stock. Además evalua si el producto tiene atributos y si tiene mas de una variante para mostrar el selector. Luego se recorren las variantes para obtener el sku y mostrarlo en la vista.  Finalmente se llama una serie de funciones que van mostrando diferentes elementos en la vista de producto.
+Esta función se ejecuta para actualizar la variante, en primer lugar se obtiene la variante del producto, y almacena el precio y el stock. Además evalua si el producto tiene atributos y si tiene mas de una variante para mostrar el selector. Luego se recorren las variantes para obtener el sku y mostrarlo en la vista.  Finalmente se llama una serie de funciones que van mostrando diferentes elementos en la vista de producto. Redefine la variante y la retorna.
+
 
 ```js
 function updateVariant(e) {
