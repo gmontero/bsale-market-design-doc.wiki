@@ -13,11 +13,10 @@ function defineStock(newSelectVariant) {
     let dataConfig = stockHTML.length ? stockHTML[0].dataset.info ? stockHTML[0].dataset.info  : d : d;
     dataConfig = JSON.parse(dataConfig);
     stock = fullStock(newSelectVariant);
-
+    
+    /*Muestra mensaje correspondiente al stock de la variante*/
     function StockMsg(obj, stock) {
-
       let position = Object.keys(obj).filter(x => x >= stock)[0];
-
       if (obj.showUnits) {
         if (position <= 0) {
           return obj[position]
