@@ -49,7 +49,7 @@ function defineStock(newSelectVariant) {
       }//else
     }// end StockMsg
 
-
+    /* Le inyecta una tabla html en el modal stock con la información del stock por sucursal de la variante. */
     function sucursalStock(stock) {
       const selector = document.querySelector('[data-bs="product.stock.detail"]');
       if (selector !== null) {
