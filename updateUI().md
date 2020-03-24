@@ -1,6 +1,6 @@
 ### Descripción
 
-Actualiza subtotal y cantidad de items que se ecuentran en el carro de compras.
+Actualiza subtotal y cantidad de items que se encuentran en el carro de compras.
 
 ```js
 function updateUI() {
