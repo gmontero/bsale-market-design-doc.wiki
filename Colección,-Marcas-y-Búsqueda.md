@@ -88,7 +88,8 @@ Se utiliza:
 |`{{product.brand.LogoImg}}`| link marca del producto |
 |`{{product.brand.link}}`| url de la marca del producto `/brand/[nombre marca]` |
 |**Stock**||
-|`{{product.totalStock}}`| **new**| devuelve el stock total del producto |
+|`{{product.totalStock}}`| **new** devuelve el stock total del producto |
+
 
 
 ## Stock de un producto
