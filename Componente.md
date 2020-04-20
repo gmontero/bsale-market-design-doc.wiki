@@ -38,3 +38,4 @@
 Son componentes los cuales cargan datos que posteriormente serán consumidos por javascript
 
 * [[Load JSON | load json Bsale ]]
+* [[Checkout Analytics]]
