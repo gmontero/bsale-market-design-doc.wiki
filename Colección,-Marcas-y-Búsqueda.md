@@ -52,7 +52,6 @@ Se utiliza:
   {{product.finalPrice}}
   {{product.fpWithoutDiscount}}
   {{product.taxPrice}}
-  {{product.hasDecimal}}
   {{product.brand}}
   {{product.totalStock}}
   {{product.allowNegativeStock}}
@@ -67,21 +66,21 @@ Se utiliza:
 |`{{product.title}}`| Nombre del producto |
 |`{{product.link}}`| `url` de la página del producto `/product/[nombre producto]`
 |`{{product.notice}}`| texto destacado producto |
-|~`{{product.variantPrice}}`~|`DESCONTINUADA` |
 |`{{product.defaultImage}}`| Imagen por defecto del producto |
 |`{{product.priceList}}`| ID de la lista de precio del producto | 
 |`{{product.videoUrl}}`| `url` del video del producto
 |`{{product.description}}`| Descripción del producto | 
 |`{{product.descriptions}}`| `objeto` otras descripciones del producto |
 |`{{product.variantId}}`| ID de la __variante por defecto__ del producto|
+|~`{{product.variantPrice}}`~|`DESCONTINUADA` precio de la variante por defecto |
 |**Precio y Descuentos**  || 
 |`{{product.discountRate}}`| Descuento del producto |
-|~{{product.discountName}}~| Nombre del descuento del producto `DESCONTINUADA`
 |`{{product.discountCant}}`| Productos desde los cuales se aplica el descuento |
 |`{{product.finalPrice}}`| Precio del producto con descuento |
 |`{{product.fpWithoutDiscount}}`| precio final sin descuento | 
 |`{{product.taxPrice}}`| **new** Impuestos aplicados al precio | 
-|`{{product.hasDecimal}}`| `boolean` decimales del producto |
+|~`{{product.hasDecimal}}`~| `DESCONTINUADA` indica si el producto permite venta en decimales |
+|~{{product.discountName}}~| `DESCONTINUADA` Nombre del descuento del producto |
 |**Marca**||
 |`{{product.brand.id}}`| ID de la Marca del producto |
 |`{{product.brand.name}}`| Nombre de la Marca del Producto | 
