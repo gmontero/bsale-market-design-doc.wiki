@@ -36,27 +36,7 @@ Se utiliza:
 
 ``` css
 {% for product in collection.products %}
-     {{product.id}}
-     {{product.productId}}
-     {{product.title}}
-     {{product.link}}
-     {{product.notice}}
-     {{product.variantPrice}}
-     {{product.defaultImage}}
-     {{product.priceList}}
-     {{product.videoUrl}}
-     {{product.description}}
-     {{product.variantId}}
-     {{product.discountRate}}
-     {{product.discountName}}
-     {{product.discountCant}}
-     {{product.finalPrice}}
-     {{product.hasDecimal}}
-     {{product.brand.id}}
-     {{product.brand.name}}
-     {{product.brand.LogoImg}}
-     {{product.brand.link}}
-     {{product.descriptions}}
+     
 {% endfor%}
 ```
 
@@ -89,6 +69,8 @@ Se utiliza:
 |`{{product.brand.link}}`| url de la marca del producto `/brand/[nombre marca]` |
 |**Stock**||
 |`{{product.totalStock}}`| **new** devuelve el stock total del producto |
+|`{{product.allowNegativeStock}}`| `0` no permite venta no stock negativo<br> `1` permite venta no stock negativo |
+|`{{product.stockControl}}`| `0` no controla stock <br> `1` controla stock |
 
 
 
