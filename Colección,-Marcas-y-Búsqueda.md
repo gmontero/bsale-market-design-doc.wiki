@@ -36,7 +36,27 @@ Se utiliza:
 
 ``` css
 {% for product in collection.products %}
-     
+  {{product.id}}
+  {{product.productId}}
+  {{product.title}}
+  {{product.link}}
+  {{product.notice}}
+  {{product.defaultImage}}
+  {{product.priceList}}
+  {{product.videoUrl}}
+  {{product.description}}
+  {{product.descriptions}}
+  {{product.variantId}}
+  {{product.discountRate}}
+  {{product.discountCant}}
+  {{product.finalPrice}}
+  {{product.fpWithoutDiscount}}
+  {{product.taxPrice}}
+  {{product.hasDecimal}}
+  {{product.brand}}
+  {{product.totalStock}}
+  {{product.allowNegativeStock}}
+  {{product.stockControl}}    
 {% endfor%}
 ```
 
