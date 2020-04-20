@@ -67,33 +67,50 @@ Se utiliza:
 |`{{product.title}}`| Nombre del producto |
 |`{{product.link}}`| `url` de la página del producto `/product/[nombre producto]`
 |`{{product.notice}}`| texto destacado producto |
-|`{{product.variantPrice}}`| |
+|~`{{product.variantPrice}}`~|`DESCONTINUADA` |
 |`{{product.defaultImage}}`| Imagen por defecto del producto |
-|`{{product.priceList}}`| Lista de precio del producto | 
+|`{{product.priceList}}`| ID de la lista de precio del producto | 
 |`{{product.videoUrl}}`| `url` del video del producto
 |`{{product.description}}`| Descripción del producto | 
+|`{{product.descriptions}}`| `objeto` otras descripciones del producto |
 |`{{product.variantId}}`| ID de la __variante por defecto__ del producto|
+|**Precio y Descuentos**  || 
 |`{{product.discountRate}}`| Descuento del producto |
 |~{{product.discountName}}~| Nombre del descuento del producto `DESCONTINUADA`
 |`{{product.discountCant}}`| Productos desde los cuales se aplica el descuento |
 |`{{product.finalPrice}}`| Precio del producto con descuento |
+|`{{product.fpWithoutDiscount}}`| precio final sin descuento | 
+|`{{product.taxPrice}}`| **new** Impuestos aplicados al precio | 
 |`{{product.hasDecimal}}`| `boolean` decimales del producto |
+|**Marca**||
 |`{{product.brand.id}}`| ID de la Marca del producto |
 |`{{product.brand.name}}`| Nombre de la Marca del Producto | 
 |`{{product.brand.LogoImg}}`| link marca del producto |
 |`{{product.brand.link}}`| url de la marca del producto `/brand/[nombre marca]` |
-|`{{product.descriptions}}`| `objeto` otras descripciones del producto |
+|**Stock**||
+|`{{product.totalStock}}`| **new**| devuelve el stock total del producto |
+
 
 ## Stock de un producto
 
-Para obtener el stock del producto debes definir una nueva variable dentro del arreglo {%for%}
+### Forma Nueva
 
 ```js
 {% for product in collection %}
-   {% assign product_stock = product.id | get_product_stock %} // define la variable producto_stock
-   {{ product_stock }} // llama a la variable
+   {{product.totalStock}}
 {% endfor %}
 ```
+
+> ### Forma antigua `DESCONTINUADA`
+>
+> Para obtener el stock del producto debes ~definir una nueva variable dentro del arreglo `{%for%}`~
+>
+> ```js
+> {% for product in collection %}
+>   {% assign product_stock = product.id | get_product_stock %} // define la variable producto_stock
+>   {{ product_stock }} // llama a la variable
+> {% endfor %}
+> ```
 
 ## Otras descripciones del producto
 ```
