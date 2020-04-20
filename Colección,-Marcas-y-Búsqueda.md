@@ -42,6 +42,7 @@ Se utiliza:
   {{product.link}}
   {{product.notice}}
   {{product.defaultImage}}
+  {{product.images}}
   {{product.priceList}}
   {{product.videoUrl}}
   {{product.description}}
@@ -67,6 +68,8 @@ Se utiliza:
 |`{{product.link}}`| `url` de la página del producto `/product/[nombre producto]`
 |`{{product.notice}}`| texto destacado producto |
 |`{{product.defaultImage}}`| Imagen por defecto del producto |
+|`{{product.images}}`| `objeto` todas las imagenes del producto |
+|`{{product.images.href}}`| `url` de imagen dentro del objeto images |
 |`{{product.priceList}}`| ID de la lista de precio del producto | 
 |`{{product.videoUrl}}`| `url` del video del producto
 |`{{product.description}}`| Descripción del producto | 
@@ -91,8 +94,6 @@ Se utiliza:
 |`{{product.allowNegativeStock}}`| `0` no permite venta no stock negativo<br> `1` permite venta no stock negativo |
 |`{{product.stockControl}}`| `0` no controla stock <br> `1` controla stock |
 
-
-
 ## Stock de un producto
 
 ### Forma Nueva
@@ -115,7 +116,7 @@ Se utiliza:
 > ```
 
 ## Otras descripciones del producto
-```
+```js
 {% for product in collection.products %}
    {% for des in product.descriptions %}
       {{des.id}}
@@ -128,9 +129,34 @@ Se utiliza:
 
 ```
 
+## Imágenes del producto
+
+
+Hay dos formas de imprimir las imágenes del producto.
+
+1. Mediante la variable `{{product.defaultImage}}` 
+```django
+{% for product in collection %}
+   ...
+   <img src="{{ product.defaultImage | image_url }}" title="{{product.title}}"> 
+   ...
+{% endfor %}
+```
+
+2. Iterando dentro del objeto `{{producto.images}}`
+```django
+{% for product in collection %}
+   ...
+   {% for img in product.images %}
+      <img src="{{ img.href | image_url }}" title="{{product.title}}"> 
+   {% endfor %}
+   ...
+{% endfor %}
+```
+
 ## Productos por página:
 
-En bsale puedes obtener el numero de productos por cada página de la colección, para esto existen 2 variables
+En bsale puedes obtener el número de productos por cada página de la colección, para esto existen 2 variables
 
 | variable | descripción |
 | -------- | ----------- |
