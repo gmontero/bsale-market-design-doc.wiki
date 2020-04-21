@@ -11,11 +11,14 @@ Es importante mencionar que para visualizar el banner es necesario asignarle un 
 Solo basta con asignar imagenes en version de escritorio para que se vean tambien visualizadas en dispositivos mobiles, ya que la configuración y diseño de los distintos banners se realizan de manera interna en el componente.
 
 ## Implementación 
+1. Crear y configurar el banner previamente.
+2. Realizar La llamada del componente de la siguiente manera:
 
 ```js
-{{ "tag" | new_get_slider: "nombre del componente" }}
+{{ "tag asignado" | new_get_slider: "nombre del componente" }}
 ```
 ## Ejemplo
 ```js
 {{ "slider_inicio_1" | new_get_slider: "Inicio > Banner" }}
 ```
+
