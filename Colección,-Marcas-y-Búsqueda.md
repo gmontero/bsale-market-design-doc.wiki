@@ -98,9 +98,23 @@ Se utiliza:
 
 ### Forma Nueva
 
+* Si el producto _**No es un servicio**_ Válida:
+  * Si el stock es menor a 1 y controla stock
+  * Si el stock es menor a 1 y No permite stock negativo
+
 ```js
 {% for product in collection %}
-   {{product.totalStock}}
+
+   {% if product.classification != 1  %}
+
+      {% if product.totalStock < 1 and product.stockControl == 1 %}
+         <div class="bs-stock">Sin Stock</div>
+      {% else if product.totalStock < 1 and product.allowNegativeStock == 0 %}
+         <div class="bs-stock">Sin Stock</div>
+      {% endif %}
+
+   {% endif %}
+
 {% endfor %}
 ```
 
