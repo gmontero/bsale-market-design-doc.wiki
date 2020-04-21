@@ -21,7 +21,7 @@
   * [[ Producto | Producto Slider Carrusel ]]
   * [[ Marcas | Marcas Slider Carousel ]]
 * **Banner**
-  * [[ Inicio > Banner]]
+  * [[ Inicio Banner]]
 * **Modals / PopUp**
   * [[Modal Popup]]
   * [[Modals de Producto | Modal Producto]]
