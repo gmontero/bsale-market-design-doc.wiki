@@ -12,7 +12,7 @@ Solo basta con asignar imagenes en version de escritorio para que se vean tambie
 
 ## Implementación 
 1. Crear y configurar el banner previamente.
-2. Realizar La llamada del componente de la siguiente manera:
+2. Realizar la llamada del componente de la siguiente manera:
 
 ```js
 {{ "tag asignado" | new_get_slider: "nombre del componente" }}
