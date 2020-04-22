@@ -17,6 +17,9 @@ Según el contenido las url del ecommerce están estructuradas de la siguiente f
 | `/login/`  | Login `externo` |
 | `/product/nombre-producto` | [**Productos**](Productos) |
 | `/sheet/nombre-pagina` | [Páginas tipo sheet](Variables-de-Paginas-Sheet) |
+| `/sitemap.xml` | sitemap del sitio, lista todos los enlaces del sitio |
+| `/robots.txt`  | listas los robots de buscadores y sus condiciones, puede ser editado en archivos > [[robots.txt]]
+
 
 
 > * Todos los sitios en `Bsale` son `https`
