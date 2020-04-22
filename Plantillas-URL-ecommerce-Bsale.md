@@ -2,21 +2,22 @@ Según el contenido las url del ecommerce están estructuradas de la siguiente f
 
 | URL*|Plantilla|
 | ------ | ------- |
-| `https://misitio.cl` | [**Inicio**](Inicio) |
-| `/article/nombre-articulo` | [**Artículo**](Blog-y-Artículos) |
+| `https://tusitio.com` | [**Inicio**](Inicio) |
+| `/article/[nombre-articulo]` | [**Artículo**](Blog-y-Artículos) |
 | `/blog` | [**Blog**](Blog-y-Artículos), muestra artículos de tipo blog |
-| `/collection/nombre-coleccion` | [**Colección**](Colección,-Marcas-y-Búsqueda) |
-| `/brand/nombre-coleccion` | [**Marca**](Colección,-Marcas-y-Búsqueda) |
+| `/collection/[nombre-coleccion]` | [**Colección**](Colección,-Marcas-y-Búsqueda) |
+| `/brand/[nombre-coleccion]` | [**Marca**](Colección,-Marcas-y-Búsqueda) |
 | `/search?search_text=` `valor-de-busqueda` | [**Búsqueda**](Colección,-Marcas-y-Búsqueda) |
 | `/cart/display/` | [**Carro**](Carro) |
-| `/checkout` | página de pago `externo` |
-| `/checkout/success/[código validación {token}]`|[**Checkout Éxito**](Checkout-Éxito) |
-| `/form/nombre-formulario/` | [**Formularios**](Formularios)  |
-| `/form/save/nombre-formulario/` | [**Formulario** enviado](Formularios) |
-| `/form/error/nombre-formulario/` | [**Formulario** error de envio](Formularios) |
+| `/checkout` | **checkout paso 1** `externo` , selección de forma de pago, shipping y llenado de datos del cliente |
+| `checkout/get_checkout_summary/[código validación {token}]` | **checkout paso 2** `externo`  página resumen antes de saltar al medio de pago |
+| `/checkout/success/[código validación {token}]`| **checkout paso 3** [**Checkout Éxito**](Checkout-Éxito) |
+| `/form/[nombre-formulario]/` | [**Formularios**](Formularios)  |
+| `/form/save/[nombre-formulario]/` | [**Formulario** enviado](Formularios) |
+| `/form/error/[nombre-formulario]/` | [**Formulario** error de envio](Formularios) |
 | `/login/`  | Login `externo` |
-| `/product/nombre-producto` | [**Productos**](Productos) |
-| `/sheet/nombre-pagina` | [Páginas tipo sheet](Variables-de-Paginas-Sheet) |
+| `/product/[nombre-producto]` | [**Productos**](Productos) |
+| `/sheet/[nombre-pagina]` | [Páginas tipo sheet](Variables-de-Paginas-Sheet) |
 | `/sitemap.xml` | sitemap del sitio, lista todos los enlaces del sitio |
 | `/robots.txt`  | listas los robots de buscadores y sus condiciones, puede ser editado en archivos > [[robots.txt]]
 
