@@ -31,9 +31,9 @@ Para cargar el robots en tu ecommerce desde ir al menú `diseño` > `archivo` y 
     Sitemap: {{canonical_url}}/sitemap.xml
 {% endif %}
 ```
-* Si la URL contiene bsalemarket bloquea todos los robots
-* De los robots de **Google, Bing y Apple** permite las páginas de Productos, Colecciones, Marcas, Páginas (sheet), Artículos, robots y sitemap
-* De el resto de robots sólo permite la página de inicio. 
+> * Si la URL contiene bsalemarket bloquea todos los robots
+> * De los robots de **Google, Bing y Apple** permite las páginas de Productos, Colecciones, Marcas, Páginas (sheet), Artículos, robots y sitemap
+>* De el resto de robots sólo permite la página de inicio. 
 
 ### Test
 
