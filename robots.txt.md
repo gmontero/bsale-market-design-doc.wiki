@@ -1,9 +1,9 @@
 Para cargar el robots en tu ecommerce desde ir al menú `diseño` > `archivo` y crear un archivo llamado **robots.txt** en dicho archivo debes pegar el siguiente código. 
-```
+```django
 {% if canonical_url contains 'bsalemarket' %}
     User-agent: *  
     Disallow: /
-{%else%}
+{% else %}
     # @Bsale {{'today'| date: '%Y'}}
     # Agentes 1 
     User-agent: Googlebot
@@ -31,3 +31,11 @@ Para cargar el robots en tu ecommerce desde ir al menú `diseño` > `archivo` y 
     Sitemap: {{canonical_url}}/sitemap.xml
 {% endif %}
 ```
+* Si la URL contiene bsalemarket bloquea todos los robots
+* De los robots de **Google, Bing y Apple** permite las páginas de Productos, Colecciones, Marcas, Páginas (sheet), Artículos, robots y sitemap
+* De el resto de robots sólo permite la página de inicio. 
+
+### Test
+
+* [Testear robots en google](https://www.google.com/webmasters/tools/robots-testing-tool?utm_source=support.google.com/webmasters/&utm_medium=referral&utm_campaign=%206062598)
+* [Test de otros robots](https://technicalseo.com/tools/robots-txt/)
