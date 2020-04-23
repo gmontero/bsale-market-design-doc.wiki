@@ -1,4 +1,24 @@
+## Retirado
+| variable | significado | 
+| -------- | ----------- |
+|`{{site.logo}}`| logo de la empresa | 
+|`{{store}}`| nombre de la empresa |
+|`{{orderDetail.documentNumber}}`| número del documento | 
+|`{{cartDetail}}`|`Objeto` trae todos los detalles del carro |
+|`{{orderDetail.totalCart}}`| total del carro (suma del precio de todos los productos) | 
+|`{{orderDetail.clientName}}`||
 
+
+
+```js
+{%for item in cartDetail %}
+   {{item.image}}
+   {{item.name}}
+   {{item.quantity}}
+   {{item.value}}
+   {{item.total}}
+{% endfor %}
+```
 
 ## Compra Realizada
 
