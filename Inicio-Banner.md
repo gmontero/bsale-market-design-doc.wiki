@@ -24,8 +24,8 @@ Solo basta con asignar imagenes en version de escritorio para que se vean tambie
             {% assign title = slide.imageMobileUrl | slice: 45 , slide.imageMobileUrl.size | replace: ".jpg","" | replace: ".png","" | replace: ".gif","" | replace: "_"," " | replace: "-", " " %}
         {% endif %}
         
-        <a title="{{title}}" href="{{slide.itemUrl}}">
-            <div>
+        <div class="col-4">
+            <a title="{{title}}" href="{{slide.itemUrl}}">
                 <picture>
                     <img title="{{title}}" 
                         alt="{{title}}" 
@@ -34,8 +34,8 @@ Solo basta con asignar imagenes en version de escritorio para que se vean tambie
                         data-src="{{ slide.imageUrl | image_url: 'X' }}"
                         onerror="this.onerror=null;this.src='{{slide.imageUrl}}';">
                 </picture>
-            </div>
-        </a>
+            </a>
+        </div>
    {% endfor %}
 </section>
 ```
