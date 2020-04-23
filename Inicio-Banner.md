@@ -25,7 +25,7 @@ Solo basta con asignar imagenes en version de escritorio para que se vean tambie
         {% endif %}
         
         <a title="{{title}}" href="{{slide.itemUrl}}">
-            <div class="bs-img-square cover">
+            <div>
                 <picture>
                     <img title="{{title}}" 
                         alt="{{title}}" 
