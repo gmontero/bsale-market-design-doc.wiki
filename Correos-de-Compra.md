@@ -6,7 +6,12 @@
 |`{{orderDetail.documentNumber}}`| número del documento | 
 |`{{cartDetail}}`|`Objeto` trae todos los detalles del carro |
 |`{{orderDetail.totalCart}}`| total del carro (suma del precio de todos los productos) | 
-|`{{orderDetail.clientName}}`||
+|`{{orderDetail.clientName}}`|Nombre cliente|
+|`{{payDetail.payName}}`| nombre medio de pago | 
+|`{{storeDeliveredInfo.address}}`|Dirección|
+|`{{storeDeliveredInfo.municipality}}`|Municipalidad o Distrito|
+|`{{storeDeliveredInfo.city}}`|Ciudad|
+|`{{storeDeliveredInfo.country}}`|Pais| 
 
 
 
