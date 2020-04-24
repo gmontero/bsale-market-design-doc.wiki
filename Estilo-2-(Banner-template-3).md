@@ -40,7 +40,7 @@
     ]
 {% endcapture %}
 
-<div class="col-12"><h2 class="bs-title">Nuestro Catálogo</h2></div>
+<div class="col-12"><h2 class="text-center text-uppercase my-5">Nuestro Catálogo</h2></div>
 
 <!-- Banner -->
 <section class="row">
