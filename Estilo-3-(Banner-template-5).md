@@ -86,8 +86,8 @@
                 <div class="bs-banner-info col-6 p-0">
                     <div class="bs-banner-title text-truncate">
             	        <p>{{title}}</p>
-            		</div>
-        	    </div>
+            	    </div>
+        	</div>
             </div>
         </a>
    {% endfor %}
