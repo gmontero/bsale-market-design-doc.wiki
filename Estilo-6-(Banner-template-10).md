@@ -57,8 +57,8 @@
                             onerror="this.onerror=null;this.src='{{slide.imageUrl}}';"
                         >
                         <div class="bs-banner-title">
-    					    {{title | replace:" ","</br>"}}
-    					</div>
+    			     {{title | replace:" ","</br>"}}
+    			</div>
                     </picture>
                 </div>
             </a>
