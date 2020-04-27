@@ -16,6 +16,7 @@ Solo basta con asignar imagenes en version de escritorio para que se vean tambie
 * [[Estilo 3 (Banner template 5)]]
 * [[Estilo 4 (Banner template 7)]]
 * [[Estilo 5 (Banner template 4)]]
+* [[Estilo 6 (Banner template 10)]]
 
 ## Implementación 
 1. Crear y configurar el banner previamente.
