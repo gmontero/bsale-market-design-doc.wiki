@@ -1,5 +1,3 @@
-# Estilo 3 (Banner template 5)
-
 ```django
 <!-- version marzo 2020 -->
 {% assign breakpoint = "lg" %} <!-- puede ser sm, md, lg, xl revisar https://getbootstrap.com/docs/4.3/layout/overview/ --> 
