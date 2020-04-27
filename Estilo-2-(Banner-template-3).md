@@ -1,5 +1,3 @@
-# Estilo 2 (Banner template 3)
-
 ```django
 {% assign left = "fas fa-chevron-left" %} 
 {% assign right = "fas fa-chevron-right" %}
