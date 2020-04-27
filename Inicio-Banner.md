@@ -13,8 +13,9 @@ Solo basta con asignar imagenes en version de escritorio para que se vean tambie
 ## Componente
 * [[Estilo 1 (Banner template 1)]]
 * [[Estilo 2 (Banner template 3)]]
-* [[Estilo 3 (Banner template 5)]]
-* [[Estilo 4 (Banner template 7)]]
+* [[Estilo 3 (Banner template 4)]]
+* [[Estilo 4 (Banner template 5)]]
+* [[Estilo 5 (Banner template 7)]]
 
 ## Implementación 
 1. Crear y configurar el banner previamente.
