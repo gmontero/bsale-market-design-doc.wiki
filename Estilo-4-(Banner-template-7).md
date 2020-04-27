@@ -1,4 +1,3 @@
-# Estilo 3 (Banner template 5)
 ```django
 {% assign breakpoint = "sm" %} <!-- puede ser sm, md, lg, xl --> 
 
