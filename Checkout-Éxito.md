@@ -15,7 +15,7 @@ Corresponde al detalle de la venta.
 |`{{checkout.lastName}}`| Apellido Comprador|
 |`{{checkout.email}}`| Email Comprador  |
 |`{{checkout.phone}}`| Teléfono Comprador|
-|`{{checkout.clientCode}}`| *zip code *|
+|`{{checkout.clientCode}}`| número de documento de identidad |
 |**Despacho** ||
 |`{{checkout.shippingName}}`|Nombre tipo de Despacho|
 |`{{checkout.country}}`| Pais |
