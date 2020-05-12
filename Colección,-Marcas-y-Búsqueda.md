@@ -105,15 +105,13 @@ Se utiliza:
 ```js
 {% for product in collection %}
 
-   {% if product.classification != 1  %}
-
-      {% if product.totalStock < 1 and product.stockControl == 1 %}
-         <div class="bs-stock">Sin Stock</div>
-      {% elsif product.totalStock < 1 and product.allowNegativeStock == 0 %}
-         <div class="bs-stock">Sin Stock</div>
-      {% endif %}
-
-   {% endif %}
+  {% if product.classification != 1  %}
+     {% if product.totalStock < 1 and product.stockControl == 1 %}
+        {% if product.allowNegativeStock == 0 %}
+           <div class="bs-stock">Sin Stock -  entra al if</div>
+        {%endif%}
+     {% endif %}
+  {% endif %}
 
 {% endfor %}
 ```
