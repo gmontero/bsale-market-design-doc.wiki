@@ -108,7 +108,7 @@ Se utiliza:
   {% if product.classification != 1  %}
      {% if product.totalStock < 1 and product.stockControl == 1 %}
         {% if product.allowNegativeStock == 0 %}
-           <div class="bs-stock">Sin Stock -  entra al if</div>
+           <div class="bs-stock">Sin Stock</div>
         {%endif%}
      {% endif %}
   {% endif %}
