@@ -114,8 +114,8 @@ Se utiliza:
       {% if product.totalStock < 1 %}
           <div class="bs-stock">Sin Stock</div>
       {%endif%}
-   {% endcase %}
-{% endfor %}
+{% endcase %}
+
 ```
 
 > ### Forma antigua `DESCONTINUADA`
