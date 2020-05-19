@@ -103,17 +103,20 @@ Se utiliza:
   * Si el stock es menor a 1 y No permite stock negativo
 
 ```js
+{% assign outStock = false %}
 {% case product.classification %}
    {% when 0 %}
       {% if product.totalStock < 1 and product.stockControl == 1 %}
          {% if product.allowNegativeStock == 0 %}
-             <div class="bs-stock">Sin Stock</div>
-         {%endif%}
+            {% assign outStock = true %}
+            <div class="bs-stock">Sin Stock</div>
+         {% endif %}
       {% endif %}
    {% when 3 %}
       {% if product.totalStock < 1 %}
-          <div class="bs-stock">Sin Stock</div>
-      {%endif%}
+         {% assign outStock = true %}
+         <div class="bs-stock">Sin Stock</div>
+      {% endif %}
 {% endcase %}
 
 ```
