@@ -122,7 +122,7 @@ Se utiliza:
 ### Implementación
 
 * Ubicar el componente que muestra la colección.
-* Dentro del componente existe la siquiente estructura de código que se debe eliminar.
+* Dentro del componente existe la siguiente estructura de código que se debe eliminar.
 
 ```js
 //Eliminar
@@ -130,15 +130,16 @@ Se utiliza:
      {% assign stock = product.id | get_product_stock%}
 {% endif %}
 ```
-* luego ubicar la estructura de código que muestra la etiqueta sin stock
+* Luego se debe ubicar la estructura de código que muestra la etiqueta sin stock
 ```js
 //Reemplazar por la nueva estructura
 {% if stock < 1 and product.classification != 1%}
     <div class="bs-stock">Sin stock</div>
 {% endif%}
 ```
-* finalmente se debe reemplazar el código anterior por la estructura nueva de código
+* Finalmente se debe reemplazar el código anterior por la estructura nueva de código
 ```js
+//nueva estructura
 {% assign outStock = false %}
 {% case product.classification %}
    {% when 0 %}
@@ -155,14 +156,15 @@ Se utiliza:
       {% endif %}
 {% endcase %}
 ``` 
-### Boton agregar al carro desde colección
 
-* El boton agregar al carro evalua si el producto tiene stock para mostrarse.
+* Cuando se cambia la nueva estructura del la etiqueta sin stock, se debe cambiar la validación por la variable outStock
+* La estructura del botón se encuentra en la parte final del componente.
 
 ```js
+//Estructura  del boton agregar al carro desde colección
 {% if addToCart %}
    <div class="bs-product-cart mt-auto">
-      {% if outStock %}
+      {% if outStock %} //debe quedar así 
           <button class="btn btn-primary mt-1 invisible" disabled>
               Agotado
           </button>
