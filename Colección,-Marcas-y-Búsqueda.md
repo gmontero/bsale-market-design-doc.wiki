@@ -157,7 +157,8 @@ Se utiliza:
 {% endcase %}
 ``` 
 
-* Cuando se cambia la nueva estructura del la etiqueta sin stock, se debe cambiar la validación por la variable outStock
+* Cuando se cambia la nueva estructura de la etiqueta sin stock, se debe cambiar la validación que tiene el boton agregar al carro desde colección. 
+* Reemplazar la validación por la variable outStock
 * La estructura del botón se encuentra en la parte final del componente.
 
 ```js
