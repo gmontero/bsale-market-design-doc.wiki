@@ -118,7 +118,61 @@ Se utiliza:
          <div class="bs-stock">Sin Stock</div>
       {% endif %}
 {% endcase %}
+```
+### Implementación
 
+* Ubicar el componente que muestra la colección.
+* Dentro del componente existe la siquiente estructura de código que se debe eliminar.
+
+```js
+//Eliminar
+{%if product.classification != 1 %}
+     {% assign stock = product.id | get_product_stock%}
+{% endif %}
+```
+* luego ubicar la estructura de código que muestra la etiqueta sin stock
+```js
+//Reemplazar por la nueva estructura
+{% if stock < 1 and product.classification != 1%}
+    <div class="bs-stock">Sin stock</div>
+{% endif%}
+```
+* finalmente se debe reemplazar el código anterior por la estructura nueva de código
+```js
+{% assign outStock = false %}
+{% case product.classification %}
+   {% when 0 %}
+      {% if product.totalStock < 1 and product.stockControl == 1 %}
+         {% if product.allowNegativeStock == 0 %}
+            {% assign outStock = true %}
+            <div class="bs-stock">Sin Stock</div>
+         {% endif %}
+      {% endif %}
+   {% when 3 %}
+      {% if product.totalStock < 1 %}
+         {% assign outStock = true %}
+         <div class="bs-stock">Sin Stock</div>
+      {% endif %}
+{% endcase %}
+``` 
+### Boton agregar al carro desde colección
+
+* El boton agregar al carro evalua si el producto tiene stock para mostrarse.
+
+```js
+{% if addToCart %}
+   <div class="bs-product-cart mt-auto">
+      {% if outStock %}
+          <button class="btn btn-primary mt-1 invisible" disabled>
+              Agotado
+          </button>
+      {%else%}
+          <button class="btn btn-primary mt-1" data-bs="cart.add.collection">
+              Agregar al carro
+          </button>
+      {%endif%}
+   </div>
+{%endif%}
 ```
 
 > ### Forma antigua `DESCONTINUADA`
