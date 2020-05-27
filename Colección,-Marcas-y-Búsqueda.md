@@ -119,6 +119,18 @@ Se utiliza:
       {% endif %}
 {% endcase %}
 ```
+
+> ### Forma antigua `DESCONTINUADA`
+>
+> Para obtener el stock del producto debes ~definir una nueva variable dentro del arreglo `{%for%}`~
+>
+> ```js
+> {% for product in collection %}
+>   {% assign product_stock = product.id | get_product_stock %} // define la variable producto_stock
+>   {{ product_stock }} // llama a la variable
+> {% endfor %}
+> ```
+
 ### Implementación
 
 * Ubicar el componente que muestra la colección.
@@ -177,17 +189,6 @@ Se utiliza:
    </div>
 {%endif%}
 ```
-
-> ### Forma antigua `DESCONTINUADA`
->
-> Para obtener el stock del producto debes ~definir una nueva variable dentro del arreglo `{%for%}`~
->
-> ```js
-> {% for product in collection %}
->   {% assign product_stock = product.id | get_product_stock %} // define la variable producto_stock
->   {{ product_stock }} // llama a la variable
-> {% endfor %}
-> ```
 
 ## Otras descripciones del producto
 ```js
