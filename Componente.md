@@ -2,17 +2,19 @@
 * [[¿Cómo usar Componentes? | Cómo usar Componentes]]
 
 ## Componentes Básicos
-
+* [[Body | Componente BODY]]
 * [[Cabecera | Componente Cabecera]]
   * [[Buscador | Componente Buscador]]
   * [[Menú | Componente de Menú]]
   * [[Cabecera Oferta]]
+* [[Carro]]
 * [[Checkout Éxito | Componente Checkout Éxito]]
-* [[Body | Componente BODY]]
+* [[Formulario | Formularios ]]
 * [[Head | Componente HEAD]]
   * [[Componentes SEO]]
-* [[Carro]]
-* [[Formulario | Formularios ]]
+
+
+* [[Migas de pan (Breadcrumb)| migas de pan breadcrumb ]]
 * [[Paginación | Componente Paginación]]
 * [[Pie de página | Componente Pie de Página]]
   * [[Copyright]]
