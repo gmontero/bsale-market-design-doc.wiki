@@ -320,7 +320,7 @@ mantiene estructura de `cart_d`.
         <div class="input-group-append">
             <input  type="button"  value="Ir a mi banco" 
                 class="btn btn-secondary"
-                onclick="window.open( document.getElementById('irbanco').value ,'banco'); return false;">
+                onclick="window.open( document.getElementById('irbanco').value ,'_blank');">
         </div>
     </div>
 </div>
