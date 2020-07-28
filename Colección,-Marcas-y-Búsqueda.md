@@ -30,7 +30,7 @@ Se utiliza:
 | `{{collection.attributes}}` | `objeto` Atributos de los productos asociados en la Colección. |
 | `{{collection.sorting}}` | ***en Beta*** |
 | `{{collection.products}}` | `objeto` Corresponde a los **Productos** de la colección.|
-| `{{collection.image}}` | `Corresponde a la **Url** de la imágen en la colección. |
+| `{{collection.image}}` | Corresponde a la **Url** de la imágen en la colección. |
 
 
 
