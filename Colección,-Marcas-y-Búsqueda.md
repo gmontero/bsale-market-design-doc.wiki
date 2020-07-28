@@ -16,6 +16,7 @@ Se utiliza:
      {{collection.attributes}}
      {{collection.sorting}}
      {{collection.products}}
+     {{collection.image}}
 ```
 
 | variable | descripción |
@@ -29,6 +30,7 @@ Se utiliza:
 | `{{collection.attributes}}` | `objeto` Atributos de los productos asociados en la Colección. |
 | `{{collection.sorting}}` | ***en Beta*** |
 | `{{collection.products}}` | `objeto` Corresponde a los **Productos** de la colección.|
+| `{{collection.image}}` | `Corresponde a la url de la imágen de la colección. |
 
 
 
