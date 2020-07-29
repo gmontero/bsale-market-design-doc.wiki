@@ -14,6 +14,7 @@ Cada sitio tiene ___variables globales___ que pueden ser utilizadas en cualquier
 | `{{site.countryIso}}` | sigla ISO del país*: `cl`, `pe` |
 | `{{ site.currency }}` | `array` configuración de [moneda](#Moneda)* |
 | `{{ site.shop_address }}` | dirección de la tienda |
+| `{{ site.shop_email }}` | email de la tienda |
 | `{{ site.social_networks }}` | `array` [redes sociales](#redes-sociales)|
 | `{{ site.contact_numbers }}`| `array`[Números de Teléfono](#numeros-de-telefono)|
 |`{{site.track_manager_id}}`| ID de [Google Tag Manager](Google-Tag-Manager) |
