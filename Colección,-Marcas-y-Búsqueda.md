@@ -263,3 +263,57 @@ Utilización
 ```html
 <span>{{item_in_page}}</span> de <span>{{total_item}}</small>
 ```
+
+## Imágen en la colección
+
+Para poder agregar esta funcionalidad en los templates, es necesario agregar el siguiente bloque de código en el componente : Coleccion - Buscador - Marca
+
+```html
+{% if collection.image %}
+     <img class="image-collection" src="{{collection.image}}">
+{%endif%}
+```
+Ademas agregar un bloque de código CSS en el archivo modificaciones.css
+
+```CSS
+.image-collection {
+    width:100%;
+    max-height: 18.75rem;
+    margin-bottom:1rem;
+}
+```
+Estructura final del componente
+```html
+<section class="bs-collection">
+    <div class="container">
+       
+        <!-- Bloque agregado para visualizar la imágen en la colección -->
+        {% if collection.image %}
+            <img class="image-collection" src="{{collection.image}}">
+        {%endif%}
+         
+
+        <div class="row">
+            <h1 class="col-lg-9 offset-lg-3">
+                {%if current_url contains '/search?'%}
+                    Resultado de busqueda: {{title}}
+                {%else%}
+                    {{title}}
+                {%endif%}
+            </h1>
+            
+            {{'Coleccion - Buscador - Marca > filtros' | get_component }}
+            
+            {% if collection.size > 0 %}
+            <article class="col-lg-9">
+                {{ 'Coleccion - Buscador - Marca > orden' | get_component }}
+                {{'Coleccion' | get_component }}
+                {{'Coleccion - Buscador - Marca > paginacion' | get_component }}
+            </article>
+            {% else %}
+            {{'error > coleccion' | get_component }}
+            {%endif%}
+        </div>
+    </div>
+</section>
+```
