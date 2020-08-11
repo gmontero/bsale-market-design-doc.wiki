@@ -4,8 +4,79 @@ Se puede utilizar en:
 * Colecciones
 * Búsquedas
 * Colecciones por Marcas
-*  ~blog~ `aun no habilitado`
+* Blog
+​
+# Paginación
+​
+Dentro de cualquiera de estas páginas, existe un objecto **pagination** con la información de la paginación, el cual contiene las siguientes propiedades:
+​
+* **total**: número con el total de páginas
+* **current**: número de la página actual
+* **prev**: link con la página anterior (no va a existir al estar en la primera página)
+* **next**: link con la página siguiente (no va a existir al estar en la última página)
+* **pages**: si hay más de una página, contiene una lista con todas las páginas disponibles. Si hay más de 5 páginas, va a contener siempre la primera, la última y 3 páginas intermedias.
 
+Cada página dentro de pages es un objecto con la siguiente estructura:
+
+* **url**: link a la página
+* **number**: número de la página
+* **current**: presente únicamente en la página actual
+​
+## Componente
+​
+El siguiente ejemplo contiene el [componente pagination de Bootstrap](https://getbootstrap.com/docs/4.5/components/pagination). También se puede crear una estructura personalizada. Se recomienda crear un componente ```paginacion``` y llamarlo en ```Coleccion - Buscador - Marca``` y ```Blog```.
+​
+```html
+{% if pagination.pages %}
+<nav>
+    <ul class="pagination justify-content-center">
+        {% if pagination.prev %}
+            <li class="page-item">
+                <a class="page-link" href="{{ pagination.prev }}"><i class="fas fa-angle-left"></i></a>
+            </li>
+        {% endif %}
+        {% for page in pagination.pages %}
+            <li class="page-item{% if page.current %} active{% endif %}">
+                {% if page %}
+                    <a class="page-link" href="{{ page.url }}">{{ page.number }}</a>
+                {% else %}
+                    <span class="page-link cursor-default">..</span>
+                {% endif %}
+            </li>
+        {% endfor %}
+        {% if pagination.next %}
+            <li class="page-item">
+                <a class="page-link" href="{{ pagination.next }}"><i class="fas fa-angle-right"></i></a>
+            </li>
+        {% endif %}
+    </ul>
+</nav>
+{% endif %}
+```
+​
+## Personalizar estílos
+​
+Para sobreescribir los colores que Bootstrap agrega por defecto a la paginación, es necesario agregar el siguiente css en el archivo **modificaciones.css** con los colores de la tienda:
+​
+```css
+/* color de números e íconos */
+.page-link {
+    color: grey;
+}
+​
+/* color al clickear un botón */
+.page-link:focus {
+    box-shadow: 0 0 0 0.2rem rgba(255, 0, 0, .25);
+}
+​
+/* color de la página actual */
+.page-item.active .page-link {
+    background-color: red;
+    border-color: red;
+}
+```
+​
+# Paginación Antigua
 
 ```html
 {{''| paginate:'String boton anterior ','String boton siguiente',''}}
