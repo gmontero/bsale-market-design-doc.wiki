@@ -19,7 +19,7 @@ Dentro de cualquiera de estas páginas, existe un objecto **pagination** con la 
 | `{{pagination.pages}}`|  `object` si hay más de una página, contiene una lista con todas las páginas disponibles. | 
 | `{{page.url}}`| link a la página |
 | `{{page.number}}`|  número de la página | 
-| `{{page.current}}`| presente únicamente en la página actual |
+| `{{page.current}}`| `boolean` **true** si es la página actual, **false** si no lo es |
 
 ```django
 {% for page in pagination.pages %}
@@ -32,7 +32,8 @@ Dentro de cualquiera de estas páginas, existe un objecto **pagination** con la 
 
 ### Ejemplo de `{{pagination.pages}}`
 
-El objecto `{{pagination.pages}}` siempre devolverá 5 o menos páginas, de esta forma si tengo 5, 10 , 20 etc... siempre retornará una estructura de 5 páginas. Si existen menos de devolverá esas páginas 
+1. El objecto `{{pagination.pages}}` siempre devolverá 5 o menos páginas, de esta forma si tengo 5, 10 , 20 etc... siempre retornará una estructura de 5 páginas. Si existen menos de devolverá esas páginas.
+2. La pagina actual `{{page.current}}` siempre ira hacia el centro de la paginación, a menos que ocupe los lugares primero, segundo, penúltimo, o ultimo. Por ejemplo: 
 
 * Si tengo 10 páginas y estoy en la pagina 1
 <table>
