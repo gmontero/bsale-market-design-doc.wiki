@@ -10,17 +10,52 @@ Se puede utilizar en:
 ​
 Dentro de cualquiera de estas páginas, existe un objecto **pagination** con la información de la paginación, el cual contiene las siguientes propiedades:
 ​
-* **total**: número con el total de páginas
-* **current**: número de la página actual
-* **prev**: link con la página anterior (no va a existir al estar en la primera página)
-* **next**: link con la página siguiente (no va a existir al estar en la última página)
-* **pages**: si hay más de una página, contiene una lista con todas las páginas disponibles. Si hay más de 5 páginas, va a contener siempre la primera, la última y 3 páginas intermedias.
+| Variable | Descripción |
+| -------- | ----------- |
+| `{{pagination.total}}`| número con el total de páginas |
+| `{{pagination.current}}`| número de la página actual |
+| `{{pagination.prev}}`| link con la página anterior (no va a existir al estar en la primera página) |
+| `{{pagination.next}}`| link con la página siguiente (no va a existir al estar en la última página) |
+| `{{pagination.pages}}`|  `object` si hay más de una página, contiene una lista con todas las páginas disponibles. | 
+| `{{page.url}}`| link a la página |
+| `{{page.number}}`|  número de la página | 
+| `{{page.current}}`| presente únicamente en la página actual |
 
-Cada página dentro de pages es un objecto con la siguiente estructura:
+```django
+{% for page in pagination.pages %}
+   {{page.url}}
+   {{page.number}}
+   {{page.current}}
+{% endfor %}
 
-* **url**: link a la página
-* **number**: número de la página
-* **current**: presente únicamente en la página actual
+```
+
+### Ejemplo de `{{pagination.pages}}`
+
+* Si tengo 10 páginas y estoy en la pagina 1
+<table>
+<tr><td style="background:silver">1</td><td>2</td><td>3</td><td>4</td><td>10</td></tr>
+</table>
+
+* Si tengo 10 páginas y estoy en la pagina 4
+<table>
+<tr><td>1</td><td>3</td><td style="background:silver">4</td><td>5</td><td>10</td></tr>
+</table>
+
+* Si tengo 10 páginas y estoy en la pagina 8
+<table>
+<tr><td>1</td><td>7</td><td style="background:silver">8</td><td>9</td><td>10</td></tr>
+</table>
+
+* Si tengo 10 páginas y estoy en la pagina 10
+<table>
+<tr><td>1</td><td>7</td><td>8</td><td>9</td><td  style="background:silver">10</td></tr>
+</table>
+
+
+
+
+
 ​
 ## Componente
 ​
