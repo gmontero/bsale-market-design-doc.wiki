@@ -35,22 +35,22 @@ Dentro de cualquiera de estas páginas, existe un objecto **pagination** con la 
 1. El objecto `{{pagination.pages}}` siempre devolverá 5 o menos páginas, de esta forma si tengo 5, 10 , 20 etc... siempre retornará una estructura de 5 páginas. Si existen menos de 5 se devolverán esas páginas.
 2. La pagina actual `{{page.current}}` siempre irá hacia el centro de la paginación, a menos que ocupe los lugares primero, segundo, penúltimo, o último. Por ejemplo: 
 
-* Si tengo 10 páginas y estoy en la pagina 1
+* Si tengo 10 páginas y estoy en la página 1
 <table>
 <tr><td><u>1</u></td><td>2</td><td>3</td><td>4</td><td>10</td></tr>
 </table>
 
-* Si tengo 10 páginas y estoy en la pagina 4
+* Si tengo 10 páginas y estoy en la página 4
 <table>
 <tr><td>1</td><td>3</td><td><u>4</u></td><td>5</td><td>10</td></tr>
 </table>
 
-* Si tengo 10 páginas y estoy en la pagina 8
+* Si tengo 10 páginas y estoy en la página 9
 <table>
-<tr><td>1</td><td>7</td><td><u>8</u></td><td>9</td><td>10</td></tr>
+<tr><td>1</td><td>7</td><td>8</td><td><u>9</u></td><td>10</td></tr>
 </table>
 
-* Si tengo 10 páginas y estoy en la pagina 10
+* Si tengo 10 páginas y estoy en la página 10
 <table>
 <tr><td>1</td><td>7</td><td>8</td><td>9</td><td><u>10</u></td></tr>
 </table>
