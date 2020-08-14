@@ -1,5 +1,3 @@
-> # Blog aun no tiene soporte para [[paginado | Componente Paginación]]
-
 url: /blog
 
 Corresponde al conjunto de artículos habilitados para desplegarse como blog
