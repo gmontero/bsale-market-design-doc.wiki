@@ -1,10 +1,10 @@
 <sub><sup>[[Home]] > [[Componente]] > Componente paginación </sup></sub>
 
 Se puede utilizar en:
-* Colecciones
-* Búsquedas
-* Colecciones por Marcas
-* Blog
+* [[Colecciones | Colección, Marcas y Búsqueda]]
+* [[ Búsquedas | Colección, Marcas y Búsqueda ]]
+* [[ Colecciones por Marcas | Colección, Marcas y Búsqueda ]]
+* [[Blog | Blog y Artículos ]]
 ​
 # Paginación
 ​
