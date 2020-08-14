@@ -89,7 +89,7 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
         {% assign collection_description = collection.description | strip_html %}
     {%else%}
         {% capture collection_description %}
-            {{title}}: {%for product in collection%}{{product.tg_display_name}}{% if forloop.last%}.{%else%}, {%endif%}{%endfor%}
+            {{title}}: {%for product in collection%}{{product.title}}{% if forloop.last%}.{%else%}, {%endif%}{%endfor%}
         {%endcapture%}
     {%endif%}
     <!-- meta brand, collection, search -->
@@ -109,8 +109,8 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
         <meta name="twitter:description" content="{{collection_description | truncate: 250, "..."}}" >
         <!-- image -->
         {% for col in collection %}
-            <meta property="og:image" content="{{col.tg_url_image | image_url : 'L'}}"/>
-            <meta name="twitter:image" content="{{col.tg_url_image | image_url : 'L'}}"/>
+            <meta property="og:image" content="{{col.defaultImage | image_url : 'L'}}"/>
+            <meta name="twitter:image" content="{{col.defaultImage | image_url : 'L'}}"/>
         {%endfor%}
     <!-- end meta brand, collection, search  -->
 {%elsif current_url contains '/form/' %}
