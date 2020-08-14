@@ -32,8 +32,8 @@ Dentro de cualquiera de estas páginas, existe un objecto **pagination** con la 
 
 ### Ejemplo de `{{pagination.pages}}`
 
-1. El objecto `{{pagination.pages}}` siempre devolverá 5 o menos páginas, de esta forma si tengo 5, 10 , 20 etc... siempre retornará una estructura de 5 páginas. Si existen menos de devolverá esas páginas.
-2. La pagina actual `{{page.current}}` siempre ira hacia el centro de la paginación, a menos que ocupe los lugares primero, segundo, penúltimo, o ultimo. Por ejemplo: 
+1. El objecto `{{pagination.pages}}` siempre devolverá 5 o menos páginas, de esta forma si tengo 5, 10 , 20 etc... siempre retornará una estructura de 5 páginas. Si existen menos de 5 se devolverán esas páginas.
+2. La pagina actual `{{page.current}}` siempre irá hacia el centro de la paginación, a menos que ocupe los lugares primero, segundo, penúltimo, o último. Por ejemplo: 
 
 * Si tengo 10 páginas y estoy en la pagina 1
 <table>
@@ -92,7 +92,7 @@ El siguiente ejemplo contiene el [componente pagination de Bootstrap](https://ge
 {% endif %}
 ```
 ​
-## Personalizar estílos
+## Personalizar estilos
 ​
 Para sobreescribir los colores que Bootstrap agrega por defecto a la paginación, es necesario agregar el siguiente css en el archivo **modificaciones.css** con los colores de la tienda:
 ​
