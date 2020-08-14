@@ -3,28 +3,25 @@
 Este componente debe ponerlo dentro del [[Componente Head]], en el están todas las descripciones necesarias para que tu sitio sea encontrado por **google** y compartido en **redes sociales**.
 
 ```django
-<script>
-    try{
-        var cod = '{{site.logo | replace: 'https://dojiw2m9tvv09.cloudfront.net/', ''}}';
-        console.log('%cBsale:','padding:3px;color:#fff;background-color:#ff6815', cod.substring(cod.indexOf('/'), cod) + ' | {{site.name}}');
-    }catch(ex){
-        console.log('%cBsale:','padding:3px;color:#fff;background-color:#ff6815', ex.Message );
-    }
-</script>
+<script>console.log('%cBsale:','padding:3px;color:#fff;background-color:#ff6815', '{{site.cpnId}} | {{site.name}}');</script>
 
-{% assign twitter_user = site.name %}{% for rrss in site.social_networks %}{% if rrss.value contains 'https://twitter.com/' %}{% assign twitter_user = rrss.value | replace: 'https://twitter.com/', '@' %}{%elsif rrss.value contains 'http://twitter.com/' %}{% assign twitter_user = rrss.value | replace: 'http://twitter.com/', '@' %}{% endif %}{% endfor %}
-{% capture collection_description %}{{title}}: {%for product in collection%}{{product.tg_display_name}}{% if forloop.last%}.{%else%}, {%endif%}{%endfor%}{%endcapture%}
-{% capture site_description %}{%if site.description.size > 0%}{{site.description}}{%elsif site.contact_numbers.size > 0 or site.shop_address.size > 0 %}{{site.name}} {{site.shop_address}} {% for tel in site.contact_numbers %}{{tel}}{%unless forloop.last%} - {%endunless%}{%endfor%}{%else%}{{site.name}}{%endif%}{%endcapture%}
-{% assign chrome_color = '#c4c4c4' %}<!-- color de barra de chrome, por defecto gris-->
+<meta name="theme-color" content="#c4c4c4"><!-- color de barra de chrome, por defecto gris-->
 <!-- meta generico -->
     <meta charset="utf-8"/>
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="{{chrome_color}}">
     <meta name="twitter:card" content="summary">
-    <meta name="autor" content="Imaginex" />
+    <meta name="autor" content="Bsale" />
     <meta name="generator" content="Bsale" />
-    <meta name="twitter:site" content="{{twitter_user}}">
+    {% for rrss in site.social_networks %}
+        {% if rrss.value contains 'https://twitter.com/' %}
+            <meta name="twitter:site" content="{{rrss.value | replace: 'https://twitter.com/', '@' }}">
+            {% break %}
+        {%elsif rrss.value contains 'http://twitter.com/' %}
+            <meta name="twitter:site" content="{{rrss.value | replace: 'http://twitter.com/', '@' }}">
+            {% break %}
+        {% endif %}
+    {% endfor %}
     <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
 <!-- canonical -->
     <link rel="canonical" href="{{current_url}}"/>
@@ -55,17 +52,23 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
 <!-- end favicon -->
 {%if current_url contains 'product/' %}
     <!-- meta producto-->
+        {%if product.description.size > 0 %}
+            {% assign product_description = product.description | strip_html %}
+        {%else%}
+            {% capture product_description %} {{product.title}} {{product.brand.name}} {{product.finalPrice | money_filter}} {% endcapture %}
+        {%endif%}
+    
         <meta property="og:type" content="product">
         <title>{{product.title}} | {{ site.name }}</title>
         <meta name="twitter:title" content="{{product.title}}"/>
         <meta property="og:title" content="{{product.title}}"/>
         <!--description-->
-        <meta name="description" content="{%if product.description.size > 0 %}{% if product.description.size > 250 %}{{product.description | strip_html | truncate: 250, "..."  }}{% else %}{{product.description | strip_html}}{% endif %}{%else%}{{product.title}}{%endif%}">
-        <meta name="twitter:description" content="{%if product.description.size > 0 %}{% if product.description.size > 250 %}{{product.description | strip_html | truncate: 250, "..."  }}{% else %}{{product.description | strip_html}}{% endif %}{%else%}{{product.title}}{%endif%}">
-        <meta property="og:description" content="{%if product.description.size > 0 %}{% if product.description.size > 250 %}{{product.description | strip_html | truncate: 250, "..."  }}{% else %}{{product.description | strip_html}}{% endif %}{%else%}{{product.title}}{%endif%}">
+        <meta name="description" content="{{product_description | truncate: 250, "..." }}">
+        <meta name="twitter:description" content="{{product_description | truncate: 250, "..." }}">
+        <meta property="og:description" content="{{product_description | truncate: 250, "..." }}">
         <!--img-->
-        <meta name="twitter:image" content="{{product.tg_url_image | image_url}}">
-        <meta property="og:image" content="{{product.tg_url_image | image_url}}">
+        <meta name="twitter:image" content="{{product.defaultImage | image_url}}">
+        <meta property="og:image" content="{{product.defaultImage  | image_url}}">
     <!-- end meta producto -->
 {%elsif current_url contains '/article/' %}
     <!-- meta articulo -->
@@ -74,14 +77,21 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
         <meta name="twitter:title" content="{{title}}"/>
         <meta property="og:title" content="{{title}}"/>
         <!--description-->
-        <meta name="description" content="{% if article.content.size > 250 %}{{article.content | strip_html | truncate: 250, "..."  }}{% else %}{{article.content | strip_html}}{% endif %}">
-        <meta name="twitter:description" content="{% if article.content.size > 250 %}{{article.content | strip_html | truncate: 250, "..."  }}{% else %}{{article.content | strip_html}}{% endif %}">
-        <meta property="og:description" content="{% if article.content.size > 250 %}{{article.content | strip_html | truncate: 250, "..."  }}{% else %}{{article.content | strip_html}}{% endif %}">
+        <meta name="description" content="{{article.content | strip_html | truncate: 250, "..."}}">
+        <meta name="twitter:description" content="{{article.content | strip_html | truncate: 250, "..."}}">
+        <meta property="og:description" content="{{article.content | strip_html | truncate: 250, "..."}}">
         <!-- img -->
         <meta name="twitter:image" content="{% if article.image.size > 0%}{{article.image | image_url}}{%else%}{{site.logo}}{%endif%}">
         <meta property="og:image" content="{% if article.image.size > 0%}{{article.image | image_url}}{%else%}{{site.logo}}{%endif%}">
     <!-- end meta articulo -->
 {%elsif current_url contains '/brand/' or current_url contains '/collection/' or current_url contains 'search_text=' %}
+    {%if collection.description.size > 0%}
+        {% assign collection_description = collection.description | strip_html %}
+    {%else%}
+        {% capture collection_description %}
+            {{title}}: {%for product in collection%}{{product.tg_display_name}}{% if forloop.last%}.{%else%}, {%endif%}{%endfor%}
+        {%endcapture%}
+    {%endif%}
     <!-- meta brand, collection, search -->
         <meta property="og:type" content="website">
         {% if current_url contains 'search_text=' %}
@@ -94,9 +104,9 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
             <meta property="og:title" content="{{title}}"/>
         {% endif %}
         <!--description-->
-        <meta name="description" content="{%if collection.description.size > 0%} {{collection.description}}{%else%}{% if collection_description.size > 250%}{{collection_description | strip_html | truncate: 250, "..."}}{%else%}{{collection_description}}{%endif%}{%endif%}">
-        <meta property="og:description" content="{%if collection.description.size > 0%} {{collection.description}}{%else%}{% if collection_description.size > 250%}{{collection_description | strip_html | truncate: 250, "..."}}{%else%}{{collection_description}}{%endif%}{%endif%}">
-        <meta name="twitter:description" content="{%if collection.description.size > 0%} {{collection.description}}{%else%}{% if collection_description.size > 250%}{{collection_description | strip_html | truncate: 250, "..."}}{%else%}{{collection_description}}{%endif%}{%endif%}" >
+        <meta name="description" content="{{collection_description | truncate: 250, "..."}}">
+        <meta property="og:description" content="{{collection_description | truncate: 250, "..."}}">
+        <meta name="twitter:description" content="{{collection_description | truncate: 250, "..."}}" >
         <!-- image -->
         {% for col in collection %}
             <meta property="og:image" content="{{col.tg_url_image | image_url : 'L'}}"/>
@@ -120,7 +130,7 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
 {%elsif current_url contains '/cart/' %}
     <!-- carro -->
         <meta property="og:type" content="website">
-        <title>Carro ({% if items %}{{items}}{%else%}0{%endif%}) | {{ site.name }}</title>
+        <title>Carro ({% if items %}{{items | round }}{%else%}0{%endif%}) | {{ site.name }}</title>
         <meta name="twitter:title" content="Tengo {{items}} mi carro en {{ site.name }}"/>
         <meta property="og:title" content="Tengo {{items}} mi carro en {{ site.name }}"/>
         <!-- description -->
@@ -156,8 +166,8 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
         <meta name="twitter:description" content="{{site.description}}">
         <meta property="og:description" content="{{site.description}}">
         <!-- img -->
-        <meta name="twitter:image" content="{{site.logo}}">
-        <meta property="og:image" content="{{site.logo}}">
+        <meta name="twitter:image" content="{{site.logo | image_url}}">
+        <meta property="og:image" content="{{site.logo | image_url}}">
 <!-- end meta home -->
 {%endif%}
 ```
