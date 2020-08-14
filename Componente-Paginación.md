@@ -32,24 +32,26 @@ Dentro de cualquiera de estas páginas, existe un objecto **pagination** con la 
 
 ### Ejemplo de `{{pagination.pages}}`
 
+El objecto `{{pagination.pages}}` siempre devolverá 5 o menos páginas, de esta forma si tengo 5, 10 , 20 etc... siempre retornará una estructura de 5 páginas. Si existen menos de devolverá esas páginas 
+
 * Si tengo 10 páginas y estoy en la pagina 1
 <table>
-<tr><td style="background:silver">1</td><td>2</td><td>3</td><td>4</td><td>10</td></tr>
+<tr><td><u>1</u></td><td>2</td><td>3</td><td>4</td><td>10</td></tr>
 </table>
 
 * Si tengo 10 páginas y estoy en la pagina 4
 <table>
-<tr><td>1</td><td>3</td><td style="background:silver">4</td><td>5</td><td>10</td></tr>
+<tr><td>1</td><td>3</td><td><u>4</u></td><td>5</td><td>10</td></tr>
 </table>
 
 * Si tengo 10 páginas y estoy en la pagina 8
 <table>
-<tr><td>1</td><td>7</td><td style="background:silver">8</td><td>9</td><td>10</td></tr>
+<tr><td>1</td><td>7</td><td><u>8</u></td><td>9</td><td>10</td></tr>
 </table>
 
 * Si tengo 10 páginas y estoy en la pagina 10
 <table>
-<tr><td>1</td><td>7</td><td>8</td><td>9</td><td  style="background:silver">10</td></tr>
+<tr><td>1</td><td>7</td><td>8</td><td>9</td><td><u>10</u></td></tr>
 </table>
 
 
