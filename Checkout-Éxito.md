@@ -84,8 +84,11 @@ mantiene estructura de `cart_d`.
 
 ### Mejoras de la versión 2 
 
-* No evalúa los medios de pagos por ID por lo que permite tener más de un banco para pagar, evalúa que el banco tenga nombre para cargar la información de banco
-* Incorpora medio de pago Yape 
+1. No evalúa los medios de pagos por ID por lo que permite tener más de un banco para pagar, evalúa que el banco tenga nombre para cargar su información 
+2. Incorpora medio de pago Yape
+> Para agregar **Yape** es necesario subir una imagen formato `PNG` con el nombre `QR_YAPE.png` en el menú Diseño > Archivos
+
+
 
 
 ### Checkout éxito
