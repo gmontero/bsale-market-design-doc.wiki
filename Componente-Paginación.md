@@ -94,7 +94,7 @@ El siguiente ejemplo contiene el [componente pagination de Bootstrap](https://ge
 ​
 ## Personalizar estilos
 ​
-Para sobreescribir los colores que Bootstrap agrega por defecto a la paginación, es necesario agregar el siguiente css en el archivo **modificaciones.css** con los colores de la tienda:
+Para sobreescribir los colores que Bootstrap agrega por defecto a la paginación, es necesario agregar el siguiente css en el archivo ```modificaciones.css``` con los colores de la tienda:
 ​
 ```css
 /* color de números e íconos */
@@ -104,7 +104,7 @@ Para sobreescribir los colores que Bootstrap agrega por defecto a la paginación
 ​
 /* color al clickear un botón */
 .page-link:focus {
-    box-shadow: 0 0 0 0.2rem rgba(255, 0, 0, .25);
+    box-shadow: none;
 }
 ​
 /* color de la página actual */
