@@ -81,6 +81,13 @@ mantiene estructura de `cart_d`.
 
 
 ## Componentes
+
+### Mejoras de la versión 2 
+
+* No evalúa los medios de pagos por ID por lo que permite tener más de un banco para pagar, evalúa que el banco tenga nombre para cargar la información de banco
+* Incorpora medio de pago Yape 
+
+
 ### Checkout éxito
 ```django
 {{ 'load checkout' | get_component }}
