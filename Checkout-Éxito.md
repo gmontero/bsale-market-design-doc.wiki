@@ -213,6 +213,7 @@ mantiene estructura de `cart_d`.
                 <h5 class="card-header">
                     Forma de Pago
                 </h5>
+                <!-- el metodo de pago tiene un atributo pay_bank_name imprime información del banco -->
                 {% if checkout.pay.commonData.PAY_BANK_NAME %}
         
                 <div class="card-body">
@@ -348,7 +349,7 @@ mantiene estructura de `cart_d`.
                         
                     </div><!-- input-group -->
                 </div>
-       
+       <!-- si el tipo de pago es yape imprime imagen QR --> 
         {% elsif  checkout.pay.name == "Yape"%}
             <div class="row ">
                 <div class="col-md-6 col-lg-12">  
@@ -382,7 +383,7 @@ mantiene estructura de `cart_d`.
                 </ul>
             </div>
         {% else %}
-            
+             <!-- no es ninguno de los sistemas de pagos anteriores imprime la imagen del medio de pago --> 
                 
                 {% if checkout.pay.image.size > 0 %}
                     <img src="{{checkout.pay.image }}" 
