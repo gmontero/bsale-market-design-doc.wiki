@@ -15,6 +15,7 @@ Se debe crear un componente llamado facebook_pixel y pegar el siguiente código
   'https://connect.facebook.net/en_US/fbevents.js');
   fbq('init', '{{ site.facebook_pixel_id }}');
   fbq('track', 'PageView');
+  window.INIT.config.pixel = true;
 </script>
 <noscript><img height="1" width="1" style="display:none"
   src="https://www.facebook.com/tr?id={{ site.facebook_pixel_id }}&ev=PageView&noscript=1"
