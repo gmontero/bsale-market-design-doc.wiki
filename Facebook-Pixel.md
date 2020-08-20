@@ -1,6 +1,7 @@
 <sub><sup>[[Home]] > [[Componente]] > [[Componentes SEO]] > Facebook Pixel</sup></sub>
 
 Se debe crear un componente llamado facebook_pixel y pegar el siguiente código
+> Se necesita template versión 4 o superior
 
 ``` js
 {% if site.facebook_pixel_id.size > 0 %}
