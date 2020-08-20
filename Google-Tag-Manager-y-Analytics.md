@@ -2,7 +2,7 @@
 
 Se deben crear 2 componentes, uno que se pega dentro de [[Componente HEAD]] y el otro dentro de [[Componente BODY]]
 
-### tagmanager_head (template `v4` desde Mayo 2019) 
+### tagmanager_head (template `v4` o superior) 
 
 
 ```html
