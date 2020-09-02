@@ -17,6 +17,10 @@ El componente tiene configuraciones que le permite agregar o quitar funcionalida
 | assign modal_terminos_y_condiciones | `true` terminos y condiciones se mostrará como modal, popup<br>`false` terminos y condiciones se mostrará como acordeón |
 | cotizador | `true` oculta botón para comprar y despliega como modal (popup) formulario <br>`false` muestra botón de comprar |
 
+### Términos y Condiciones
+
+Busca el componente `Carro > terminos y condiciones > texto` y edita el texto para definir tus Términos y Condiciones 
+
 ### Formulario Cotizador 
 
 1. Es necesario crear un formulario con el nombre `cotizar`
@@ -26,6 +30,8 @@ El componente tiene configuraciones que le permite agregar o quitar funcionalida
 
 
 ## Componente Completo 
+
+Copia y pega este código para tener la ultima versión del carro en tu template (se necesita Bsale 4.0 o superior)
 
 ```django
 
