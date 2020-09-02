@@ -23,6 +23,8 @@ Busca el componente `Carro > terminos y condiciones > texto` y edita el texto pa
 
 ### Formulario Cotizador 
 
+Al activar el carro como cotizador se ocultan todos los precios. 
+
 1. Es necesario crear un formulario con el nombre `cotizar`
 2. Agregar un **Campo Obligatorio** con el nombre `cotizar productos` de tipo `Area De Texto` y validación `Texto`
 
