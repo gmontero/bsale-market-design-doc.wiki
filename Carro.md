@@ -1,5 +1,5 @@
 > Para ver las variables de  [[Checkout Éxito, click aquí | Checkout Éxito]]
-
+> [[Componente Carro Detalle]]
 
 ## Variantes generales 
 
