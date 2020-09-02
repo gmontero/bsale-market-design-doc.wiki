@@ -1,3 +1,5 @@
+> Para variables ver [[Carro]]
+
 ## Funcionalidades 
 El componente tiene configuraciones que le permite agregar o quitar funcionalidades
 
