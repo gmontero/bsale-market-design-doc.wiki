@@ -195,15 +195,12 @@ Copia y pega este código para tener la ultima versión del carro en tu template
             </div>
             <div class="col-12 col-sm">
                 {% if cotizador %}
-                necesita formulario
                 
                 <!-- Button trigger modal -->
                 <button type="button" data-bs="quote" class="btn btn-primary" data-toggle="modal" data-target="#modalCotizar">
                     Cotizar 
                 </button>
-                <!-- función que crea la lista de producto de la cotización NO BORRAR -->
                 
-
                 <!-- Modal -->
                 <div class="modal fade text-left" id="modalCotizar" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
                     <div class="modal-dialog" role="document">
@@ -215,6 +212,7 @@ Copia y pega este código para tener la ultima versión del carro en tu template
                                 </button>
                             </div>
                             <div class="modal-body">
+                                <!-- formulario -->
                                 {{ "cotizar" | print_form: "Gracias por contáctarnos", "Cotizar", "", false }}
                             </div>
                         </div>
