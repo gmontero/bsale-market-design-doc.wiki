@@ -36,11 +36,10 @@ Al activar el carro como cotizador se ocultan todos los precios.
 Copia y pega este código para tener la ultima versión del carro en tu template (se necesita Bsale 4.0 o superior)
 
 ```django
-
 {% assign discount_format               = "star left"%}
 {% assign terminos_y_condiciones        = true %}
 {% assign modal_terminos_y_condiciones  = false %}
-{% assign cotizador                     = true %}
+{% assign cotizador                     = false %}
 
 {% if items > 0 %}
     {% for item in cart_d %}
@@ -91,7 +90,7 @@ Copia y pega este código para tener la ultima versión del carro en tu template
                         </div>
                     </div><!--row-->
                 </div>
-                <!-- precio --------->
+                <!--------precio --------->
                 <div class="col-12 col-md-6">
                     <div class="row align-items-center">
                         <!-- quantity -->
@@ -110,7 +109,7 @@ Copia y pega este código para tener la ultima versión del carro en tu template
                                 </div>
                             </div>
                         </div>
-                        <!-- quantity:end ------>
+                        <!---- quantity:end ------>
                         <div class="col-6 d-flex align-items-center justify-content-end">
                             {% if cotizador == false %}
                             <strong data-bs="cart.item.finalPrice" class="mr-3">
@@ -138,7 +137,46 @@ Copia y pega este código para tener la ultima versión del carro en tu template
             </div>
             {% endunless %}
             
-            
+            {% comment %}
+                proximamente
+                {% if site.offices.size > 0 %}
+                    <div class="col-12 offset-md-6 col-md-6">
+                        <div class="input-group mb-3">
+                            <div class="input-group-prepend">
+                                <label class="input-group-text" >
+                                    Selecciona Sucursal para Retiro o Despacho
+                                </label>
+                            </div>
+                            
+                            <select class="form-control" data-bs="office" data-info='<div class="alert alert-dark" role="alert">No hay en {sucursal}</div>' >
+                                
+                                <option value="0" selected disabled>Selecciona Sucursal</option>
+                                
+                                <optgroup label="Despacho">
+                                    {% for of in site.offices %}
+                                        {% if of.shipping > 0 %}
+                                            <option value="{{of.id}}" data-info=' {{ of | replace: "=>", ":"}}'>
+                                                {{of.alias}}
+                                            </option>
+                                        {% endif %}
+                                    {% endfor %}
+                                </optgroup>
+                                
+                                <optgroup label="Retiro en tienda">
+                                    {% for of in site.offices %}
+                                        {% if of.storePickup > 0 %}
+                                            <option value="{{of.id}}" data-info=' {{ of | replace: "=>", ":"}}'>
+                                                {{of.alias}}
+                                            </option>
+                                        {% endif %}
+                                    {% endfor %}
+                                </optgroup>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-12" data-bs="office.description"></div>
+                {% endif %}
+            {% endcomment %}
             
             {% if modal_terminos_y_condiciones %}
                 <div class="modal fade" id="modalTerminosYCondiciones" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
@@ -201,28 +239,11 @@ Copia y pega este código para tener la ultima versión del carro en tu template
                 necesita formulario
                 
                 <!-- Button trigger modal -->
-                <button type="button" onclick="cotizar()" class="btn btn-primary" data-toggle="modal" data-target="#modalCotizar">
+                <button type="button" data-bs="quote" class="btn btn-primary" data-toggle="modal" data-target="#modalCotizar">
                     Cotizar 
                 </button>
                 <!-- función que crea la lista de producto de la cotización NO BORRAR -->
-                <script>
-                    function cotizar(){
-                        var productInput = document.getElementById('cotizarproductos')
-                        var cartDetail = "<tr><th style='border: 1px solid;padding:5px 10px'></th><th style='border: 1px solid;padding:5px 10px'>Nombre</th><th style='border: 1px solid'>SKU</th><th style='border: 1px solid;padding:5px 10px'>Cantidad</th></tr>";
-                        for(i=0; Bsale.cart.detail.length > i; i++){
-                            var item = Bsale.cart.detail[i].variant
-                            cartDetail += "<tr><td style='border: 1px solid; padding:5px 10px'>"+(i+1)+"</td><td style='border: 1px solid;padding:5px 10px'>"+ item.name +"</td><td style='border: 1px solid;padding:5px 10px'>" + item.sku+"</td><td style='border: 1px solid;padding:5px 10px;text-align:right'>"+item.cd_q + "</td></tr>"; 
-                        }
-                        console.log(cartDetail)
-                        if(productInput !== null){
-                            productInput.parentNode.firstChild.style.display = "none";
-                            productInput.style.display = "none"
-                            productInput.value = "<table style='border-collapse: separate;'>"+cartDetail+"</table>" 
-                        }else{
-                            console.log('falta el campo "cotizar productos" en el formulario')
-                        }
-                    }
-                </script>
+                
 
                 <!-- Modal -->
                 <div class="modal fade text-left" id="modalCotizar" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
