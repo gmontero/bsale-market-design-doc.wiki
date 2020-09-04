@@ -137,47 +137,6 @@ Copia y pega este código para tener la ultima versión del carro en tu template
             </div>
             {% endunless %}
             
-            {% comment %}
-                proximamente
-                {% if site.offices.size > 0 %}
-                    <div class="col-12 offset-md-6 col-md-6">
-                        <div class="input-group mb-3">
-                            <div class="input-group-prepend">
-                                <label class="input-group-text" >
-                                    Selecciona Sucursal para Retiro o Despacho
-                                </label>
-                            </div>
-                            
-                            <select class="form-control" data-bs="office" data-info='<div class="alert alert-dark" role="alert">No hay en {sucursal}</div>' >
-                                
-                                <option value="0" selected disabled>Selecciona Sucursal</option>
-                                
-                                <optgroup label="Despacho">
-                                    {% for of in site.offices %}
-                                        {% if of.shipping > 0 %}
-                                            <option value="{{of.id}}" data-info=' {{ of | replace: "=>", ":"}}'>
-                                                {{of.alias}}
-                                            </option>
-                                        {% endif %}
-                                    {% endfor %}
-                                </optgroup>
-                                
-                                <optgroup label="Retiro en tienda">
-                                    {% for of in site.offices %}
-                                        {% if of.storePickup > 0 %}
-                                            <option value="{{of.id}}" data-info=' {{ of | replace: "=>", ":"}}'>
-                                                {{of.alias}}
-                                            </option>
-                                        {% endif %}
-                                    {% endfor %}
-                                </optgroup>
-                            </select>
-                        </div>
-                    </div>
-                    <div class="col-12" data-bs="office.description"></div>
-                {% endif %}
-            {% endcomment %}
-            
             {% if modal_terminos_y_condiciones %}
                 <div class="modal fade" id="modalTerminosYCondiciones" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
                     <div class="modal-dialog modal-lg" role="document">
