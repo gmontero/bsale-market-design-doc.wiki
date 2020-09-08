@@ -12,10 +12,14 @@
 
 ## Imágenes 
 
-* **variable_de_imagen:** puede ser el nombre de la imagen a utilizar `imagen.jpg` o una variable que contiene una imagen `{{product.image}}`
+* **variable_de_imagen:** puede ser el nombre de la imagen a utilizar `"imagen.jpg"`(entre comillas) o una variable que contiene una imagen `{{product.image}}`(sin comillas)
 
-```
-{{ variable_de_imagen | image_url: "formato" }}
+```js
+{{ product.image | image_url: "formato" }}
+
+{{ "nombre_image.jpg" | image_url: "formato" }}
+
+{{ "nombre_image.png" | image_url: "formato" }}
 ```
 | formato | dimensiones |
 | ------- | ------------|
