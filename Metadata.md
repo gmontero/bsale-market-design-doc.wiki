@@ -3,7 +3,7 @@
 Este componente debe ponerlo dentro del [[Componente Head]], en el están todas las descripciones necesarias para que tu sitio sea encontrado por **google** y compartido en **redes sociales**.
 
 ```django
-<script>console.log('%cBsale:','padding:3px;color:#fff;background-color:#ff6815', '{{site.cpnId}} | {{site.name}}');</script>
+<script>console.log('%cBsale:','padding:3px;color:#fff;background-color:#ff6815', '{{site.cpnId}} | {{site.name}} ');</script>
 
 <meta name="theme-color" content="#c4c4c4"><!-- color de barra de chrome, por defecto gris-->
 <!-- meta generico -->
@@ -28,13 +28,14 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
     <meta property="og:url" content="{{current_url}}">
     <meta property="og:site_name" content="{{ site.name }}" />
 <!-- robots --> 
-    {% if current_url contains 'bsalemarket.com' or current_url contains '/products' %}
+    {% if current_url contains 'bsalemarket.com' or current_url contains '/products' or product.collections.size <= 0 %}
         <meta name="robots" content="noindex, nofollow" />
     {%elsif current_url contains '/cart' or current_url contains '?search'  %}
         <meta name="robots" content="noindex, follow" />
     {%else%}
         <meta name="robots" content="index, follow" />
     {%endif%}
+    
 <!-- end meta generico -->
 <!-- favicon-->
 {% if site.favicon.size > 0 %}
