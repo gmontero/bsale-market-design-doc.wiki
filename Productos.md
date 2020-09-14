@@ -6,6 +6,7 @@ Cada producto tiene una página particular dentro del sitio que puedes encontrar
 | Código | Descripción |
 | --------------------- | ------------------- |
 | `{{ product.title }}` | Nombre del Producto |
+| `{{ product.collections }}`| `array` Colecciones a la que pertenece el producto |
 | `{{ product.description }}` | Descripción principal del producto |
 | `{{ product.descriptions }}` | `array` [Otras descripciones](#otras-descripciones) del producto |
 | `{{ product.link }}` | url del producto `/product/[nombre-producto]` |
