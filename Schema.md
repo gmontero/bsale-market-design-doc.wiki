@@ -2,13 +2,13 @@
 
 Este componente permite que google pueda gestionar la información de tu sitio web, debe ir dentro del [[Componente Body]] 
 
-## Versión Marzo 2020
+## Versión Septiembre 2020
 
-```
+```django
 <script>
     {{variant | json_encode}}
 </script>
-{% capture collection_description %} {{title}}: {%for product in collection%}{{product.tg_display_name}}{% if forloop.last%}.{%else%}, {%endif%}{%endfor%}{%endcapture%}
+{% capture collection_description %} {{title}}: {%for product in collection%}{{product.title}}{% if forloop.last%}.{%else%}, {%endif%}{%endfor%}{%endcapture%}
 <script type="application/ld+json">
     {
     "@context": "http://schema.org/",
@@ -36,109 +36,88 @@ Este componente permite que google pueda gestionar la información de tu sitio w
             }]
         },
         {%if current_url contains '/product/' %}
-        {% comment %}
-        {
-            "@type": "Product",
-            {% if brand.br_name %}"brand": {"@type": "Thing", "name": "{{ brand.br_name | replace: '"','&#34;'}}"},{% endif %}
-            "name": "{{ product.title | replace: '"','&#34;' }}",
-            "description": "{% if product.description.size > 0 %}{{product.description | strip_html | replace: '"','&#34;'}}{%else%}{{ product.title | replace: '"','&#34;' }}{%endif%}",
-            "url": "{{product.link}}",
-            "image":[{% for i in images %}"{{ i.imagen_url}}" {%unless forloop.last%},{%endunless%}{% endfor %}],
-            "sku": [{% for v in variant %}"{{v.sku}}"{% if forloop.last %}{% else %},{% endif %}{% endfor %}],
-            "offers": {
-                
-                {% if variant.size > 1  and variant.first.finalPrice != variant.last.finalPrice %}
-                    "@type": "AggregateOffer",
-                    "lowPrice":"{{variant.first.finalPrice}}",
-                    "highPrice":"{{variant.last.finalPrice}}",
-                    "offerCount": "{{variant.size}}",
-                {% else %}
-                    "@type": "Offer",
-                    "price": "{{variant.first.finalPrice}}",
-                {% endif %}
-                
-                "priceCurrency": "{{site.currency.isoCode}}",
-                "priceValidUntil": "{{'today' | date: '%Y%m%d'}}",
-                "itemCondition": "https://schema.org/NewCondition",
-                
-                {% assign st  = product.id  | get_product_stock %}
-                {% assign ste = false %}
-                {% for v in variant %}
-                    {% if v.allowNegativeStock > 0 %}{% assign ste = true %}{% break %}{% endif %}
-                    {% if v.unlimitedStock     > 0 %}{% assign ste = true %}{% break %}{% endif %}
-                {% endfor %}
-                "availability": {% if st > 0 or ste == true %}"https://schema.org/InStock"{%else%}"https://schema.org/OutOfStock"{%endif%},
-                
-                "url": "{{product.link}}",
-                "seller": {"@type": "Organization","name": "{{ site.name | replace: '"','&#34;' }}","url": "{{canonical_url}}"}
-            }
-            
-        },
-        {% endcomment %}
-            
-            
-        {% for var in variant %}
-            {
-                {% assign _name = product.title | append:" "| append: var.title | replace: '"','&#34;' %}
-                {% assign _brand = brand.br_name | replace: '"','&#34;' %}
-                "@type": "Product",
-                {% if brand.br_name %}"brand": {"@type": "Thing", "name": "{{_brand}}"},{% endif %}
-                "name": "{{_name}}",
-                "description": "{% if product.description.size > 0 %}{{product.description | strip_html | replace: '"','&#34;'}}{%else%}{{_name}} {{_brand}} {%endif%}",
-                "url": "{{current_url}}",
-                "sku": "{{var.sku}}",
-                "image":[{% for i in images %}"{{i.href}}"{% unless forloop.last %},{% endunless %}{%endfor%}],
-                "offers":{
-                    "@type": "Offer",
-                    "itemCondition": "https://schema.org/NewCondition",
-                    "availability" : {% if var.allowNegativeStock > 0 or var.unlimitedStock > 0 %}"https://schema.org/InStock"{% else %} {% assign st =  var.id | get_stock_variant %}{% if st > 0 %}"https://schema.org/InStock"{%else%}"https://schema.org/OutOfStock"{%endif%}{%endif%},
-                    "price": {{ var.finalPrice }},
-                    "priceCurrency": "{{site.currency.isoCode}}",
-                    "priceValidUntil": "{{'today' | date: '%Y%m%d' | plus: 1}}",
-                    "priceSpecification": [{
-                        "@type":  "PriceSpecification",
-                        "priceCurrency": "{{site.currency.isoCode}}",
-                        "price": {{var.finalPrice}},
-                        "valueAddedTaxIncluded": "http://schema.org/True"
-                    }],
-                    "seller": {"@type": "Organization","name": "{{ site.name | replace: '"','&#34;' }}","url": "{{canonical_url}}"},
-                    "url": "{{current_url}}"
-                }
-            },
-        {% endfor %}
-        
-        
-        {
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-            {% if brand.size > 0 %}
+            {% for var in variant %}
                 {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "item": {
-                        "@id": "{{brand.link}}",
-                        "name": "{{ brand.br_name | replace: '"','&#34;'}}"
+                    {% assign _name = product.title | append:" "| append: var.title | replace: '"','&#34;' %}
+                    {% assign _brand = brand.br_name | replace: '"','&#34;' %}
+                    "@type": "Product",
+                    {% if brand.br_name %}"brand": {"@type": "Thing", "name": "{{_brand}}"},{% endif %}
+                    "name": "{{_name}}",
+                    "description": "{% if product.description.size > 0 %}{{product.description | strip_html | replace: '"','&#34;'}}{%else%}{{_name}} {{_brand}} {%endif%}",
+                    "url": "{{current_url}}",
+                    "sku": "{{var.sku}}",
+                    "image":[{% for i in images %}"{{i.href}}"{% unless forloop.last %},{% endunless %}{%endfor%}],
+                    "offers":{
+                        "@type": "Offer",
+                        "itemCondition": "https://schema.org/NewCondition",
+                        "availability" : {% if var.allowNegativeStock > 0 or var.unlimitedStock > 0 %}"https://schema.org/InStock"{% else %} {% assign st =  var.id | get_stock_variant %}{% if st > 0 %}"https://schema.org/InStock"{%else%}"https://schema.org/OutOfStock"{%endif%}{%endif%},
+                        "price": {{ var.finalPrice }},
+                        "priceCurrency": "{{site.currency.isoCode}}",
+                        "priceValidUntil": "{{'today' | date: '%Y%m%d' | plus: 1}}",
+                        "priceSpecification": [{
+                            "@type":  "PriceSpecification",
+                            "priceCurrency": "{{site.currency.isoCode}}",
+                            "price": {{var.finalPrice}},
+                            "valueAddedTaxIncluded": "http://schema.org/True"
+                        }],
+                        "seller": {"@type": "Organization","name": "{{ site.name | replace: '"','&#34;' }}","url": "{{canonical_url}}"},
+                        "url": "{{current_url}}"
                     }
-                },{
-                    "@type": "ListItem",
-                    "position": 2,
-                    "item": {
-                        "@id": "{{product.link}}",
-                        "name": "{{title | replace: '"','&#34;'}}"
-                    }
-                }
+                },
+            {% endfor %}
+        
+        
+            
+            {% if product.brand.name != '' or product.collections.size > 0 %}
+                {% if product.brand.name != '' %}
+                {
+                    "@type": "BreadcrumbList",
+                    "itemListElement": [
+                        {
+                            "@type": "ListItem",
+                            "position": 1,
+                            "name": "{{ product.brand.name | replace: '"','&#34;'}}",
+                            "item": "{{canonical_url}}{{brand.link}}"
+                        },{
+                            "@type": "ListItem",
+                            "position": 2,
+                            "name": "{{title | replace: '"','&#34;'}}"
+                            
+                        }
+                    ]
+                },
+                {%endif%}
+                {% for collection in product.collections %}
+                    {
+                        "@type": "BreadcrumbList",
+                        "itemListElement": [
+                            {
+                                "@type": "ListItem",
+                                "position": 1,
+                                "name": "{{ collection.name | replace: '"','&#34;'}}",
+                                "item": "{{canonical_url}}{{collection.link}}"
+                            },{
+                                "@type": "ListItem",
+                                "position": 2,
+                                "name": "{{title | replace: '"','&#34;'}}"
+                        
+                            }
+                        ]
+                    },
+                {% endfor%}
             {% else %}
                 {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "item": {
-                        "@id": "{{product.link}}",
-                        "name": "{{product.title | replace: '"','&#34;'}}"
-                    }
-                }
+                        "@type": "BreadcrumbList",
+                        "itemListElement": [
+                            {
+                                "@type": "ListItem",
+                                "position": 1,
+                                "name": "{{product.title | replace: '"','&#34;'}}"
+                                
+                            }
+                        ]
+                },
             {% endif %}
-            ]
-        },
         {% elsif current_url contains '/collection/' or current_url contains '/brand/' %}
         {
             "@type": "ItemList",
@@ -185,10 +164,9 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                 {
                     "@type": "ListItem",
                     "position": 1,
-                    "item": {
-                        "@id": "{{collection.link}}",
-                        "name": "{{title | replace: '"','&#34;'}}"
-                    }
+                    "item": "{{collection.link}}",
+                    "name": "{{title | replace: '"','&#34;'}}"
+                    
                 }
             ]
         },
@@ -222,17 +200,14 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                 {
                     "@type": "ListItem",
                     "position": 1,
-                    "item": {
-                        "@id": "{{canonical_url}}/blog",
-                        "name": "Blog"
-                    }
+                    "item": "{{canonical_url}}/blog",
+                    "name": "Blog"
+                    
                 },{
                     "@type": "ListItem",
                     "position": 2,
-                    "item": {
-                        "@id": "{{article.link}}",
-                        "name": "{{title | replace: '"','&#34;'}}"
-                    }
+                    "name": "{{title | replace: '"','&#34;'}}"
+                    
                 }
             ]
         },
@@ -243,10 +218,8 @@ Este componente permite que google pueda gestionar la información de tu sitio w
                 {
                     "@type": "ListItem",
                     "position": 1,
-                    "item": {
-                        "@id": "{{this.link}}",
-                        "name": "{{ title | replace: '"','&#34;'}}"
-                    }
+                    "name": "{{ title | replace: '"','&#34;'}}"
+                    
                 }
             ]
         },
@@ -262,11 +235,10 @@ Este componente permite que google pueda gestionar la información de tu sitio w
         }
     ]
     }
-
-
-
 </script>
 ```
+
+***
 
 #### versión noviembre 2019
 ```django
