@@ -1,34 +1,50 @@
 Para cargar el robots en tu ecommerce desde ir al menú `diseño` > `archivo` y crear un archivo llamado **robots.txt** en dicho archivo debes pegar el siguiente código. 
 ```django
 {% if canonical_url contains 'bsalemarket' %}
-    User-agent: *  
-    Disallow: /
+User-agent: *  
+Disallow: /
 {% else %}
-    # @Bsale {{'today'| date: '%Y'}}
-    # Agentes 1 
-    User-agent: Googlebot
-    User-agent: Bingbot
-    User-agent: Applebot
-    
-    Allow: /$
-    Allow: /product/*
-    Allow: /collection/*
-    Allow: /brand/*
-    Allow: /sheet/*
-    Allow: /article/*
-    Allow: /blog
-    Allow: /robots.txt
-    Allow: /sitemap.xml
-    Disallow: /
-    
-    # Resto de agentes sólo el home
-    User-agent: *
-    Crawl-delay:120
-    Allow: /$
-    Disallow: /
+# @Bsale {{'today'| date: '%Y'}}
+# Agentes 1 
+{% capture allow %}
+Allow: /$
+Allow: /product/*
+Allow: /collection/*
+Allow: /brand/*
+Allow: /sheet/*
+Allow: /article/*
+Allow: /blog
+Allow: /robots.txt
+Allow: /sitemap.xml
+Disallow: /
+{% endcapture %}
 
-    # Sitemap
-    Sitemap: {{canonical_url}}/sitemap.xml
+User-agent: Googlebot
+{{allow}}   
+
+User-agent: Bingbot
+{{allow}}     
+
+User-agent: Applebot
+{{allow}}     
+
+User-agent: facebookexternalhit
+{{allow}} 
+
+User-agent: Twitterbot
+{{allow}} 
+
+User-agent: Pinterestbot
+{{allow}}     
+
+# Resto de agentes sólo el home
+User-agent: *
+Crawl-delay:120
+Allow: /$
+Disallow: /
+
+# Sitemap
+Sitemap: {{canonical_url}}/sitemap.xml
 {% endif %}
 ```
 > * Si la URL contiene bsalemarket bloquea todos los robots
