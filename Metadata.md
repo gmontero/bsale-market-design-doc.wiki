@@ -3,7 +3,7 @@
 Este componente debe ponerlo dentro del [[Componente Head]], en el están todas las descripciones necesarias para que tu sitio sea encontrado por **google** y compartido en **redes sociales**.
 
 ```django
-<script>console.log('%cBsale:','padding:3px;color:#fff;background-color:#ff6815', '{{site.cpnId}} | {{site.name}} ');</script>
+<script>console.log('%cBsale:','padding:3px;color:#fff;background-color:#ff6815', '{{site.cpnId}} | {{site.name}} | {{product.collections | json_encode}} {{product.collections.size}}');</script>
 
 <meta name="theme-color" content="#c4c4c4"><!-- color de barra de chrome, por defecto gris-->
 <!-- meta generico -->
@@ -39,14 +39,15 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
 <!-- end meta generico -->
 <!-- favicon-->
 {% if site.favicon.size > 0 %}
-    <link rel="icon" type="image/png" sizes="32x32"     href="{{site.favicon | image_url}}">
-    <link rel="icon" type="image/png" sizes="16x16"     href="{{site.favicon | image_url}}">
-    <link rel="icon" type="image/png" sizes="96x96"     href="{{site.favicon | image_url}}">
-    <link rel="icon" type="image/png" sizes="196x196"   href="{{site.favicon | image_url}}">
-    <link rel="apple-touch-icon"      sizes="120x120"   href="{{site.favicon | image_url}}">
-    <link rel="apple-touch-icon"      sizes="180x180"   href="{{site.favicon | image_url}}">
-    <link rel="apple-touch-icon"      sizes="152x152"   href="{{site.favicon | image_url}}">
-    <link rel="apple-touch-icon"      sizes="167x167"   href="{{site.favicon | image_url}}">
+    <!-- desktop favicon -->
+    <link rel="icon" type="image/png" sizes="16x16"     href="{{site.favicon | image_url: "T"}}">
+    <link rel="icon" type="image/png" sizes="32x32"     href="{{site.favicon | image_url: "T"}}">
+    <link rel="icon" type="image/png" sizes="48x48"     href="{{site.favicon | image_url: "T"}}">
+    <!-- android favicon -->
+    <link rel="icon" type="image/png" sizes="192x192"   href="{{site.favicon | image_url: "S"}}">
+    <link rel="icon" type="image/png" sizes="512x512"   href="{{site.favicon | image_url: "L"}}">
+    <!-- apple ios -->
+    <link rel="apple-touch-icon"      sizes="180x180"   href="{{site.favicon | image_url: "S"}}">
 {% else %}
 <script>console.warn('%cBsale:','padding:3px;color:#fff;background-color:#ff6815','no tiene Favicon')</script>
 {% endif %}
