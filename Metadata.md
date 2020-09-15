@@ -3,7 +3,7 @@
 Este componente debe ponerlo dentro del [[Componente Head]], en el están todas las descripciones necesarias para que tu sitio sea encontrado por **google** y compartido en **redes sociales**.
 
 ```django
-<script>console.log('%cBsale:','padding:3px;color:#fff;background-color:#ff6815', '{{site.cpnId}} | {{site.name}} | {{product.collections | json_encode}} {{product.collections.size}}');</script>
+<script>console.log('%cBsale:','padding:3px;color:#fff;background-color:#ff6815', '{{site.cpnId}} | {{site.name}}');</script>
 
 <meta name="theme-color" content="#c4c4c4"><!-- color de barra de chrome, por defecto gris-->
 <!-- meta generico -->
