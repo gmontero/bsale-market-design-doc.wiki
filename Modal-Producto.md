@@ -58,8 +58,21 @@ Las variables dentro de este componente son dinámicas, por lo que sólo llevan 
 
 En Bsale es posible encargar una variante sin stock, para ello:
 
-1. Se debe crear un [[formulario| Formularios]] de nombre `Encargar`.
-2. Se deben agregar los siguientes campos
+1. Crear componente **Modal > encargar producto**
+```django
+<aside class="modal" id="modalOrder" data-bs="modal.order" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-body">
+                <h5>Encargar producto</h5>
+                {{ "Encargar" | print_form: "Gracias por contactarnos", "Encargar", "", "false" }}
+            </div>
+        </div>
+    </div>
+</aside>
+```
+2. Se debe crear un [[formulario| Formularios]] de nombre `Encargar`.
+3. Se deben agregar los siguientes campos
 
 | campo           | tipo  |
 | --------------- | ----- |
@@ -70,20 +83,8 @@ En Bsale es posible encargar una variante sin stock, para ello:
 | e-mail          | campo |
 | mensaje         | area  |
 
-3. Insertar el formulario dentro del modal con el selector `data-bs="modal.order"`
+4. Insertar el componente **Modal > encargar producto** dentro del componente **Producto**
+
 ``` css 
-{{ "encargar" | print_form: "Gracias por contactarnos", "Encargar", "", "false" }}
+{{ 'Modal > encargar producto' | get_component }}
 ``` 
-4. crear componente **Modal > encargar producto**
-```django
-<aside class="modal" id="modalOrder" data-bs="modal.order" tabindex="-1" role="dialog" aria-hidden="true">
-    <div class="modal-dialog" role="document">
-        <div class="modal-content">
-            <div class="modal-body">
-                <h5>Encargar producto</h5>
-                {{ "encargar" | print_form: "Gracias por contactarnos", "Encargar", "", "false" }}
-            </div>
-        </div>
-    </div>
-</aside>
-```
