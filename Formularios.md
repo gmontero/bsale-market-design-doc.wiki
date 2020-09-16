@@ -1,11 +1,15 @@
 <sub><sup>[[Home]] > [[Componente]] > Formulario </sup></sub>
 
 
-* [Plantillas de Formularios](#Plantillas-de-Formularios)
-* [Variables de Formulario](#Variables)
-* [Imprimir Formulario](#Imprimir-Formulario)
-* [Correo de respuesta](#Correo-de-Respuestas)
-* [[Formulario Fecha y Hora]]
+1. [Plantillas de Formularios](#Plantillas-de-Formularios)
+2. [Variables de Formulario](#Variables)
+3. [Imprimir Formulario](#Imprimir-Formulario)
+4. [Correo de respuesta](#Correo-de-Respuestas)
+5. [[Formulario Fecha y Hora]]
+
+## Formularios Especiales
+1. [Encargar](https://github.com/gmontero/bsale-market-design-doc/wiki/Modal-Producto#modal-encargar-modal--encargar-producto)
+2. [Cotización](https://github.com/gmontero/bsale-market-design-doc/wiki/Componente-Carro-Detalle-y-Cotizador#formulario-cotizador)
 
 ## Plantillas de Formularios
 
