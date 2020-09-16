@@ -2,7 +2,13 @@ Bsale no tiene aun soporte para formato de fecha y hora en sus formularios es po
 
 > ### `IMPORTANTE` estos campos no validan si otro cliente haya agendado horas con el mismo horario, no es un sistema de reservas 
 
-1. Crear un formulario el campo `Fecha` validado como texto y el campo `Hora` validado como texto
+1. Crear un formulario con los campos: 
+
+| nombre de campo | validación |
+| ---------- | --------- |
+|**Fecha**| validado como texto|
+|**Hora**| validado como texto|
+
 2. Agregar el siguiente script al archivo _**modificaciones.js**_
 
 
