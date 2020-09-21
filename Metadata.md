@@ -111,8 +111,8 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
         <meta name="twitter:description" content="{{collection_description | truncate: 250, "..."}}" >
         <!-- image -->
         {% if collection.image %}
-            <meta property="og:image" content="{{collection.image | image_url}}"/>
-            <meta name="twitter:image" content="{{collection.image | image_url}}"/>
+            <meta property="og:image" content="{{collection.image | image_url : 'X'}}"/>
+            <meta name="twitter:image" content="{{collection.image | image_url : 'X'}}"/>
         {%else%}
             {% for col in collection %}
                 <meta property="og:image" content="{{col.defaultImage | image_url : 'L'}}"/>
