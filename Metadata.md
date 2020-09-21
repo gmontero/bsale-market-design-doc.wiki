@@ -110,10 +110,15 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
         <meta property="og:description" content="{{collection_description | truncate: 250, "..."}}">
         <meta name="twitter:description" content="{{collection_description | truncate: 250, "..."}}" >
         <!-- image -->
-        {% for col in collection %}
-            <meta property="og:image" content="{{col.defaultImage | image_url : 'L'}}"/>
-            <meta name="twitter:image" content="{{col.defaultImage | image_url : 'L'}}"/>
-        {%endfor%}
+        {% if collection.image %}
+            <meta property="og:image" content="{{collection.image | image_url}}"/>
+            <meta name="twitter:image" content="{{collection.image | image_url}}"/>
+        {%else%}
+            {% for col in collection %}
+                <meta property="og:image" content="{{col.defaultImage | image_url : 'L'}}"/>
+                <meta name="twitter:image" content="{{col.defaultImage | image_url : 'L'}}"/>
+            {%endfor%}
+        {%endif%}
     <!-- end meta brand, collection, search  -->
 {%elsif current_url contains '/form/' %}
     <!-- meta formulario -->
