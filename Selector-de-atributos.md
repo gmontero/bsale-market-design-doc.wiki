@@ -33,11 +33,11 @@ Si el cliente hace clic en un <ins>atributo que este marcado como no disponible<
 
 | Atributo Color | Atributo Talla |
 | -------------- | ---------------|
-| ⚪ Azul (no disponible) <br> ⚪ Rojo  <br> ⚪ Verde  <br> | ⚫ S  <br>⚪ M <br> L <br> |
+| ⚪ Azul (no disponible) <br> ⚪ Rojo  <br> ⚪ Verde  <br> | ⚫ S  <br>⚪ M <br>⚪ L <br> |
 
 Finalmente cuando cuando se seleccione una combinaciones disponible, se evaluará el stock de esta variante, en este caso `Rojo S` y se permitirá agregar al carro o encargar el producto si el stock fuese negativo. 
 
 | Atributo Color | Atributo Talla |
 | -------------- | ---------------|
-| ⚪ Azul <br> ⚫ Rojo  <br> ⚪ Verde  <br> | ⚫ S  <br>⚪ M <br> L <br> |
+| ⚪ Azul <br> ⚫ Rojo  <br> ⚪ Verde  <br> | ⚫ S  <br>⚪ M <br> ⚪ L <br> |
 
