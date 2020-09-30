@@ -41,13 +41,13 @@ No se pueden ocultar diapositivas en su versión mobile o escritorio, si necesit
             <picture>
                 {% if slide.imageMobileUrl.size > 0  and slide.imageUrl.size > 0 %}
                 <!--tiene desktop y mobile -->
-                    <source class="owl-lazy" data-srcset="{{ slide.imageUrl | image_url: 'O' }}" media="(min-width: 1201px)">
-                    <source class="owl-lazy" data-srcset="{{ slide.imageUrl | image_url: 'X' }}" media="(min-width: 801px)">
-                    <source class="owl-lazy" data-srcset="{{ slide.imageUrl | image_url: 'L' }}" media="(min-width: 768px)">
-                    <source class="owl-lazy" data-srcset="{{ slide.imageMobileUrl | image_url: 'L' }}" media="(min-width: 401px)">
-                    <source class="owl-lazy" data-srcset="{{ slide.imageMobileUrl | image_url: 'M' }}" media="(min-width: 241px)">
-                    <source class="owl-lazy" data-srcset="{{ slide.imageMobileUrl | image_url: 'S' }}" media="(min-width: 101px)">
-                    <source class="owl-lazy" data-srcset="{{ slide.imageMobileUrl | image_url: 'T' }}" media="(min-width: 0px)">
+                    <source class="owl-lazy" srcset="{{ slide.imageUrl | image_url: 'T' }}" data-srcset="{{ slide.imageUrl | image_url: 'O' }}" media="(min-width: 1201px)">
+                    <source class="owl-lazy" srcset="{{ slide.imageUrl | image_url: 'T' }}" data-srcset="{{ slide.imageUrl | image_url: 'X' }}" media="(min-width: 801px)">
+                    <source class="owl-lazy" srcset="{{ slide.imageUrl | image_url: 'T' }}" data-srcset="{{ slide.imageUrl | image_url: 'L' }}" media="(min-width: 768px)">
+                    <source class="owl-lazy" srcset="{{ slide.imageMobileUrl | image_url: 'T' }}" data-srcset="{{ slide.imageMobileUrl | image_url: 'L' }}" media="(min-width: 401px)">
+                    <source class="owl-lazy" srcset="{{ slide.imageMobileUrl | image_url: 'T' }}" data-srcset="{{ slide.imageMobileUrl | image_url: 'M' }}" media="(min-width: 241px)">
+                    <source class="owl-lazy" srcset="{{ slide.imageMobileUrl | image_url: 'T' }}" data-srcset="{{ slide.imageMobileUrl | image_url: 'S' }}" media="(min-width: 101px)">
+                    <source class="owl-lazy" srcset="{{ slide.imageMobileUrl | image_url: 'T' }}" data-srcset="{{ slide.imageMobileUrl | image_url: 'T' }}" media="(min-width: 0px)">
                     <img    class="owl-lazy" src="{{ slide.imageUrl | image_url: 'T' }}" title="{{title}}" alt="title">
                 {% elsif slide.imageMobileUrl.size > 0 %}
                 <!--tiene sólo mobile -->
