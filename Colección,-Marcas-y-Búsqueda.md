@@ -105,9 +105,8 @@ Se utiliza:
   * Si el stock es menor a 1 y No permite stock negativo
 
 ```js
-<!-- Etiqueta sin stock (dejar)-->
 {% assign outStock = false %}
-{% if product.classification != 1%}
+{% if product.classification != 1 %}
    {% if product.totalStock < 1 and product.stockControl == 1 %}
       {% if product.allowNegativeStock == 0 %}
          {% assign outStock = true %}
@@ -150,7 +149,7 @@ Se utiliza:
 ```js
 //nueva estructura
 {% assign outStock = false %}
-{% if product.classification != 1%}
+{% if product.classification != 1 %}
    {% if product.totalStock < 1 and product.stockControl == 1 %}
       {% if product.allowNegativeStock == 0 %}
          {% assign outStock = true %}
