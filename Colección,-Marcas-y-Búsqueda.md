@@ -104,6 +104,10 @@ Se utiliza:
   * Si el stock es menor a 1 y controla stock
   * Si el stock es menor a 1 y No permite stock negativo
 
+* Nota: Comportamiento en packs
+  * Si tan solo un producto CONTROLA STOCK dentro del pack, todo el pack pasa a CONTROLAR STOCK. La variable stockControl será igual a 1.
+  * Si tan solo un producto NO PERMITE VENTA CON STOCK NEGATIVO dentro del pack, todo el pack NO PERMITIRÁ LA VENTA CON STOCK NEGATIVO. La variable allowNegativeStock será igual a 0. 
+
 ```js
 {% assign outStock = false %}
 {% if product.classification != 1 %}
