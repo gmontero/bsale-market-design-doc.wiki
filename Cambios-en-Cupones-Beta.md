@@ -1,3 +1,4 @@
+> # aun no liberado 
 ## Problema del calculo
 
 Hoy los cupones estaban funcionando con la lógica de el descuento mayor es el que se aplica. Esto afectaba directamente los cálculos de cupones por dinero, por ejemplo
