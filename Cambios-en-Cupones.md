@@ -191,26 +191,12 @@ En caso de que el cliente trata de ingresar más de un cupón a la compra se pod
 
 ---
 
-### 5. ### Calcular limite del cupón 
+### 5. Calcular limite del cupón 
 
 - Cupón para productos A y B
 - acumulable
 - 50% 
 - descuento máximo $1.000
-
-|Producto | cantidad |precio | desc. | subtotal |
-| --------- | ---------- |------- | ----- | ----------|
-| A            | 2              |$1.000|                  |$2.000| 
-| B            | 1              |$3.000| 5%            | $2.850|
-| C            | 1              |$2.000|                  | $2.000|
-|||||**6.850**|
-
-> * A + B = 4.850 (calculo se hace luego de descuentos automáticos)
-> * 50% > $1.000? (tope de descuento)
-> * 1.225 > $1.000
-> * SI, por tanto cupón se gestiona como si fuera un cupón de dinero $1.000 ya que no se puede descontar más que el tope
-> * Se calcula 1.000 de 4.850 = (1.000*100)/4850
-> * descuento = 20,62% por cada producto válido, 20,62% es el descuento máximo de un producto para que el descuento total no sea mayor a $1.000
 
 |Producto | cantidad |precio | desc. | subtotal | cupón | total |
 | --------- | ---------- |------- | ----- | ----------|--------|-------|
@@ -219,6 +205,57 @@ En caso de que el cliente trata de ingresar más de un cupón a la compra se pod
 | C            | 1              |$2.000|                  | $2.000|no aplica | $2.000|
 |||||**6.850**||**$5.850**|
 
+> * A + B = 4.850 (calculo se hace luego de descuentos automáticos)
+> * 50% > $1.000? (tope de descuento)
+> * 1.225 > $1.000
+> * SI, por tanto cupón se gestiona como si fuera un cupón de dinero $1.000 ya que no se puede descontar más que el tope
+> * Se calcula 1.000 de 4.850 = (1.000*100)/4850
+> * descuento = 20,62% por cada producto válido, 20,62% es el descuento máximo de un producto para que el descuento total no sea mayor a $1.000
+
+
+
+
+### 6. Cupón acumulable
+
+|producto|precio|cant.|desc.|subtotal| cupón 30% | cupón $1.000 | total |
+|----------|------:|-----:|-----:|---------:|-------------:|---------------:|-----:|
+|A            |$15.990|2   |50% |$15.990  |30% `[$4.797]`|3,32% `[$531]`| **$10.662**|
+|B           |$17.700|1   |50% |$8.850  |30% `[$2.655]`|3,32% `[$294]`| **$5.901**|
+|C           |$5.875|1   |10% |$5.288  |30% `[$1.586]`|3,32% `[$176]`| **$3.526**|
+|subtotales |      |     |        |**$30.128** |30% `[$9.038]`|3,32% `[$1.000]`| **$20.089**|
+
+### Porcentajes superan el precio
+
+> * cupón de $25.000 =  `82,98%` de $30.128
+> * cupón de 30% = $9.038 de $30.128
+> ### Cupón de 30% + cupón de $25.000
+> * se aplica 30%
+> * 30% + 82,98% = 112,98%
+> * diferencia con 100% = 12,98%
+> * 82,98% - 12,98% = 70%
+
+|producto|precio|cant.|desc.|subtotal| cupón 30% | cupón $25.000 | total |
+|----------|------:|-----:|-----:|---------:|-------------:|---------------:|-----:|
+|A            |$15.990|2   |50% |$15.990  |30% `[$4.797]`|70% `[$11.193]`| **$0**|
+|B           |$17.700|1   |50% |$8.850  |30% `[$2.655]`|70% `[$6.195]`| **$0**|
+|C           |$5.875|1   |10% |$5.288  |30% `[$1.586]`|70% `[$3.702]`| **$0**|
+|subtotales |      |     |        |**$30.128** |30% `[$9.038]`|70% `[$21.090]`| **$0**|
+
+
+
+> ###  cupón de $25.000 + Cupón de 30%
+> * cupón de $25.000 =  `82,98%` de $30.128
+> * 82,98% + 30% = 112,98%
+> * diferencia con 100% = 12,98%
+> * 30% - 12,98% = 17,02%
+> * porcentaje aplicado del cupon de 30% = 17,02%
+
+|producto|precio|cant.|desc.|subtotal| cupón $25.000 | cupón 30% | total |
+|----------|------:|-----:|-----:|---------:|-------------:|---------------:|-----:|
+|A            |$15.990|2   |50% |$15.990  |82,98% `[$13.269]`|17,02% `[$2.721]`| **$0**|
+|B           |$17.700|1   |50% |$8.850  |82,98% `[$7.344]`|17,02% `[$1.506]`| **$0**|
+|C           |$5.875|1   |10% |$5.288  |82,98% `[$4.388]`|17,02% `[$900]`| **$0**|
+|subtotales |      |     |        |**$30.128** |82,98% `[$25.000]`|17,02% `[$5.128]`| **$0**|
 ## Resumen de un cupón
 
 El resumen de un cupón debe dejar claros todos los parámetros y directrices del cupón
