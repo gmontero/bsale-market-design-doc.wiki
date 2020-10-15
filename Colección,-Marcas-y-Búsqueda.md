@@ -105,21 +105,16 @@ Se utiliza:
   * Si el stock es menor a 1 y No permite stock negativo
 
 ```js
+<!-- Etiqueta sin stock (dejar)-->
 {% assign outStock = false %}
-{% case product.classification %}
-   {% when 0 %}
-      {% if product.totalStock < 1 and product.stockControl == 1 %}
-         {% if product.allowNegativeStock == 0 %}
-            {% assign outStock = true %}
-            <div class="bs-stock">Sin Stock</div>
-         {% endif %}
-      {% endif %}
-   {% when 3 %}
-      {% if product.totalStock < 1 %}
+{% if product.classification != 1%}
+   {% if product.totalStock < 1 and product.stockControl == 1 %}
+      {% if product.allowNegativeStock == 0 %}
          {% assign outStock = true %}
          <div class="bs-stock">Sin Stock</div>
       {% endif %}
-{% endcase %}
+   {% endif %}
+{%endif%}
 ```
 
 > ### Forma antigua `DESCONTINUADA`
@@ -155,20 +150,14 @@ Se utiliza:
 ```js
 //nueva estructura
 {% assign outStock = false %}
-{% case product.classification %}
-   {% when 0 %}
-      {% if product.totalStock < 1 and product.stockControl == 1 %}
-         {% if product.allowNegativeStock == 0 %}
-            {% assign outStock = true %}
-            <div class="bs-stock">Sin Stock</div>
-         {% endif %}
-      {% endif %}
-   {% when 3 %}
-      {% if product.totalStock < 1 %}
+{% if product.classification != 1%}
+   {% if product.totalStock < 1 and product.stockControl == 1 %}
+      {% if product.allowNegativeStock == 0 %}
          {% assign outStock = true %}
          <div class="bs-stock">Sin Stock</div>
       {% endif %}
-{% endcase %}
+   {% endif %}
+{%endif%}
 ``` 
 
 * Cuando se cambia la nueva estructura de la etiqueta sin stock, se debe cambiar la validación que tiene el boton agregar al carro desde colección. 
