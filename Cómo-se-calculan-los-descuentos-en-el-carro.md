@@ -1,4 +1,4 @@
-
+> # Aplica desde lunes 26 de octubre 
 
 # Principios
 
