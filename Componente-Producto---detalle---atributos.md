@@ -27,14 +27,14 @@
             {% if pAttr[1].required > 0 %}
                 <div class="col-md-6">
                     <div class="form-group">
-                        {% if pAttr[1].values.size > 1 %}
+                        
                             <select data-bs="product.attributes" data-info="{{pAttr[0]}}" class="form-control">
                                 <option value="reset" selected disabled>Escoge {{pAttr[0]}}</option>
                                 {% for val in  pAttr[1].values %}
                                     <option value='{{val}}'>{{val}}</option>
                                 {% endfor -%}
                             </select>
-                        {% endif %}
+                        
                     </div>
                 </div>
             {% endif %}
