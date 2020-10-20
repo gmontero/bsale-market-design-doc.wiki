@@ -53,3 +53,9 @@ Cuando este mensaje este desplegado se podrá ver el detalle del error en la con
 
 * **Razón 1:** No existen variantes con dichos atributos, por tanto no se puede agregar al carro
 * **Razón 2:** Existe más de una variante con dichos atributos y por tanto no se puede definir cual agregar al carro. 
+
+## Componente
+
+Puedes revisar la ultima versión del componente acá 
+
+[Componente Producto > Detalle > Atributos](https://github.com/gmontero/bsale-market-design-doc/wiki/Componente-Producto---detalle---atributos)
