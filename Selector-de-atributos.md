@@ -1,7 +1,7 @@
 Los selectores de atributos te permite filtrar la variante de un producto mediante los diferentes atributos que tiene una variante
 
 
-### Ejemplo Producto camisa 
+## Ejemplo Producto camisa 
 
 | variable | atributo color | atributo talla |
 |----------| -------------- |----------------|
@@ -41,3 +41,15 @@ Finalmente cuando cuando se seleccione una combinaciones disponible, se evaluar�
 | -------------- | ---------------|
 | ⚪ Azul <br> ⚫ Rojo  <br> ⚪ Verde  <br> | ⚫ S  <br> ⚪ M <br> ⚪ L |
 
+## Mensajes de error
+
+Si al seleccionar los atributos, la combinación de estos no existe como variante se desplegara el mensaje 
+
+> **_Opción "Atributo 1 Atributo2" No Disponible._**
+>
+> _Por favor seleccione otros atributos del producto_
+
+Cuando este mensaje este desplegado se podrá ver el detalle del error en la consola del navegador. 
+
+* **Razón 1:** No existen variantes con dichos atributos, por tanto no se puede agregar al carro
+* **Razón 2:** Existe más de una variante con dichos atributos y por tanto no se puede definir cual agregar al carro. 
