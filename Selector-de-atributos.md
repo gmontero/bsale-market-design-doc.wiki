@@ -52,10 +52,59 @@ Si al seleccionar los atributos, la combinación de estos no existe como variant
 Cuando este mensaje este desplegado se podrá ver el detalle del error en la consola del navegador. 
 
 * **Razón 1:** No existen variantes con dichos atributos, por tanto no se puede agregar al carro
-* **Razón 2:** Existe más de una variante con dichos atributos y por tanto no se puede definir cual agregar al carro. 
+
+```js
+(0)[]
+```
+* **Razón 2:** Existe más de una variante con dichos atributos y por tanto no se puede definir cual agregar al carro.
+```js
+(2)[{...},{...}]
+``` 
+
+## Error no muestra uno de los atributos
+
+Los selectores de atributos sólo muestran atributos definidos para generar nombre de la variante
+
+Dentro del <ins>tipo de producto</ins> esto se define marcando la opción:
+
+* _¿Utilizar para generar el nombre de la variante?_ **Si**
+
+En la página de producto se puede revisar si los atributos están llegando bien abriendo la consola y escribiendo 
+
+```js
+
+Bsale.products[0].attributes
+
+```
+
+Esto desplegará los atributos de producto en un objeto de javascript, todos los atributos que indiquen `required: 1` se dibujaran como selector 
+
+```js
+
+(3)[{...},{...}]
+0:{name:"color",values:Array(3), required:1}
+1:{name:"talla",values:Array(3), required:1}
+2:{name:"marca",values:Array(2), required:0}
+
+```
+En este caso, por ejemplo sólo se deberian dibujar selectores de <ins>talla</ins> y <ins>color</ins>, marca al no ser required no se dibujará. 
+
+### Importante
+Si tengo un atributo que dice 
+
+_¿Utilizar para generar el nombre de la variante?_ **Si**
+
+Pero que llega como `required: 0` significa que hay un error de configuración
+
+Si al <ins>editar el tipo de producto</ins> esto no se corrige debe ser reportado para revisar el caso
+
+
 
 ## Componente
 
-Puedes revisar la ultima versión del componente acá 
+Si tienes problemas con los selectores y no funcionan como está descrito en este artículo lo mojer es actualizar el componente a su ultima versión.
+
+Puedes revisar la ultima versión del componente acá:
 
 [Componente Producto > Detalle > Atributos](https://github.com/gmontero/bsale-market-design-doc/wiki/Componente-Producto---detalle---atributos)
+
