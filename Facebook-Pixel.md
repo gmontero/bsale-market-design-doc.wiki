@@ -1,5 +1,8 @@
 <sub><sup>[[Home]] > [[Componente]] > [[Componentes SEO]] > Facebook Pixel</sup></sub>
 
+> # ¡Importante!
+> ### _Plugin de navegador como <ins>adblock</ins> o similares realizan un bloqueo de la librería de Facebook pixel_
+
 Se debe crear un componente llamado facebook_pixel y pegar el siguiente código
 > Se necesita template versión 4 o superior
 
