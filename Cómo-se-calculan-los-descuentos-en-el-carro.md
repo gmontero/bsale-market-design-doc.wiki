@@ -15,9 +15,9 @@
 
 
 
-# Principios
 
-### Aplicación del Cupón
+
+# Aplicación del Cupón
 
 El cupón siempre aplica sobre un elemento del carro, sea este un producto, servicio, pack o costo de despacho. 
 
@@ -46,13 +46,13 @@ Los cupones de <ins>Despacho Gratis</ins> sólo pueden ser aplicados sobre el to
 
 
 
-## ¿Cómo se calcula un cupón?
+# ¿Cómo se calcula un cupón?
 
-### 1. El cupón Siempre se calcula como porcentaje
+## 1. El cupón Siempre se calcula como porcentaje
 
 Aun cuando es un cupón sea de <ins>Monto de dinero</ins>, el monto es prorrateado entre los productos en promoción. 
 
-#### A. Si el cupón aplica para todas las compras 
+### A. Si el cupón aplica para todas las compras 
 
 | producto |   precio | cantidad |      cupón de $7.500 |        total |
 | :------: | -------: | :------: | -------------------: | -----------: |
@@ -65,7 +65,7 @@ Aun cuando es un cupón sea de <ins>Monto de dinero</ins>, el monto es prorratea
 * se calcula que porcentaje es `$ 7.500` en `$ 28.139` = `26,65%`
 * se aplica el porcentaje de descuento en todos los productos en promoción
 
-#### B. Si el cupón aplica para productos o colecciones seleccionadas
+### B. Si el cupón aplica para productos o colecciones seleccionadas
 
 |     producto     |   precio | cantidad |      cupón de $7.500 |        total |
 | :--------------: | -------: | :------: | -------------------: | -----------: |
@@ -83,7 +83,7 @@ Aun cuando es un cupón sea de <ins>Monto de dinero</ins>, el monto es prorratea
 
 
 
-### 2. Los Cupones <ins>No son combinables</ins> con "descuentos automáticos"
+## 2. Los Cupones <ins>No son combinables</ins> con "descuentos automáticos"
 
 Es decir que si un producto tiene un "descuento automático" y se aplica un cupón el descuento automático deja de tener validez y es el descuento del cupón el aplicado. 
 
@@ -109,7 +109,7 @@ Es decir que si un producto tiene un "descuento automático" y se aplica un cup�
 
 -----
 
-### 3. Se aplican sobre precio de lista
+## 3. Se aplican sobre precio de lista
 
 El calculo de el cupón es sobre <ins>precio de lista</ins>,es quiere decir, el precio anterior a la aplicación de un descuento automático 
 
@@ -124,7 +124,7 @@ El calculo de el cupón es sobre <ins>precio de lista</ins>,es quiere decir, el 
 
 ----
 
-### 4. Los cupones <ins>pueden ser acumulables</ins> con otros cupones 
+## 4. Los cupones <ins>pueden ser acumulables</ins> con otros cupones 
 Los cupones pueden ser combinados con otros cupones que tengan marcada la opción de <ins>Acumulable con otros cupones</ins>, es necesario que todos los cupones que se intenten combinar permitan acumular el descuento. 
 
 | producto |   precio | cant. |                          descuento |                 cupón 1 |                 cupón 2 |       total |
@@ -137,9 +137,9 @@ Los cupones pueden ser combinados con otros cupones que tengan marcada la opció
 ---
 
 
-### 5. El descuento máximo por cupones no puede ser mayor a 100% por ítem
+## 5. El descuento máximo por cupones no puede ser mayor a 100% por ítem
 
-#### A. Monto de Dinero
+### A. Monto de Dinero
 
 Si el cupón es de tipo monto de dinero y la aplicación de este es mayor a 100%, el monto del descuento es igualado a 100% y la diferencia es perdida por el cliente 
 
@@ -156,7 +156,7 @@ Ejemplo cupón de $ 30.000 sobre los productos A y B
 * Hay una diferencia de $5.031 entre el monto del cupón ($30.000) y el monto que puede descontar el cupón $24.969
 * Como el **producto C** no esta considerado en la promoción la diferencia no puede ser aplicada y es perdida por el cliente. 
 
-#### B. Combinación de Cupones
+### B. Combinación de Cupones
 
 En caso de que se utilicen cupones acumulables la suma de los descuentos por ítem no podrá ser mayor a 100% y en caso de que lo sea sea se restará la diferencia al ultimo cupón aplicado 
 
@@ -178,7 +178,7 @@ En caso de que se utilicen cupones acumulables la suma de los descuentos por ít
 
 -----
 
-### 6. Limites de Aplicación de Cupones 
+## 6. Limites de Aplicación de Cupones 
 
 | Tipo de Cupón   | Compra Mínima      | Descuento Máximo   | Caducidad          |
 | --------------- | ------------------ | ------------------ | ------------------ |
@@ -214,7 +214,7 @@ En caso de que se utilicen cupones acumulables la suma de los descuentos por ít
 
 * **<ins>Descuento Máximo:</ins>**  El descuento total del cupón no podrá ser mayor al monto definido. 
   
-  **Cupón de despacho gratis, pero con un descuento máximo de $4.000**
+  ### Cupón de despacho gratis, pero con un descuento máximo de $4.000**
 
   * Si el costo de despacho es mayor al tope: el precio final es la diferencia
 
@@ -232,7 +232,7 @@ En caso de que se utilicen cupones acumulables la suma de los descuentos por ít
     | Despecho     | $ 5.000  |          |      $ 3.000 |       $ -4.000 |      $     0 |
     |              |          |          | **$ 17.999** |      **Total** | **$ 12.990** |
 
-## Descuento de Medio de pago
+# Descuento de Medio de pago
 
 En Bsale puedes definir descuentos de medios de pago, el calculo del descuento de medio de pago se hace después del calculo de descuentos automáticos o cupones, sin considerar el monto de despacho. 
 
