@@ -7,7 +7,8 @@
   * [3. Se aplican sobre precio de lista](https://github.com/gmontero/bsale-market-design-doc/wiki/C%C3%B3mo-se-calculan-los-descuentos-en-el-carro#3-se-aplican-sobre-precio-de-lista)
   * [4. Los cupones pueden ser acumulables con otros cupones](https://github.com/gmontero/bsale-market-design-doc/wiki/C%C3%B3mo-se-calculan-los-descuentos-en-el-carro#4-los-cupones-pueden-ser-acumulables-con-otros-cupones)
   * [5. El descuento máximo por cupones no puede ser mayor a 100% por ítem](https://github.com/gmontero/bsale-market-design-doc/wiki/C%C3%B3mo-se-calculan-los-descuentos-en-el-carro#5-el-descuento-m%C3%A1ximo-por-cupones-no-puede-ser-mayor-a-100-por-%C3%ADtem)
-  * [6. Limites de Aplicación de Cupones]()
+  * [6. Limites de Aplicación de Cupones](https://github.com/gmontero/bsale-market-design-doc/wiki/C%C3%B3mo-se-calculan-los-descuentos-en-el-carro#6-limites-de-aplicaci%C3%B3n-de-cupones)
+* [Descuento de Medio de pago](https://github.com/gmontero/bsale-market-design-doc/wiki/C%C3%B3mo-se-calculan-los-descuentos-en-el-carro#descuento-de-medio-de-pago)
 
 
 
