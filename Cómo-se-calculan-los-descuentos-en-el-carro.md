@@ -225,7 +225,6 @@ En Bsale puedes definir descuentos de medios de pago, el calculo del descuento d
 |    C     |  $ 1.585 |    2     |   <del>15% `[ $ 476 ]`</del> |            20% `[ $ 634 ]` |      $ 2.563 |
 |          |          |          |                              |                  **Total** | **$ 22.511** |
 |          |          |          |                              |          Medio de pago 2%* |       -$ 450 |
-|          |          |          |                              |                   Despacho |      $ 3.500 |
 |          |          |          |                              |    total - dcto medio pago | **$ 22.061** |
 |          |          |          |                              |                   Despacho |      $ 3.500 |
 |          |          |          |                              |               **Final**    | **$ 25.561** |
