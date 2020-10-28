@@ -216,6 +216,16 @@ En Bsale puedes definir descuentos de medios de pago, el calculo del descuento d
 
 > `*` 2% de 22.511 = 450
 
+
+
+---
+
+
+
+
+
+
+<!-- comentado
 ### Descuento de Despacho por compra mínima
 
 En Bsale puedes definir un monto mínimo sobre el cual es despacho es gratuito. 
@@ -263,3 +273,4 @@ Dicho monto es calculado tras a aplicación de descuentos automáticos o cupones
 |          |          |       |                   Total |                   **$ 21.104** |
 
 >:heavy_check_mark: El subtotal del carro, luego de aplicar el cupón, es `$ 21.104` . Por lo que aplica <ins>despacho gratis</ins>
+-->
