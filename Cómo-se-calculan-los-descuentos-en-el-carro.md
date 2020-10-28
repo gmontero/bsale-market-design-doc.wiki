@@ -197,22 +197,40 @@ En caso de que se utilicen cupones acumulables la suma de los descuentos por ít
       | C            |  $ 1.585 |    2     |          $ 3.170 |                                       |      $ 3.170 |
       |              |          |          | :x: **$ 28.139** |                             **Total** | **$ 28.139** |
 
-      > :x:  **No se aplica el cupón** ya que el monto total de la compra <ins>es menor</ins> a la compra mínima requerida 
+      > :x:  **No se aplica el cupón** ya que <ins>el monto subtotal de la compra es menor</ins> a la compra mínima requerida 
 
     
 
-  * Cupón de $2.500 en producto A por compras mínima de $25.000
+  * Cupón de $2.500 en producto A por compras mínima de $30.000
 
     * | producto     |   precio | cantidad |                        subtotal |                      cupón |        total |
       | :----------- | -------: | :------: | ------------------------------: | -------------------------: | -----------: |
       | A (en promo) | $ 12.999 |    1     |                        $ 12.999 | 19,23%<br /> `[ $ 2.500 ]` |     $ 10.399 |
-      | B            |  $ 3.990 |    3     |                        $ 11.970 |                            |     $ 11.970 |
+      | B            |  $ 3.990 |    4     |                        $ 15.960 |                            |     $ 15.960 |
       | C            |  $ 1.585 |    2     |                         $ 3.170 |                            |      $ 3.170 |
-      |              |          |          | :white_check_mark: **$ 28.139** |                  **Total** | **$ 25.539** |
+      |              |          |          | :heavy_check_mark: **$ 32.129** |                  **Total** | **$ 29.529** |
 
-    * > :heavy_check_mark: **se aplica el cupón** ya que el monto total de la compra es mayor a la compra mínima requerida 
+    * > :heavy_check_mark: **se aplica el cupón** ya que <ins>el monto subtotal de la compra</ins> es mayor a la compra mínima requerida 
 
-* **<ins>Descuento Máximo:</ins>**  El descuento total del cupón no podrá ser mayor al monto definido. Por ejemplo puedo definir un cupón de despacho gratis, pero con un descuento máximo de $10.000, si el costo de despacho de un cliente es de 12.000 el cliente deberá pagar $2.000 (la diferencia)
+* **<ins>Descuento Máximo:</ins>**  El descuento total del cupón no podrá ser mayor al monto definido. 
+  
+  **Cupón de despacho gratis, pero con un descuento máximo de $4.000**
+
+  * Si el costo de despacho es mayor al tope: el precio final es la diferencia
+
+  * | producto     |   precio | cantidad |  subtotal    | cupón despacho |        total |
+    | :----------- | -------: | :------: | -----------: | -------------: | -----------: |
+    | A            | $ 12.999 |    1     |     $ 12.999 |                |     $ 12.999 |
+    | Despecho     | $ 5.000  |          |      $ 5.000 |       $ -4.000 |      $ 1.000 |
+    |              |          |          | **$ 17.999** |      **Total** | **$ 13.990** |
+
+  * Si el costo de despacho es menor al tope: de descuento todo el costo de despacho
+
+  * | producto     |   precio | cantidad |  subtotal    | cupón despacho |        total |
+    | :----------- | -------: | :------: | -----------: | -------------: | -----------: |
+    | A            | $ 12.999 |    1     |     $ 12.999 |                |     $ 12.999 |
+    | Despecho     | $ 5.000  |          |      $ 3.000 |       $ -4.000 |      $     0 |
+    |              |          |          | **$ 17.999** |      **Total** | **$ 12.990** |
 
 ## Descuento de Medio de pago
 
