@@ -1,4 +1,18 @@
-> # Aplica desde lunes 26 de octubre 
+### Índice 
+
+* [Aplicación del Cupón](https://github.com/gmontero/bsale-market-design-doc/wiki/C%C3%B3mo-se-calculan-los-descuentos-en-el-carro#aplicaci%C3%B3n-del-cup%C3%B3n)
+* [Cómo se calcula un cupón](https://github.com/gmontero/bsale-market-design-doc/wiki/C%C3%B3mo-se-calculan-los-descuentos-en-el-carro#c%C3%B3mo-se-calcula-un-cup%C3%B3n)
+  * [1. El cupón siempre se calcula como porcentaje](https://github.com/gmontero/bsale-market-design-doc/wiki/C%C3%B3mo-se-calculan-los-descuentos-en-el-carro#1-el-cup%C3%B3n-siempre-se-calcula-como-porcentaje)
+  * [2. Los Cupones No son combinables con "descuentos automáticos"](https://github.com/gmontero/bsale-market-design-doc/wiki/C%C3%B3mo-se-calculan-los-descuentos-en-el-carro#2-los-cupones-no-son-combinables-con-descuentos-autom%C3%A1ticos)
+  * [3. Se aplican sobre precio de lista](https://github.com/gmontero/bsale-market-design-doc/wiki/C%C3%B3mo-se-calculan-los-descuentos-en-el-carro#3-se-aplican-sobre-precio-de-lista)
+  * [4. Los cupones pueden ser acumulables con otros cupones](https://github.com/gmontero/bsale-market-design-doc/wiki/C%C3%B3mo-se-calculan-los-descuentos-en-el-carro#4-los-cupones-pueden-ser-acumulables-con-otros-cupones)
+  * [5. El descuento máximo por cupones no puede ser mayor a 100% por ítem](https://github.com/gmontero/bsale-market-design-doc/wiki/C%C3%B3mo-se-calculan-los-descuentos-en-el-carro#5-el-descuento-m%C3%A1ximo-por-cupones-no-puede-ser-mayor-a-100-por-%C3%ADtem)
+  * [6. Limites de Aplicación de Cupones]()
+
+
+
+
+
 
 # Principios
 
@@ -163,7 +177,7 @@ En caso de que se utilicen cupones acumulables la suma de los descuentos por ít
 
 -----
 
-### Limites de Aplicación de Cupones 
+### 6. Limites de Aplicación de Cupones 
 
 | Tipo de Cupón   | Compra Mínima      | Descuento Máximo   | Caducidad          |
 | --------------- | ------------------ | ------------------ | ------------------ |
@@ -199,7 +213,7 @@ En caso de que se utilicen cupones acumulables la suma de los descuentos por ít
 
 * **<ins>Descuento Máximo:</ins>**  El descuento total del cupón no podrá ser mayor al monto definido. Por ejemplo puedo definir un cupón de despacho gratis, pero con un descuento máximo de $10.000, si el costo de despacho de un cliente es de 12.000 el cliente deberá pagar $2.000 (la diferencia)
 
-### Descuento de Medio de pago
+## Descuento de Medio de pago
 
 En Bsale puedes definir descuentos de medios de pago, el calculo del descuento de medio de pago se hace después del calculo de descuentos automáticos o cupones, sin considerar el monto de despacho. 
 
