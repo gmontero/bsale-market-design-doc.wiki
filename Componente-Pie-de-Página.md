@@ -2,7 +2,7 @@ El pie de página o footer es un componente de apoyo que se ubica en la parte in
 
 En la definición de `HTML 5` se agregó una etiqueta footer que le indica a los buscares que la información contenida dentro de footer es secundaria, es por ello que se recomienda usar dicha etiqueta para definir el **pie de página**  
 
-En los template de Bsale desde la versión 4 es posible agregar una [[función Agregar desde Colección]], para que dicha función levante un modal indicando que el producto fue agrega puede agregar el componente  [[modal > agregar al carro]] después de la etiqueta `<footer>` en tu pie de página. 
+En los template de Bsale desde la versión 4 es posible agregar una [[función Agregar desde Colección]], para que dicha función levante un modal indicando que el producto fue agrega puede agregar el componente  [[modal > agregar al carro | Modal-Agregar-al-carro]] después de la etiqueta `<footer>` en tu pie de página. 
 
 ```html
 <footer>
