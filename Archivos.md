@@ -1,3 +1,4 @@
+* [[robots.txt]]
 * [[Bsale.js]]
 * [[config.js]]
 * [[script.js]]
