@@ -66,7 +66,9 @@ Sitemap: {{canonical_url}}/sitemap.xml
 ## Test
 
 Puedes revisar si se cargo bien entra a la url de tu web:
-> tusitio.com/robots.txt
+```
+tusitio.com/robots.txt
+```
 
 Además puedes revisarlo en estos sitios:
 * [Testear robots en google](https://www.google.com/webmasters/tools/robots-testing-tool?utm_source=support.google.com/webmasters/&utm_medium=referral&utm_campaign=%206062598)
