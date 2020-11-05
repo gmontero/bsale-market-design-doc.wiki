@@ -1,6 +1,8 @@
 Para cargar el robots en tu ecommerce debes: 
 1. Ir al menú `Tienda en Línea` ➡ `Diseño` ➡ `Archivos` 
-2. Buscar el archivo **_robots.txt_**, si no existe lo puedes crear haciendo clic en el botón ➕ _(nuevo archivo)_. 
+2. Buscar el archivo **_robots.txt_**
+   > Si no existe lo puedes crear haciendo clic en el botón ➕ _(nuevo archivo)_. 
+   >
    > Es importante que el archivo tenga el nombre **_robots.txt_**, no puede tener otro nombre
 3. En dicho archivo debes pegar el siguiente código. 
 
