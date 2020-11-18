@@ -26,14 +26,14 @@ Se utiliza `for` Ejemplo:
 
 ```
 
-| Antiguas   | Nuevas                  | Descripción                          |
-| ---------- | ----------------------- | ------------------------------------ |
-|`td_name`   |`{{article.title}}`      | `string`título del artículo                  |
-|`td_content`|`{{article.content}}`    | `html` contenido del artículo                  |
-|            |`{{article.created}}`| `string`Fecha de creación del artículo |
-|            |`{{article.modify_date}}`|  `string` fecha  e modificación del artículo   |
-|            |`{{article.link}}`       | `string` `enlace` url del artículo                     |
-|            |`{{article.imagen}}`     |  `string` `enlace` imagen predefinida del artículo      |
+| Antiguas   | Nuevas                  | Tipo |Descripción                          |
+| ---------- | ----------------------- | ------|------------------------------ |
+|`td_name`   |`{{article.title}}`      | `string`|Título del artículo                  |
+|`td_content`|`{{article.content}}`    | `html` |Contenido del artículo                  |
+|            |`{{article.created}}`| `string`|Fecha creación del artículo |
+|            |`{{article.modify_date}}`|  `string`| Fecha modificación del artículo   |
+|            |`{{article.link}}`       | `enlace`| url del artículo                     |
+|            |`{{article.imagen}}`     |  `enlace`| imagen predefinida del artículo      |
 
 ## Utilizar un componente blog
 
