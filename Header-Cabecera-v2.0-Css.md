@@ -1,7 +1,7 @@
 ```css
-/*
-menu mobile
--------------------------------------------------*/
+/***************************** 
+menu colors 
+******************************/
 .bs-header{
     background:#eaeaea;
 }
@@ -31,6 +31,30 @@ menu mobile
 .bs-menu-close button{
     background:transparent;
     border-color:transparent;
+}
+
+.bs-menu-lv1:hover,
+.show>.bs-menu-lv1{
+    background:rgba(0,0,0,0.5);
+    color:white;
+}
+
+/***************************** 
+menu mobile 
+******************************/
+.navbar-collapse.collapse,
+.navbar-collapse.collapse.show,
+.navbar-collapse.collapsing {
+    position:fixed !important;
+        top:0;
+        left:0;
+    height:100vh !important;
+    z-index:1000;
+    /*aqui aplica color de fonde del menú*/
+    background: #fff;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.19),0 6px  6px rgba(0,0,0,0.23);
+    transition: all .25s ease;
+
 }
 .navbar-collapse.collapse,
 .navbar-collapse.collapsing{
@@ -375,16 +399,5 @@ menu mobile
     .navbar-expand-xl .bs-menu-lv3{
         border:0 none;
     }
-}
-
-
-/*
-    3. HEADER > colores menu
------------------------------------*/
-
-.bs-menu-lv1:hover,
-.show>.bs-menu-lv1{
-    background:rgba(0,0,0,0.5);
-    color:white;
 }
 ```
