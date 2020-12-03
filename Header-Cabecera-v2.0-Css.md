@@ -1,17 +1,18 @@
 
 ### Nomenclatura
-| Menú | significado |
-|--------------|-------------|
-| lv1 | primer nivel del menú |
-| lv2 | segundo nivel, submenu de lv1 | 
-| lv3 | tercer nivel, submenu de lv2 |
+| Menú | significado | clase|
+|--------------|-------------|--------------|
+| lv1 | primer nivel del menú |`bs-menu-lv1`|
+| lv2 | segundo nivel, submenu de lv1 | `bs-menu-lv2`|
+| lv3 | tercer nivel, submenu de lv2 |`bs-menu-lv3`|
 
 
 ## Archivo Css
 
-1. Crea nuevo archivo llamado `menu.css`
-2. Copia y pega el código
-3. Inserta la librería en el componente `Style CSS` antes de el archivo `modificaciones.css`
+1. Necesita Bootstrap 4 para funcionar
+2. Crea nuevo archivo llamado `menu.css`
+3. Copia y pega el código
+4. Inserta la librería en el componente `Style CSS` antes de el archivo `modificaciones.css`
 ```django
 <!-- style --------------><link rel="stylesheet" media="all" href="{{'style.css'| asset_url }}">
 <!-- menu.css -----------><link rel="stylesheet" media="all" href="{{'menu.css' | asset_url}}">
