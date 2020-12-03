@@ -4,18 +4,20 @@
 | -------- | ----------- |
 |`{{site.logo}}`| logo de la empresa | 
 |`{{site.name}}`| nombre de la empresa | 
-|`{{orderDetail.num_doc_tributario}}`| Número de documento |
-|`{{orderDetail.co_created_at}}`|Fecha Pedido _**aplicar [[Filtros de Fecha]]**_|
-|`{{orderDetail.co_store_pick}}`| `0` Despacho <br/> `1` Retiro en Tienda  |
+|`{{orderDetail.numberDocumentTax}}`| Número de documento |
+|`{{orderDetail.createAtZone}}`|Fecha Pedido _**aplicar [[Filtros de Fecha]]**_|
+|`{{orderDetail.storePick}}`| `0` Despacho <br/> `1` Retiro en Tienda  |
 
 
 ## Información del Cliente (Comprador)
 | variable | significado | 
 | -------- | ----------- |
-|`{{orderDetail.co_name}}`|Nombre|
-|`{{orderDetail.co_last_name}}`| Apellido|
-|`{{orderDetail.co_email}}`|Email|
-|`{{orderDetail.co_phone}}`|Teléfono|
+|`{{orderDetail.name}}`|Nombre|
+|`{{orderDetail.lastName}}`| Apellido|
+|`{{orderDetail.email}}`|Email|
+|`{{orderDetail.phone}}`| Teléfono |
+
+
 
 ## Forma de Entrega 
 
@@ -25,19 +27,24 @@ Si la variable `{{orderDetail.co_store_pick}}` es de valor:
 
 ### Despacho 
 | variable | significado |
-|----------|-------------|
-|`{{orderDetail.co_street}}`|Calle|
-|`{{orderDetail.co_building_num}}`| Departamento u Oficina|
-|`{{orderDetail.co_city_zone}}`||
-|`{{orderDetail.co_shipping_comment}}`| Comentario del cliente |
+|---------|------------|
+|`{{orderDetail.postcode}}`|Código Postal |
+|`{{orderDetail.country}}`| País |
+|`{{orderDetail.state}}`| Estado o Región |
+|`{{orderDetail.city}}`| Ciudad |
+|`{{orderDetail.street}}`| Calle |
+|`{{orderDetail.cityZone}}`|     |
+|`{{orderDetail.number}}`| Número de Calle |
+|`{{orderDetail.buildingNum}}`| Número de Departamente / Oficina |
+|`{{orderDetail.shippingComment`| Comentario de Despacho |
 
 ### Retiro en tienda
 | variable | significado |
 |----------|-------------|
 |`{{orderDetail.shippingReceivable}}`|`boolean`|
 |`{{orderDetail.shippingName}}`| Nombre sistema de Despacho |
-|`{{orderDetail.co_pick_name }}`|Persona que recibe o retira |
-|`{{orderDetail.co_pick_code }}`|RUT o DNI de quien recibe o retira|
+|`{{orderDetail.pickName }}`|Persona que recibe o retira |
+|`{{orderDetail.pickCode }}`|RUT o DNI de quien recibe o retira|
 
 ## Forma de Pago
 | variable | significado |
