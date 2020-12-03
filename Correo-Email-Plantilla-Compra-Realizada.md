@@ -1,6 +1,6 @@
 # Compra Realizada
 
-| variable | significado | 
+| variable | descripción | 
 | -------- | ----------- |
 |`{{ site.logo }}`| logo de la empresa | 
 |`{{ site.name }}`| nombre de la empresa | 
@@ -10,7 +10,7 @@
 
 
 ## Información del Cliente (Comprador)
-| variable | significado | 
+| variable | descripción | 
 | -------- | ----------- |
 |`{{ orderDetail.name }}`|Nombre|
 |`{{ orderDetail.lastName }}`| Apellido|
@@ -21,12 +21,12 @@
 
 ## Forma de Entrega 
 
-Si la variable `{{orderDetail.co_store_pick}}` es de valor: 
+Si la variable `{{ orderDetail.storePick }}` es de valor: 
 * `0` la forma de entrega es despacho
 * `1` la compra es un retiro en tienda
 
 ### Despacho 
-| variable | significado |
+| variable | descripción |
 |---------|------------|
 |`{{ orderDetail.postcode }}`|Código Postal |
 |`{{ orderDetail.country }}`| País |
@@ -38,8 +38,8 @@ Si la variable `{{orderDetail.co_store_pick}}` es de valor:
 |`{{ orderDetail.buildingNum }}`| Número de Departamente / Oficina |
 |`{{ orderDetail.shippingComment }}`| Comentario de Despacho |
 
-### Retiro en tienda
-| variable | significado |
+### Retiro en Tienda
+| variable | descripción |
 |----------|-------------|
 |`{{ orderDetail.shippingReceivable }}`|`boolean`|
 |`{{ orderDetail.shippingName }}`| Nombre sistema de Despacho |
@@ -47,7 +47,7 @@ Si la variable `{{orderDetail.co_store_pick}}` es de valor:
 |`{{ orderDetail.pickCode }}`|RUT o DNI de quien recibe o retira|
 
 ## Forma de Pago
-| variable | significado |
+| variable | descripción |
 |----------|-------------|
 |`{{ orderDetail.payType }}`|Nombre Forma de Pago|
 |`{{ orderDetail.payId }}`|Tipo de entrega si es `2` es Transferencia Bancaria |
@@ -59,8 +59,19 @@ Si la variable `{{orderDetail.co_store_pick}}` es de valor:
 |`{{orderDetail.pay.commonData.PAY_BANK_ACCOUNT}}`|N° de Cuenta|
 |`{{orderDetail.pay.commonData.PAY_BANK_EMAIL}}`|Email cuenta|
 
+| variable | descripción |
+|----------|-------------|
+|`{{ payDetail.payType }}`| Tipo de pago `Crédito` o `Debito`  |
+|`{{ payDetail.quotaType }}`|  `Venta en Cuotas` o `Venta sin Cuotas`  |
+|`{{ payDetail.quotaNumber }}`|  Número de Cuotas  |
+|`{{ payDetail.finalNumberCard }}`| Últimos 4 dígitos de la tarjeta |
+|`{{ payDetail.transactionDate }}`|  Fecha UTC 0  |
+|`{{ payDetail.purchaseOrder }}`|  Código de Compra  |
+|`{{ payDetail.authorizationCode }}`|  Código de autorización  |
+
+
 ## Detalle de la compra
-| variable | significado |
+| variable | descripción |
 |----------|-------------|
 |`{{ cartDetail }}`|`object `Detalle de productos comprados|
 |`{{ orderDetail.totalCart }}`| Precio Total de los Productos |
@@ -72,6 +83,7 @@ Si la variable `{{orderDetail.co_store_pick}}` es de valor:
 ```js
 {% for item in cartDetail %}
    {{item.name}}
+   {{item.sku}}
    {{item.image}}
    {{item.quantity}}
    {{item.value}}
@@ -83,6 +95,7 @@ Si la variable `{{orderDetail.co_store_pick}}` es de valor:
 | variable | significado |
 |----------|-------------|
 |`{{ item.name }}`| Nombre del producto |
+|`{{ item.sku }}`| SKU del producto |
 |`{{ item.image }}`| Imagen del producto |
 |`{{ item.quantity }}`| Cantidad Comprada |
 |`{{ item.value }}`| Precio unitario sin Descuento |
