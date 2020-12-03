@@ -49,16 +49,22 @@ Si la variable `{{ orderDetail.storePick }}` es de valor:
 ## Forma de Pago
 | variable | descripción |
 |----------|-------------|
-|`{{ orderDetail.payType }}`|Nombre Forma de Pago|
-|`{{ orderDetail.payId }}`|Tipo de entrega si es `2` es Transferencia Bancaria |
-| **Transferencia Bancaria**||
-|`{{orderDetail.pay.commonData.ACCOUNT_NAME}}`|Titular|
-|`{{orderDetail.pay.commonData.PAY_BANK_RUT}}`|RUT|
-|`{{orderDetail.pay.commonData.PAY_BANK_TYPE}}`|Tipo de Cuenta|
-|`{{orderDetail.pay.commonData.PAY_BANK_NAME}}`|Nombre de Banco|
-|`{{orderDetail.pay.commonData.PAY_BANK_ACCOUNT}}`|N° de Cuenta|
-|`{{orderDetail.pay.commonData.PAY_BANK_EMAIL}}`|Email cuenta|
+|`{{ orderDetail.pay.name }}`|Nombre Forma de Pago|
+|`{{ orderDetail.pay.id }}`|Tipo de entrega si es `2` es Transferencia Bancaria |
+|`{{ orderDetail.pay.img }}`| `url` Medio de Pago |
+|`{{ orderDetail.pay.commonData }}`| Información de cuenta de transferencia |
 
+### Transferencia Bancaria
+| variable | descripción |
+|----------|-------------|
+|`{{ orderDetail.pay.commonData.ACCOUNT_NAME }}`|Nombre Titular|
+|`{{orderDetail.pay.commonData.PAY_BANK_RUT }}`|RUT|
+|`{{orderDetail.pay.commonData.PAY_BANK_TYPE }}`|Tipo de Cuenta|
+|`{{orderDetail.pay.commonData.PAY_BANK_NAME }}`|Nombre de Banco|
+|`{{orderDetail.pay.commonData.PAY_BANK_ACCOUNT }}`|N° de Cuenta|
+|`{{orderDetail.pay.commonData.PAY_BANK_EMAIL }}`|Email cuenta|
+
+### Tarjeta de Crédito o Debito 
 | variable | descripción |
 |----------|-------------|
 |`{{ payDetail.payType }}`| Tipo de pago `Crédito` o `Debito`  |
@@ -71,6 +77,7 @@ Si la variable `{{ orderDetail.storePick }}` es de valor:
 
 
 ## Detalle de la compra
+
 | variable | descripción |
 |----------|-------------|
 |`{{ cartDetail }}`|`object `Detalle de productos comprados|
