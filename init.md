@@ -5,7 +5,7 @@ init es una estructura json a la que puede acceder entrando a la consola y digit
 
 * [Head](#Componente-Head)
 
-## Componente Head
+## Load Head
 
 ```django
 <script>
@@ -38,7 +38,7 @@ init es una estructura json a la que puede acceder entrando a la consola y digit
 <script>
     window.INIT.products.push({
         "product" : {{ product | json_encode }},
-        "attributes": {{product.attributes | replace: "=>", ":"}},
+        "attributes": {{product.attributes | replace: '=>', ':' | replace: 'nil', 'null'}},
         "variants": {{ variant | json_encode }},
         "related": {
             "name": "Relacionados - {{ title }}",
