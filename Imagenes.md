@@ -101,7 +101,7 @@ Para optimizar mejor la carga de tu sitio Bsale tiene un filtro de tamaño de im
 
 #### ¿Cómo funciona el filtro? 
 ```django
-   <img src="{{ "imagen.jpg" | image_url: "M"}}"
+   <img src="{{ "imagen.jpg" | image_url: "M" }}">
 ```
 > - Se indica utilizando dos puntos `image_url:`
 > - El valor debe ir en Mayúscula y entre comillas `image_url: "M"` 
