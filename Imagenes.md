@@ -98,6 +98,12 @@ Para optimizar mejor la carga de tu sitio Bsale tiene un filtro de tamaño de im
 |  | original | original | `<img src="{{ "imagen.jpg" \| image_url }}">`|
 
 #### ¿Cómo funciona el filtro? 
+```django
+   <img src="{{ "imagen.jpg" \| image_url: "M"}}"
+```
+> - Se indica utilizando dos puntos `image_url:`
+> - El valor debe ir en Mayúscula y entre comillas `image_url: "M"` 
+
 El filtro toma la dimensión más grande, ya sea el ancho o el alto, y según esa dimensión achica la imagen proporcionalmente 
 
 | Tamaño original | Filtro Aplicado | Tamaño final | 
