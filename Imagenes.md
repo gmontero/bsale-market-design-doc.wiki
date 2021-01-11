@@ -78,7 +78,7 @@ Se refiere al ancho y alto de una imagen, <ins>**no hay dimensiones predefinidas
 Trata siempre de subir imágenes de tamaño similar. Bsale no va a restringir que  si quieres subir una imagen de 2000px para un producto y una de 100px para otro, sin embargo esto puede causar que la imagen más pequeña se pixele.
 Si usas también es bueno que subas imágenes de tamaños similares para mantener la uniformidad.
 
-#### Filtros de imagen
+### Filtros de Dimensiones de imagen
 Puede que en ocasiones tengas que utilizar imágenes en diferentes pantallas. Por ejemplo la imagen del producto dentro de su "descripción web" y la misma imagen dentro de la colección a la que fue publicado el producto. 
 
 Para optimizar mejor la carga de tu sitio Bsale tiene un filtro de tamaño de imagen el cualquier te permite cargar una imagen a un tamaño menor del que fue cargado
@@ -86,18 +86,17 @@ Para optimizar mejor la carga de tu sitio Bsale tiene un filtro de tamaño de im
 > - En la descripción web del producto la imagen carga en un tamaño de 1080 x 1080 px
 > - Pero la colección utiliza una grilla de 4 columnas, si consideramos que una pantalla estándar es de 1366px de ancho lo que da que cada columna mide 341.5 de ancho. Por esta razón cargar imágenes de 1080px hace que tu sitio sea más lento. 
 > - Para mejorar la velocidad de carga es mejor cargar una imagen del tamaño adecuado, para esto utilizamos un filtro de imagen
-> >```django 
-> > <img src="{{ "imagen.jpg" | image_url: "M" }}">
-> > ```
+
  
-| Filtro | ancho máximo | alto máximo | 
-|:---:|:---:|:---:|
-| T | 100 | 100 |
-| S | 240 | 240 | 
-| M | 400 | 400 | 
-| L | 800 | 800 | 
-| X | 1200 | 1200 | 
-| O | original | original | 
+| Filtro | ancho máximo | alto máximo | Ejemplo | 
+|:---:|:---:|:---:|---| 
+| T | 100 | 100 |`<img src="{{"imagen.jpg"|image_url:"T"}}">`|
+| S | 240 | 240 |`<img src="{{"imagen.jpg"|image_url:"S"}}">`|
+| M | 400 | 400 |`<img src="{{"imagen.jpg"|image_url:"M"}}">`|
+| L | 800 | 800 |`<img src="{{"imagen.jpg"|image_url:"L"}}">`|
+| X | 1200 | 1200 | `<img src="{{"imagen.jpg"|image_url:"X"}}">`|
+| O | original | original | `<img src="{{"imagen.jpg"|image_url:"O"}}">`|
+|  | original | original | `<img src="{{"imagen.jpg"|image_url}}">`|
 
  
 
