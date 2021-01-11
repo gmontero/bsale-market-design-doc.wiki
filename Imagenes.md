@@ -112,7 +112,7 @@ El filtro toma la dimensión más grande, ya sea el ancho o el alto, y según es
 | `900` x `1080*` | M | `333` x `400*` | 
 | `750*` x `750*` | M | `400*` x `400*` |
 | `300` x `300` | M | `300` x `300`**
-> \* dimensión más grande
+> \* Dimensión más grande<br>
 > \** Si la imagen es de dimensiones menor al tamaño del filtro se mantiene el tamaño original 
 
 
