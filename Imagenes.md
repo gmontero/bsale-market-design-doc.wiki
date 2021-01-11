@@ -15,7 +15,7 @@ Para poder utilizar imágenes debes seguir los siguientes pasos:
 
 2. Llamar a esta imagen dentro de un [[componente | Cómo-usar-Componentes]] o plantilla mediante el filtro liquid `image_url`
    > ```django
-   > <img src="{{ nombre-de-tu-image.png | image_url }}">
+   > <img src="{{ "nombre-de-tu-image.png" | image_url }}">
    > ```
 
 
