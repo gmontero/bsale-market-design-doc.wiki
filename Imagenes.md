@@ -102,9 +102,9 @@ El filtro toma la dimensión mas grande ya sea el ancho o el alto y según eso l
 
 | Tamaño original | Filtro Aplicado | Tamaño final | 
 |:---:|:---:|:---:|
-| 1080 x 600 | M | 400 x 237 | 
-| 900 x 1080 | M | 333 x 400 | 
-| 750 x 750 | M | 400 x 400 | 
+| `1080*` x 600 | M | `400` x 237 | 
+| 900 x `1080*` | M | 333 x `400*` | 
+| `750*` x `750` | M | `400*` x `400*` | 
 
  
 
