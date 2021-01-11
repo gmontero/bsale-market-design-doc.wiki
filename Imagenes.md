@@ -1,6 +1,8 @@
 # Indice
 - [[¿Cómo utilizar imágenes en Bsale?|Imagenes#c%C3%B3mo-utilizar-im%C3%A1genes-en-bsale]]
-  - [[Imágenes cómo Archivos  | Imagenes#1-Imágenes-cómo-archivos]]
+  - [[1. Imágenes cómo Archivos  | Imagenes#1-Imágenes-cómo-archivos]]
+  - [[2. Imágenes relacionadas a contenido | Imagenes#2-imágenes-relacionadas-a-contenido]]
+- [[¿De que tamaño deben ser las imágenes? | Imagenes#de-que-tamaño-deben-ser-las-imágenes]]
 
 
 ## ¿Cómo utilizar imágenes en Bsale?
