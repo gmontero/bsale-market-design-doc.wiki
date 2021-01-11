@@ -83,12 +83,12 @@ Puede que en ocasiones tengas que utilizar imágenes en diferentes pantallas. Po
 
 Para optimizar mejor la carga de tu sitio Bsale tiene un filtro de tamaño de imagen el cualquier te permite cargar una imagen a un tamaño menor del que fue cargado
 #### Por Ejemplo 
-- En la descripción web del producto la imagen carga en un tamaño de 1080 x 1080 px
-- Pero la colección utiliza una grilla de 4 columnas, si consideramos que una pantalla estándar es de 1366px de ancho lo que da que cada columna mide 341.5 de ancho. Por esta razón cargar imágenes de 1080px hace que tu sitio sea más lento. 
-- Para mejorar la velocidad de carga es mejor cargar una imagen del tamaño adecuado, para esto utilizamos un filtro de imagen
-  >```django 
-  > <img src="{{ "imagen.jpg" | image_url: "M" }}">
-  > ```
+> - En la descripción web del producto la imagen carga en un tamaño de 1080 x 1080 px
+> - Pero la colección utiliza una grilla de 4 columnas, si consideramos que una pantalla estándar es de 1366px de ancho lo que da que cada columna mide 341.5 de ancho. Por esta razón cargar imágenes de 1080px hace que tu sitio sea más lento. 
+> - Para mejorar la velocidad de carga es mejor cargar una imagen del tamaño adecuado, para esto utilizamos un filtro de imagen
+> >```django 
+> > <img src="{{ "imagen.jpg" | image_url: "M" }}">
+> > ```
  
 | Filtro | ancho máximo | alto máximo | 
 |:---:|:---:|:---:|
