@@ -100,7 +100,7 @@ Para optimizar mejor la carga de tu sitio Bsale tiene un filtro de tamaño de im
 
 #### ¿Cómo funciona el filtro? 
 ```django
-   <img src="{{ "imagen.jpg" \| image_url: "M"}}"
+   <img src="{{ "imagen.jpg" | image_url: "M"}}"
 ```
 > - Se indica utilizando dos puntos `image_url:`
 > - El valor debe ir en Mayúscula y entre comillas `image_url: "M"` 
@@ -115,6 +115,20 @@ El filtro toma la dimensión más grande, ya sea el ancho o el alto, y según es
 | `300` x `300` | M | `300` x `300`**
 > \* Dimensión más grande<br>
 > \** Si la imagen es de dimensiones menor al tamaño del filtro se mantiene el tamaño original 
+
+### Peso
+Una Imagen para web no debería pesar más de 4mb, si una pesa más de ello puede ser por falta de compresión o formato erróneo. Esto se puede solucionar comprimiendo la imagen en sitio como este: [Comprimir Imagen](https://www.iloveimg.com/es/comprimir-imagen)
+
+### Formato de Imagen
+El formato también puede afectar el peso 
+
+| formato | contenido | 
+|---|---|
+| png | logotipos, imagenes con transparencia | 
+| jpg | fotos, imagenes de productos |
+| gif | animaciones, pesan más | 
+> formatos modernos como webp no estan soportados aun ya que no lo pueden leer dispositivos iOS(iphone/ipad)
+
 
 
 
