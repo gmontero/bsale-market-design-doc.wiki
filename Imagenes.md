@@ -6,7 +6,7 @@
   - [[Dimensiones | Imagenes#dimensiones]]
   - [[Filtros de dimensiones de imagen | Imagenes#filtros-de-dimensiones-de-imagen]]
   - [[Peso | Imagenes#peso]]
-  - [[Formato de imagen | #formato-de-imagen ]]
+  - [[Formato de imagen | Imagenes#formato-de-imagen ]]
 
 
 ## ¿Cómo utilizar imágenes en Bsale?
