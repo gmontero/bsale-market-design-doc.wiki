@@ -3,7 +3,34 @@
 
 Hay diferentes 2 formas de utilizar imágenes en Bsale:
 
-### 1. Imágenes relacionadas a contenido
+### 1. imágenes cómo Archivos 
+Puedes utilizar cualquier imagen cargada desde el menú archivos en cualquier [[componente]] de tu sitio web.
+#### Por ejemplo: 
+> _"Si quiero poner en mi **pie de página (footer)** la imagen del logo de Sercotec y un logotipo de compra segura"_ 
+
+Para poder utilizar  imágenes debes seguir los siguientes pasos:
+1. Subir tus imágenes dentro del menú
+   > `Tienda en línea` > `Diseño` > `Archivos`
+   >
+   >![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/cargar%20imagenes.png)
+   >
+   > Hacer clic en el signo `+`
+   > ![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/subir-imagen.png)
+   > 
+   > Puedes cambiar el nombre de la imagen que estas subiendo, pero recuerdo siempre agregar la extesión del archivo.
+   > > Si es `png` el nombre debe ir como `mi-imagen.png`
+   >
+   >![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/mi-imagen.png)
+
+
+
+2. Llamar a esta imagen dentro de un [[componente | Cómo-usar-Componentes]] o plantilla mediante el filtro liquid `image_url`
+   > ```django
+   > <img src="{{ "nombre-de-tu-image.png" | image_url }}">
+   > ```
+   > - El nombre de la imagen debe ir entre comillas `"nombre-de-tu-imagen.png"`
+
+### 2. Imágenes relacionadas a contenido
 Son imágenes que cargas mediante configuraciones relacionadas a contenido de tu sitio como:
 * [[productos]]
 * [[artículos | Blog y Artículos]]
@@ -14,31 +41,15 @@ Son imágenes que cargas mediante configuraciones relacionadas a contenido de tu
 Estas utilizan variables que son cargadas desde donde se crea este contenido.
 
 #### Por ejemplo: 
-> Para llamar a una imagen de producto, debe cargar la imagen desde la "Descripción web", ir a un componente que se cargue en la plantilla del producto y y llamar a la imagen utilizando su [[variable | productos]].
+> Para llamar a una imagen de producto:
+> - Sebe cargar la imagen desde la "Descripción web"
+> - Ir a un componente que se cargue en la plantilla del producto
+> - Llamar a la imagen utilizando su [[variable | productos]].
 > ```django
 >  <img src="{{ product.defaultImage | image_url }}">
 > ```
 
-### 2. Imágenes Independientes
 
-Cuando se habla de imágenes independiente se hace referencia a imágenes que no se cargan mediante otras configuraciones como "Descripcion web" o "sliders".
-#### Por ejemplo: 
-> "Si quiero poner en mi _pie de página (footer)_ la imagen del logo de Sercotec y un logotipo de compra segura" 
-
-Para poder utilizar  imágenes debes seguir los siguientes pasos:
-1. Subir tus imágenes dentro del menú
-   > `Tienda en línea` > `Diseño` > `Archivos`
-   >
-   >![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/cargar%20imagenes.png)
-   >
-   > hacer clic en el signo `+`
-   > ![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/subir-imagen.png)
-
-
-2. Llamar a esta imagen dentro de un [[componente | Cómo-usar-Componentes]] o plantilla mediante el filtro liquid `image_url`
-   > ```django
-   > <img src="{{ "nombre-de-tu-image.png" | image_url }}">
-   > ```
 
 
 ## ¿De que tamaño deben ser las imágenes? 
