@@ -90,13 +90,13 @@ Para optimizar mejor la carga de tu sitio Bsale tiene un filtro de tamaño de im
  
 | Filtro | ancho máximo | alto máximo | Ejemplo | 
 |:---:|:---:|:---:|---| 
-| T | 100 | 100 |`<img src="{{"imagen.jpg"|image_url:"T"}}">`|
-| S | 240 | 240 |`<img src="{{"imagen.jpg"|image_url:"S"}}">`|
-| M | 400 | 400 |`<img src="{{"imagen.jpg"|image_url:"M"}}">`|
-| L | 800 | 800 |`<img src="{{"imagen.jpg"|image_url:"L"}}">`|
-| X | 1200 | 1200 | `<img src="{{"imagen.jpg"|image_url:"X"}}">`|
-| O | original | original | `<img src="{{"imagen.jpg"|image_url:"O"}}">`|
-|  | original | original | `<img src="{{"imagen.jpg"|image_url}}">`|
+| T | 100 | 100 |`<img src="{{"imagen.jpg" \| image_url: "T"}}">`|
+| S | 240 | 240 |`<img src="{{"imagen.jpg" \| image_url: "S"}}">`|
+| M | 400 | 400 |`<img src="{{"imagen.jpg" \| image_url: "M"}}">`|
+| L | 800 | 800 |`<img src="{{"imagen.jpg" \| image_url: "L"}}">`|
+| X | 1200 | 1200 | `<img src="{{"imagen.jpg" \|image_url: "X"}}">`|
+| O | original | original | `<img src="{{"imagen.jpg" \| image_url: "O"}}">`|
+|  | original | original | `<img src="{{"imagen.jpg" | image_url}}">`|
 
  
 
