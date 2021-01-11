@@ -3,6 +3,8 @@
   - [[1. Imágenes cómo Archivos  | Imagenes#1-Imágenes-cómo-archivos]]
   - [[2. Imágenes relacionadas a contenido | Imagenes#2-imágenes-relacionadas-a-contenido]]
 - [[¿De que tamaño deben ser las imágenes? | Imagenes#de-que-tamaño-deben-ser-las-imágenes]]
+  - [[Dimensiones | Imagenes#dimensiones]]
+  - [[Peso | Imagenes#peso]]
 
 
 ## ¿Cómo utilizar imágenes en Bsale?
@@ -77,6 +79,17 @@ Trata siempre de subir imágenes de tamaño similar. Bsale no va a restringir qu
 Si usas también es bueno que subas imágenes de tamaños similares para mantener la uniformidad.
 
 #### Filtros de imagen
+Puede que en ocasiones tengas que utilizar imágenes en diferentes pantallas. Por ejemplo la imagen del producto dentro de su "descripción web" y la misma imagen dentro de la colección a la que fue publicado el producto. 
+
+Para optimizar mejor la carga de tu sitio Bsale tiene un filtro de tamaño de imagen el cualquier te permite cargar una imagen a un tamaño menor del que fue cargado
+#### Por Ejemplo 
+- En la descripción web del producto la imagen carga en un tamaño de 1080 x 1080 px
+- Pero la colección utiliza una grilla de 4 columnas, si consideramos que una pantalla estándar es de 1366px de ancho lo que da que cada columna mide 341.5 de ancho. Por esta razón cargar imágenes de 1080px hace que tu sitio sea más lento. 
+- Para mejorar la velocidad de carga es mejor cargar una imagen del tamaño adecuado, para esto utilizamos un filtro de imagen
+  >```django 
+  > <img src="{{ "imagen.jpg" | image_url: "M" }}">
+  > ```
+ 
 | Filtro | ancho máximo | alto máximo | 
 |:---:|:---:|:---:|
 | T | 100 | 100 |
