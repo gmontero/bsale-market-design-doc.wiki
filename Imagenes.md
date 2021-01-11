@@ -140,7 +140,7 @@ El formato también puede afectar el peso
 
 
    
-
+## Ver tambien 
 
 - [[filtros de imagen |get-file,--llamar-archivos-e-imagenes-a-tu-plantilla#imágenes]]
 - cómo obtener [[imagenes cuadradas | imagenes-siempre-cuadradas]]
