@@ -86,17 +86,25 @@ Para optimizar mejor la carga de tu sitio Bsale tiene un filtro de tamaño de im
 > - En la descripción web del producto la imagen carga en un tamaño de 1080 x 1080 px
 > - Pero la colección utiliza una grilla de 4 columnas, si consideramos que una pantalla estándar es de 1366px de ancho lo que da que cada columna mide 341.5 de ancho. Por esta razón cargar imágenes de 1080px hace que tu sitio sea más lento. 
 > - Para mejorar la velocidad de carga es mejor cargar una imagen del tamaño adecuado, para esto utilizamos un filtro de imagen
-
  
 | Filtro | ancho máximo | alto máximo | Ejemplo | 
 |:---:|:---:|:---:|---| 
-| T | 100 | 100 |`<img src="{{"imagen.jpg" \| image_url: "T"}}">`|
-| S | 240 | 240 |`<img src="{{"imagen.jpg" \| image_url: "S"}}">`|
-| M | 400 | 400 |`<img src="{{"imagen.jpg" \| image_url: "M"}}">`|
-| L | 800 | 800 |`<img src="{{"imagen.jpg" \| image_url: "L"}}">`|
-| X | 1200 | 1200 | `<img src="{{"imagen.jpg" \|image_url: "X"}}">`|
-| O | original | original | `<img src="{{"imagen.jpg" \| image_url: "O"}}">`|
-|  | original | original | `<img src="{{"imagen.jpg" | image_url}}">`|
+| T | 100 | 100 |`<img src="{{ "imagen.jpg" \| image_url: "T"}}">`|
+| S | 240 | 240 |`<img src="{{ "imagen.jpg" \| image_url: "S"}}">`|
+| M | 400 | 400 |`<img src="{{ "imagen.jpg" \| image_url: "M"}}">`|
+| L | 800 | 800 |`<img src="{{ "imagen.jpg" \| image_url: "L"}}">`|
+| X | 1200 | 1200 | `<img src="{{ "imagen.jpg" \| image_url: "X"}}">`|
+| O | original | original | `<img src="{{ "imagen.jpg" \| image_url: "O"}}">`|
+|  | original | original | `<img src="{{ "imagen.jpg" \| image_url }}">`|
+
+#### ¿Cómo funciona el filtro? 
+El filtro toma la dimensión mas grande ya sea el ancho o el alto y según eso la achica proporcionalmente 
+
+| Tamaño original | Filtro Aplicado | Tamaño final | 
+|:---:|:---:|:---:|
+| 1080 x 600 | M | 400 x 237 | 
+| 900 x 1080 | M | 333 x 400 | 
+| 750 x 750 | M | 400 x 400 | 
 
  
 
