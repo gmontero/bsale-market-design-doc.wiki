@@ -98,13 +98,14 @@ Para optimizar mejor la carga de tu sitio Bsale tiene un filtro de tamaño de im
 |  | original | original | `<img src="{{ "imagen.jpg" \| image_url }}">`|
 
 #### ¿Cómo funciona el filtro? 
-El filtro toma la dimensión mas grande ya sea el ancho o el alto y según eso la achica proporcionalmente 
+El filtro toma la dimensión más grande, ya sea el ancho o el alto, y según esa dimensión la achica la imagen proporcionalmente 
 
 | Tamaño original | Filtro Aplicado | Tamaño final | 
 |:---:|:---:|:---:|
 | `1080*` x 600 | M | `400` x 237 | 
 | 900 x `1080*` | M | 333 x `400*` | 
-| `750*` x `750` | M | `400*` x `400*` | 
+| `750*` x `750*` | M | `400*` x `400*` | 
+> \* dimensión más grande
 
  
 
