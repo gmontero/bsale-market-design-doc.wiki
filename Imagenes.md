@@ -43,6 +43,24 @@ Para poder utilizar  imágenes debes seguir los siguientes pasos:
 
 ## ¿De que tamaño deben ser las imágenes? 
 
+En los templates de  Bsale no hay tamaños predefinidos,  sin embargo te recomendamos los siguiente tamaño para que aproches mejor los formatos de pantalla. 
+
+| imagen | ancho | alto| ratio | formato |
+|---|---:|---:|:---:|---|
+| Productos | 1080px | 1080px | 1:1| Cuadrado | 
+| Slider Principal escritorio | 1920px | 1080px | 16:9 | Apaisado | 
+| Slider Principal Celular | 1080px | 1080px | 1:1 | Cuadrado | 
+| Colección | 1920px | 640px | 21:9 | Apaisado |
+
+| Filtro | ancho máximo | alto máximo | 
+|:---:|:---:|:---:|
+| T | 100 | 100 |
+| S | 240 | 240 | 
+| M | 400 | 400 | 
+| L | 800 | 800 | 
+| X | 1200 | 1200 | 
+| O | original | original | 
+
  
 
 
