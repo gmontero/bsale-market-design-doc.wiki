@@ -6,6 +6,7 @@
   - [[Dimensiones | Imagenes#dimensiones]]
   - [[Filtros de dimensiones de imagen | Imagenes#filtros-de-dimensiones-de-imagen]]
   - [[Peso | Imagenes#peso]]
+  - [[Formato de imagen | #formato-de-imagen ]]
 
 
 ## ¿Cómo utilizar imágenes en Bsale?
@@ -124,10 +125,10 @@ El formato también puede afectar el peso
 
 | formato | contenido | 
 |---|---|
-| png | logotipos, imagenes con transparencia | 
-| jpg | fotos, imagenes de productos |
-| gif | animaciones, pesan más | 
-> formatos modernos como webp no estan soportados aun ya que no lo pueden leer dispositivos iOS(iphone/ipad)
+| `png` | logotipos, imagenes con transparencia | 
+| `jpg` | fotos, imagenes de productos |
+| `gif` | animaciones, pesan más | 
+| webp | **No Soportado**, ya que no lo pueden leer dispositivos iOS | 
 
 
 
