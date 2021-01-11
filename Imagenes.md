@@ -1,9 +1,13 @@
+# Indice
+- [[¿Cómo utilizar imágenes en Bsale?|Imagenes#c%C3%B3mo-utilizar-im%C3%A1genes-en-bsale]]
+  - [[Imágenes cómo Archivos  | Imagenes#1-Imágenes-cómo-archivos]]
+
 
 ## ¿Cómo utilizar imágenes en Bsale?
 
 Hay diferentes 2 formas de utilizar imágenes en Bsale:
 
-### 1. imágenes cómo Archivos 
+### 1. Imágenes cómo Archivos 
 Puedes utilizar cualquier imagen cargada desde el menú archivos en cualquier [[componente]] de tu sitio web.
 #### Por ejemplo: 
 > _"Si quiero poner en mi **pie de página (footer)** la imagen del logo de Sercotec y un logotipo de compra segura"_ 
