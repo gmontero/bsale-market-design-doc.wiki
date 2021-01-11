@@ -4,6 +4,7 @@
   - [[2. Imágenes relacionadas a contenido | Imagenes#2-imágenes-relacionadas-a-contenido]]
 - [[¿De que tamaño deben ser las imágenes? | Imagenes#de-que-tamaño-deben-ser-las-imágenes]]
   - [[Dimensiones | Imagenes#dimensiones]]
+  - [[Filtros de dimensiones de imagen | Imagenes#filtros-de-dimensiones-de-imagen]]
   - [[Peso | Imagenes#peso]]
 
 
