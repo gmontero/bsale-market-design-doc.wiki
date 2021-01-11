@@ -60,15 +60,21 @@ Estas utilizan variables que son cargadas desde donde se crea este contenido.
 
 ## ¿De que tamaño deben ser las imágenes? 
 
-En los templates de  Bsale no hay tamaños predefinidos,  sin embargo te recomendamos los siguiente tamaño para que aproches mejor los formatos de pantalla. 
+En los templates de  Bsale <ins>**no hay tamaños predefinidos**</ins>,  sin embargo te recomendamos los siguiente tamaño para que aproches mejor los formatos de pantalla. 
 
 | imagen | ancho | alto| ratio | formato |
 |---|---:|---:|:---:|---|
 | Productos | 1080px | 1080px | 1:1| Cuadrado | 
 | Slider Principal escritorio | 1920px | 1080px | 16:9 | Apaisado | 
 | Slider Principal Celular | 1080px | 1080px | 1:1 | Cuadrado | 
-| Colección | 1920px | 640px | 21:9 | Apaisado |
+| Cabecera Colección | 1920px | 640px | 21:9 | Apaisado |
 
+### Utiliza imágenes de tamaño similar 
+Trata siempre de subir imágenes de tamaño similar. Bsale no va a restringir que  si quieres subir una imagen de 2000px para un producto y una de 100px para otro, sin embargo esto puede causar que la imagen más pequeña se pixele.
+Si usas también es bueno que subas imágenes de tamaños similares para mantener la uniformidad.
+
+
+## Filtros de imagen
 | Filtro | ancho máximo | alto máximo | 
 |:---:|:---:|:---:|
 | T | 100 | 100 |
