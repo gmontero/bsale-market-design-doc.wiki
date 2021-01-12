@@ -1,3 +1,6 @@
+Para saber como se comportan los usuarios de tu sitio puede crear en analytics un Embudo de conversión o embudo de ventas, Funnel analysis en ingles. 
+Este reporte te permite identificar que paginas de tu sitio ayudan más a tu venta y en cuales puedes mejorar. 
+
 ## Configuración
 
 Para configurar el objetivo debes ir en Analytics a 
@@ -32,4 +35,13 @@ Y llenar la configuración los pasos con los siguientes datos
 | 3 | Carro | `\/cart\/display.*`| |
 | 4 | Checkout | `\/checkout`| | 
 | 5 | Resumen de Carro | `\/checkout\/get_checkout_summary\/.*` | | 
+
+Es configuración te entrega la información sobre 
+1. Cuantos clientes entraron a una colección o búsqueda
+2. Cuantos clientes entraron a un producto 
+3. cuantos clientes entraron al carro 
+4. cuantos clientes llegaron hasta el checkout 
+5. cuantos clientes avanzaron del checkout el resumen de la compra antes de pagar (summary)
+6. Cuantos clientes realizaron una compra exitosa (objetivo: success)
     
+## Reporte
