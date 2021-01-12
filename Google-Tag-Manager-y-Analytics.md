@@ -4,7 +4,7 @@
 1. [[ Crear cuenta | Analytics crear cuenta]]
 2. [[ Habilitad comercio electrónico en analytics | Analytics habilitar comercio electrónico]]
 3. [[ Fijar Objetivos, Configurar Embudo (Funnel) | Analytics configurar embudo, funnel]]
-4. [[Exclusión de tráfico  | Analytics Exclusión de tráfico  ]] 
+4. [[Excluir de tráfico | Analytics Excluir de tráfico  ]] 
 
 ## Componente 
 
