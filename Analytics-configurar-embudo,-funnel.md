@@ -17,10 +17,10 @@
 - [x] Activar Embudo de conversión 
 
 | Paso | Nombre | Pantalla/página | Obligatorio | 
-|:---:|---|---|---|
-| 1 | Collection, Brand or search | `\/(collection|brand)\/.*|\/.*search_text.*` | NO|
-| 2 | Product | `\/product\/.*`| |
-| 3 | Carro | `\/cart\/display.*`| |
-| 4 | Checkout | `\/checkout`| | 
+|:---:|---|---|---|                                 
+| 1 | Collection, Brand or search | `\/(collection\|brand)\\/.*\|\\/.*search_text.*`| NO|
+| 2 | Product | \/product\/.*`| |
+| 3 | Carro | \/cart\/display.*| |
+| 4 | Checkout | \/checkout| | 
 | 5 | Summary | \/checkout\/get_checkout_summary\/.* | | 
     
