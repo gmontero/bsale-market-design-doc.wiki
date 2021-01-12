@@ -22,5 +22,5 @@
 | 2 | Producto | `\/product\/.*`| |
 | 3 | Carro | `\/cart\/display.*`| |
 | 4 | Checkout | `\/checkout`| | 
-| 5 | Compra Exitosa | `\/checkout\/get_checkout_summary\/.*` | | 
+| 5 | Resumen de Carro | `\/checkout\/get_checkout_summary\/.*` | | 
     
