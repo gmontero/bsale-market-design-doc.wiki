@@ -1,9 +1,10 @@
 <sub><sup>[[Home]] > [[Componente]] > [[Componentes SEO]] > Google Tag Manager</sup></sub>
 
 ## Configuración
-1. [[ Habilitad comercio electrónico en analytics]]
-2. [[ Fijar Objetivos, Configurar Funnel]]
-3. [[Limpiar reporte de tráfico]] 
+1. [[ Crear cuenta | Analytics crear cuenta]]
+1. [[ Habilitad comercio electrónico en analytics | Analytics habilitar comercio electrónico]]
+2. [[ Fijar Objetivos, Configurar Embudo (Funnel) | Analytics configurar embudo, funnel]]
+3. [[Limpiar reporte de tráfico | Analytics eliminar error de trafico ]] 
 
 ## Componente 
 
