@@ -13,7 +13,7 @@ Se deben crear 2 componentes, uno que se pega dentro de [[Componente HEAD]] y el
 ### tagmanager_head (template `v4` o superior) 
 
 
-```html
+```django
 {% if site.track_manager_id.size > 0 %}
     <script>
         (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -38,7 +38,7 @@ Se deben crear 2 componentes, uno que se pega dentro de [[Componente HEAD]] y el
 
 ### tagmanager_head (template `v3 o inferior` febrero - 2019)
 
-``` js
+```django
 {% if site.track_manager_id.size > 0 %}
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
