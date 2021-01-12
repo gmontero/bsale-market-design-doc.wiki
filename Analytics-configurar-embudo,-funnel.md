@@ -1,11 +1,11 @@
 Para saber como se comportan los usuarios de tu sitio puede crear en analytics un Embudo de conversión o embudo de ventas, Funnel analysis en ingles. 
-Este reporte te permite identificar que paginas de tu sitio ayudan más a tu venta y en cuales puedes mejorar. 
+Este reporte te permite identificar que páginas de tu sitio ayudan más a tu venta y en cuales puedes mejorar. 
 
 ## Configuración
 
 Para configurar el objetivo debes ir en Analytics a 
 
-`configuración` => `Objetivos`
+`Configuración` => `Objetivos`
 
 Y llenar la configuración los pasos con los siguientes datos 
 
@@ -45,3 +45,8 @@ Es configuración te entrega la información sobre
 6. Cuantos clientes realizaron una compra exitosa (objetivo: success)
     
 ## Reporte
+Para visualizar el reporte debes ir a: 
+
+1. Conversiones
+2. Objetivos
+3. Grafico del Embudo de conversión 
