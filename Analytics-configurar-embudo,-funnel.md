@@ -1,3 +1,12 @@
+## Configuración
+
+Para configurar el objetivo debes ir en Analytics a 
+
+`configuración` => `Objetivos`
+
+Y llenar la configuración los pasos con los siguientes datos 
+
+
 ### 1. Configuración del Objetivo
 - [x] Personalizado
 
