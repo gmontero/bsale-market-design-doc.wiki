@@ -18,9 +18,9 @@
 
 | Paso | Nombre | Pantalla/página | Obligatorio | 
 |:---:|---|---|---|                                 
-| 1 | Collection, Brand or search | `\/(collection\|brand)\/.*\|\/.*search_text.*`| NO|
-| 2 | Product | `\/product\/.*`| |
+| 1 | Colección o búsqueda | `\/(collection\|brand)\/.*\|\/.*search_text.*`| NO|
+| 2 | Producto | `\/product\/.*`| |
 | 3 | Carro | `\/cart\/display.*`| |
 | 4 | Checkout | `\/checkout`| | 
-| 5 | Summary | `\/checkout\/get_checkout_summary\/.*` | | 
+| 5 | Compra Exitosa | `\/checkout\/get_checkout_summary\/.*` | | 
     
