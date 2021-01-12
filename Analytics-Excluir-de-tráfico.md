@@ -7,4 +7,6 @@
 
 ### Lista de dominios a excluir 
 
-
+### Pago facil
+- gw.pagofacil.cl
+- pagofacil.cl
