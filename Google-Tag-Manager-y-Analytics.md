@@ -1,5 +1,9 @@
 <sub><sup>[[Home]] > [[Componente]] > [[Componentes SEO]] > Google Tag Manager</sup></sub>
 
+## Configuración
+
+## Componente 
+
 Se deben crear 2 componentes, uno que se pega dentro de [[Componente HEAD]] y el otro dentro de [[Componente BODY]]
 
 ### tagmanager_head (template `v4` o superior) 
