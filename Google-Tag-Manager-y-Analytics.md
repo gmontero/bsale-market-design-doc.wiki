@@ -1,6 +1,8 @@
 <sub><sup>[[Home]] > [[Componente]] > [[Componentes SEO]] > Google Tag Manager</sup></sub>
 
 ## Configuración
+[[ Habilitad comercio electrónico en analytics]]
+[[ Configurar Funel
 
 ## Componente 
 
