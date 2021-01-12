@@ -2,7 +2,8 @@
 
 ## Configuración
 1. [[ Habilitad comercio electrónico en analytics]]
-2. [[ Configurar Funel]]
+2. [[ Fijar Objetivos, Configurar Funnel]]
+3. [[Limpiar reporte de tráfico]] 
 
 ## Componente 
 
