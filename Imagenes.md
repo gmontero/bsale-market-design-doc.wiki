@@ -165,6 +165,17 @@ Esto resulta en la siguiente tabla
 |  0 | 100px | T | 
 > \* ancho de pantalla 
 
+#### Responsive en Slider
+Los Slider en Bsale te permiten subir 2 imágenes por cada diapositiva, una para imagen de escritorio(desktop) y otra para moviles(mobile)
+Si estas utilizando `new_get_slider` para llamar al slider en la plantilla puedes usar estas variables 
+
+| variable | descripción |
+|---|---|
+| {{ slide.imageUrl }} |	url imagen desktop|
+|{{ slide.imageMobileUrl }}|	url imagen mobile|
+
+Más información [[aquí| Slider Carrusel]]
+
 
 
 ## Mejora de carga Lazyload 
