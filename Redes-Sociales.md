@@ -7,4 +7,4 @@ Dentro de la configuración de tu tienda en línea en Bsale puedes agregar en
 Según las redes que se cargan ahí serán las que se muestren en los componente de: 
 - [[Componente Redes Sociales]]
 - [[Componente WhatsApp]]
-- [[Componente Chat de Facebook]] 
+- [[Componente Chat de Facebook | facebook chat ]] 
