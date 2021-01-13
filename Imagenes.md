@@ -132,6 +132,38 @@ El formato también puede afectar el peso
 | `gif` | animaciones, pesan más | 
 | webp | **No Soportado**, ya que no lo pueden leer dispositivos iOS | 
 
+## Imagen Responsiva
+Una Imagen resposiva (_responsive image /ing_) se refiere a una imagen que se adecua al tamaño de la pantalla. 
+Todos los templates de Bsale son en base a [Bootstrap](https://getbootstrap.com/docs/4.5/content/images/#responsive-images) por lo que transformar una imagen en responsive se debe usar la clase `.img-fluid`
+
+```django
+<img class="img-fluid" src="{{ "image.png" | image_url }}" alt="…" title="...">
+```
+#### Responsive en HTML5
+
+Desde [HTML5](https://developer.mozilla.org/es/docs/HTML/HTML5) se implemento la etiqueta `<source>` que permite informar al navegador web cual imagen cargar según el tamaño de la pantalla que esta usando el usuario. 
+
+```django
+<picture>
+   <source media="(min-width: 1200px)" srcset="{{"image.png" | image_url: "O" }}">
+   <source media="(min-width: 800px)" srcset="{{"image.png" | image_url: "X" }}">
+   <source media="(min-width: 400px)" srcset="{{"image.png" | image_url: "L" }}">
+   <source media="(min-width: 240px)" srcset="{{"image.png" | image_url: "M" }}">
+   <source media="(min-width: 100px)" srcset="{{"image.png" | image_url: "S" }}">
+   <img src="{{ "imageMobile.png" | image_url: "T" }}" loading="lazy" alt="…">
+</picture>
+``` 
+Esto resulta en la siguiente tabla 
+
+| ancho de la pantalla | imagen que carga |
+| desde 1200px  | imagen original |
+| desde 800px hasta 1199px| X | 
+| desde 400px  hasta 799px | L | 
+| desde 240px hasta 399px| M | 
+| desde 100px hasta 239px| S |
+| desde 0 hasta 100px | T |  
+
+
 
 ## Mejora de carga Lazyload 
 Lazyload es un patrón de diseño que permite distribuir el peso de la carga de imágenes de tu sitio web cargándolas sólo cuando van a ser visibles. Esto hace que tu sitio sea más ligero para los navegadores y por tanto más rápido.
