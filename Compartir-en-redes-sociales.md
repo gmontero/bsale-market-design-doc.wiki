@@ -1,10 +1,5 @@
-| template | iconos | 
-| -------- | ------ |
-| **Nuevos** | **[font awesome 5](https://fontawesome.com/)** |
-| _Viejos_ | _[font awesome 4](https://fontawesome.com/v4.7.0/icons/)_ |
-
-
-## Nuevos
+Agrega botones para compartir tu contenido en redes sociales creando un componente llamado `redes sociales > compartir` y pegando el siguiente código. 
+Este componente esta implementado en los templetes en las pantallas de producto y articulo
 ```django
 
 <!-- Variables -->
@@ -98,41 +93,6 @@
        })()
 </script>
 ```
-
-## Antigua
-## Facebook
-
-```html
-<a href="https://www.facebook.com/sharer/sharer.php?u={{current_url}}" target="_blank rel="external nofollow">
-   <i class="fa fa-facebook" aria-hidden="true"></i>
-</a>
-```
-
-### Twitter
-
-```html
-{% capture twitter_tweet%}Mira lo que encontré en {{ 'url' | site}} {{product.title}} a {{product.final_price | money_filter}} {{current_url}}{%endcapture%}
-<a href="https://twitter.com/intent/tweet?text={{twitter_tweet | escape}}" target="_blank" rel="external nofollow">
-   <i class="fa fa-twitter" aria-hidden="true"></i>
-</a>
-```
-
-### Tumblr
-
-```html
-<a title="Compartir en Tumblr" href="http://tumblr.com/widgets/share/tool?canonicalUrl={{current_url}}" target="_blank" rel="external nofollow">
-   <i class="fa fa-tumblr"></i>
-</a>
-```
-
-### Linkedin
-
-```html
-<a title="Compatir en Linkedin" href="https://www.linkedin.com/cws/share?url={{current_url}}" target="_blank" rel="external nofollow">
-   <i class="fa fa-linkedin"></i>
-</a>
-```
-
 
 ## Te podría interesar
 [[Agregar tus redes sociales]]
