@@ -19,7 +19,8 @@ Iconos soportados
    {% assign social_network = element[1] %}
    {% assign rs_title = rrss.title | downcase %}
    {% if rs_title == 'whatsapp' %}
-      <a class="btn-whatsapp"
+      <!-- si es whatsapp carga este boton -->
+      <a class="btn"
                data-bs="chat.whatsapp"
                href="https://api.whatsapp.com/send?phone={{ rrss.value | replace: " ", "" | replace: "+",""}}"
                rel="nofollow noopener noreferrer"  
