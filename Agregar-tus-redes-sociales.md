@@ -1,6 +1,7 @@
 Para mostrar los iconos de las redes sociales se utiliza la fuente [font awesome](https://fontawesome.com/icons?d=gallery&s=brands&m=free)
 
-Iconos soportados
+### Iconos soportados
+
 | red social | icono |
 |------------|-------|
 | facebook | `<i class="fab fa-facebook"></i>`|
