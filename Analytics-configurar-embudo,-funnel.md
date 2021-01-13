@@ -5,7 +5,7 @@ Este reporte te permite identificar que páginas de tu sitio ayudan más a tu ve
 
 Para configurar el objetivo debes ir en Analytics a 
 
-`Configuración` => `Objetivos`
+`Configuración` ⮞ `Objetivos`
 
 Y llenar la configuración los pasos con los siguientes datos 
 
@@ -49,4 +49,4 @@ Para visualizar el reporte debes ir a:
 
 1. Conversiones
 2. Objetivos
-3. Grafico del Embudo de conversión 
+3. Gráfico del Embudo de conversión 
