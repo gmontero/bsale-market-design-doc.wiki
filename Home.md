@@ -6,7 +6,7 @@ Bienvenido a la wiki  para **e-commerce Bsale**.
 
 ## 1. [[Plantillas]]
 
-`Tienda en Línea` ➡ `Diseño` ➡ `Plantillas`
+`Tienda en Línea` ⮞ `Diseño` ⮞ `Plantillas`
 
 Cada template de bsale se construye en base diferentes tipos de plantillas, cada una de estas representa una tipo de página dentro de tu sitio, como por ejemplo: _Colección, Marca, Producto_
 
@@ -15,7 +15,7 @@ Para más información [[Plantillas]]
 
 ## 2. [[Componentes | Componente]]
 
-`Tienda en Línea` ➡ `Diseño` ➡ `Componentes`
+`Tienda en Línea` ⮞ `Diseño` ⮞ `Componentes`
 
 Los componentes son estructuras `html` que construyen las diferentes partes de una [[Plantilla|Plantillas]]. Por ejemplo la **Cabecera** o **Pie de Página** que deben ir en la mayoría de las plantillas.
 
@@ -28,7 +28,7 @@ Para más información ver [[Variables]]
 
 ## 4. [[Archivos]]
 
-`Tienda en Línea` ➡ `Diseño` ➡ `Archivos`
+`Tienda en Línea` ⮞ `Diseño` ⮞ `Archivos`
 
 Los archivos son todos los documentos necesarios para darle funcionalidad y estilos a tu template, en este menú se deben alojar todos los archivos `js`, `css` e imagenes<sup>1</sup>  que utilices en la construcción de tu template.
 
