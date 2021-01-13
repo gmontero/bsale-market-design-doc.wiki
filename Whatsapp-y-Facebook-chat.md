@@ -1,4 +1,10 @@
-## facebook y whatsapp
+## Componente `redes sociales > chat`
+En los templates de Bsale hay un componente que te permite colocar un chat para facebook y whatsapp el cual abre una nueva pestaña en la que el usuario puede enviar preguntas a la tienda 
+
+> ### Si agregaste el componente [[facebook chat]] copia el código que dice **`Sólo Whatsapp`**
+
+
+### facebook y whatsapp
 
 ```django
 <aside class="bs-chat">
@@ -31,7 +37,7 @@
 </aside>
 ```
 
-## Sólo whatsapp
+### Sólo whatsapp
 
 ```django
 <aside class="bs-chat">
