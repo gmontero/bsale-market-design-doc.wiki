@@ -155,14 +155,15 @@ Desde [HTML5](https://developer.mozilla.org/es/docs/HTML/HTML5) se implemento la
 ``` 
 Esto resulta en la siguiente tabla 
 
-| ancho de la pantalla | imagen que carga |
-|---|---|
-| desde 1200px  | imagen original |
-| desde 800px hasta 1199px| X | 
-| desde 400px  hasta 799px | L | 
-| desde 240px hasta 399px| M | 
-| desde 100px hasta 239px| S |
-| desde 0 hasta 100px | T |  
+| Desde* | Hasta* | imagen que carga |
+|---:|---:|:---:|
+| 1200px | más grande | imagen original |
+| 800px | 1199px| X | 
+| 400px  |799px | L | 
+| 240px | 399px| M | 
+| 100px | 239px| S |
+|  0 | 100px | T | 
+> \* ancho de pantalla 
 
 
 
