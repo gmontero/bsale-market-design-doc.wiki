@@ -7,6 +7,7 @@
   - [[Filtros de dimensiones de imagen | Imagenes#filtros-de-dimensiones-de-imagen]]
   - [[Peso | Imagenes#peso]]
   - [[Formato de imagen | Imagenes#formato-de-imagen ]]
+- [[ Imagen Responsiva | Imagenes#imagen-responsiva]]
 - [[Mejora de carga Lazyload | Imagenes#mejora-de-carga-lazyload ]]
 
 
