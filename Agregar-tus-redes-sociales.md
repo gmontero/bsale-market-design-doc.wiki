@@ -12,24 +12,24 @@ Iconos soportados
 | linkedin | `<i class="fab fa-linkedin"></i>`|
 
 
-## Font awesome 5 (template nuevos)
+## Componente Redes Sociales 
 
 ```django
 {% for rrss in site.social_networks %}
    {% assign social_network = element[1] %}
    {% assign rs_title = rrss.title | downcase %}
    {% if rs_title == 'whatsapp' %}
-      <a class="btn d-none d-sm-inline-block" 
-         href="https://web.whatsapp.com/send?phone={{ rrss.value | replace: "+", ""}}"
-         target="_blank" title="enviar whatsapp" rel="me nofollow">
-            <i class="fab fa-{{ rs_title }} fa-2x" aria-hidden="true"></i>
-      </a>
-      <a class="btn d-inline-block d-sm-none" 
-         href="https://api.whatsapp.com/send?phone={{ rrss.value | replace: "+", ""}}"
-         target="_blank" title="enviar whatsapp" rel="me nofollow">
-            <i class="fab fa-{{ rs_title }} fa-2x" aria-hidden="true"></i>
-      </a>
+      <a class="btn-whatsapp"
+               data-bs="chat.whatsapp"
+               href="https://api.whatsapp.com/send?phone={{ rrss.value | replace: " ", "" | replace: "+",""}}"
+               rel="nofollow noopener noreferrer"  
+               target="_blank" 
+               title="Mandanos un Whatsapp"
+               >
+                <i class="fab fa-whatsapp"></i>
+            </a>
    {%else%}
+      <!-- si no es whatsapp dibuja la red social --> 
       <a class="btn" href="{{ rrss.value }}"  target="_blank" title="visitanos en {{rrss.title}}" rel="me nofollow">
          <i class="fab fa-{{ rs_title }} fa-2x" aria-hidden="true"></i>
       </a>
