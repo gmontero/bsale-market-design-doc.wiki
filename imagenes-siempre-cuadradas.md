@@ -1,69 +1,69 @@
 
-## en la colección
+## Implementación
 
 ```html
-    <div class="img-square">
+    <div class="bs-img-square">
         <picture>
-            <img src="{{col.image}}" alt="">
+            <img src="{{ "imagen.jpg" | image_url }}" alt="">
         </picture>
     </div>
 ```
 
-## en css
+## Estilos CSS 
+
+> Si usas un template desde versión 4 o superiores no es necesario copiar este código pues ya esta cargado en tu template. 
 
 ```css
-/*img cuadrada */
-.img-square{
-  width:100%;
-  position:relative;
+/*********************************************** 
+          img cuadrada 
+************************************************/
+ .bs-img-square {
+	 width: 100%;
+	 position: relative;
 }
-.img-square:after{
-  content:"";
-  display:block;
-  padding-bottom:100%;
+ .bs-img-square::after {
+	 content: "";
+	 display: block;
+	 padding-bottom: 100%;
 }
-.img-square picture{
-   position:absolute;
-   width:100%;
-   height:100%;
-   overflow:hidden;
-   display:flex;
-   justify-content:center;
-   align-items:center;  
+ .bs-img-square picture {
+	 position: absolute;
+	 width: 100%;
+	 height: 100%;
+	 overflow: hidden;
+	 display: flex;
+	 justify-content: center;
+	 align-items: center;
 }
-.img-square  picture img{
-  width:100%;
-  height:100%;
-  object-fit:contain;
-  -o-object-fit:contain;
+ .bs-img-square picture img {
+	 width: 100%;
+	 height: 100%;
+	 object-fit: contain;
+	 -o-object-fit: contain;
 }
-/* helper*/
-/*imagen formato 4/3 */
-.img-square.vertical:after{
-  padding-bottom:75%;
+ .bs-img-square.vertical::after {
+	 padding-bottom: 125%;
 }
-/*imagen formato 3/4 */
-.img-square.horizontal:after{
-  padding-bottom:125%;
+ .bs-img-square.horizontal::after {
+	 padding-bottom: 75%;
 }
-
-/*imagen formato cover (ocupa todo el espacio del cuadro) */
-.img-square.cover picture img{
-   object-fit:cover;
-  -o-object-fit:cover;
+ .bs-img-square.cover picture img {
+	 object-fit: cover;
+	 -o-object-fit: cover;
 }
-
-/* internet explorer 10+ */
-@media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
-  .img-square  picture {
-    display:table-cell;
-    align-items:center;
-    vertical-align: middle;
-  }
-  .img-square  picture img{
-    position:relative;
-    width:100%;
-    height:auto;
-  }
+ @media all and (-ms-high-contrast: none), (-ms-high-contrast: active) {
+	 .bs-img-square picture {
+		 display: flex;
+		 align-items: center;
+		 justify-content: center;
+		 display: -ms-flexbox;
+		 -ms-flex-line-pack: center;
+		 -ms-flex-pack: center;
+	}
+	 .bs-img-square picture img {
+		 position: relative;
+		 max-width: 100%;
+		 height: auto;
+	}
 }
 ```
