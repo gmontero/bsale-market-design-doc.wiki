@@ -7,7 +7,7 @@
   - [[Filtros de dimensiones de imagen | Imagenes#filtros-de-dimensiones-de-imagen]]
   - [[Peso | Imagenes#peso]]
   - [[Formato de imagen | Imagenes#formato-de-imagen ]]
-- [[Mejora de carga Lazyload | Imagenes#mormato-de-carga-lazyload ]]
+- [[Mejora de carga Lazyload | Imagenes#formato-de-carga-lazyload ]]
 
 
 ## ¿Cómo utilizar imágenes en Bsale?
