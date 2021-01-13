@@ -14,7 +14,7 @@ Iconos soportados
 
 ## Font awesome 5 (template nuevos)
 
-```html
+```django
 {% for rrss in site.social_networks %}
    {% assign social_network = element[1] %}
    {% assign rs_title = rrss.title | downcase %}
