@@ -5,6 +5,6 @@ Dentro de la configuración de tu tienda en línea en Bsale puedes agregar en
 <kbd>![redes sociales](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/tienda_redesSociales.png)</kbd>
 
 Según las redes que se cargan ahí serán las que se muestren en los componente de: 
-- [[Componente Redes Sociales]]
+- [[Componente Redes Sociales | Agregar tus redes sociales ]]
 - [[Componente WhatsApp]]
 - [[Componente Chat de Facebook | facebook chat ]] 
