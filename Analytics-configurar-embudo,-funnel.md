@@ -5,7 +5,7 @@ Este reporte te permite identificar que páginas de tu sitio ayudan más a tu ve
 
 Para configurar el objetivo debes ir en Analytics a 
 
-`Configuración` ⮞ `Objetivos`
+`Administrar` ⮞ `Objetivos`
 
 Y llenar la configuración los pasos con los siguientes datos 
 
