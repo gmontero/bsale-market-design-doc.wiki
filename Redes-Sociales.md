@@ -5,9 +5,9 @@ Dentro de la configuración de tu tienda en línea en Bsale puedes agregar en
 <kbd>![redes sociales](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/tienda_redesSociales.png)</kbd>
 
 ### Importante: 
-1. En caso de redes sociales pega el url completa de tu cuenta
+1. En caso de redes sociales
+   > Debes pegar  la url de tu cuenta completa, por ejemplo:
 
-Por ejemplo:
 | nombre de red social | Url o ID |
 |---|---|
 | instagram | https://instagram.com/miUsuario |
