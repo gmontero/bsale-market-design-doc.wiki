@@ -7,6 +7,7 @@
   - [[Filtros de dimensiones de imagen | Imagenes#filtros-de-dimensiones-de-imagen]]
   - [[Peso | Imagenes#peso]]
   - [[Formato de imagen | Imagenes#formato-de-imagen ]]
+- [[Mejora de carga Lazyload | Imagenes#mormato-de-carga-lazyload ]]
 
 
 ## ¿Cómo utilizar imágenes en Bsale?
@@ -131,10 +132,44 @@ El formato también puede afectar el peso
 | webp | **No Soportado**, ya que no lo pueden leer dispositivos iOS | 
 
 
+## Mejora de carga Lazyload 
+Lazyload es un patrón de diseño que permite distribuir el peso de la carga de imágenes de tu sitio web cargándolas sólo cuando van a ser visibles. Esto hace que tu sitio sea más ligero para los navegadores y por tanto más rápido.
 
+### Native Lazyload
 
+Los navegadores más modernos reconocen la propiedad `loading` de una imagen 
+#### Imagen
+```django
+<img src="{{ "image.png" | image_url }}" loading="lazy" alt="…">
+``` 
+
+#### Imagen responsiva 
+```django
+<picture>
+   <source media="(min-width: 800px)" srcset="{{"image.png" | image_url: "L" }}">
+   <img src="{{ "imageMobile.png" | image_url: "M" }}" loading="lazy" alt="…">
+</picture>
+``` 
+
+Liberia Vanilla Lazyload
+Los templates en Bsale cargan por defecto una libreria para los navegadores que no soportan native lazyload 
  
+#### Imagen
+```django
+<img class="lazy" src="{{ "image.png" | image_url: "T" }}" data-src="{{ "image.png" | image_url: "M" }}"  alt="…">
+``` 
+- cargara primero la imagen T
+- cuando la imagen sea visible para el usuario cargara la imagen M
 
+#### Imagen responsiva 
+```django
+<picture>
+   <source media="(min-width: 800px)" data-srcset="{{"image.png" | image_url: "L" }}">
+   <img class="lazy" data-srcset="{{ "imageMobile.png" | image_url: "M" }}" loading="lazy" alt="…">
+</picture>
+```
+
+<img alt="A lazy image" class="lazy" src="lazy-lowQuality.jpg" data-src="lazy.jpg" />
 
  
 
