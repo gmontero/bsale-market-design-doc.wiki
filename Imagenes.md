@@ -151,15 +151,15 @@ Los navegadores más modernos reconocen la propiedad `loading` de una imagen
 </picture>
 ``` 
 
-Liberia Vanilla Lazyload
+### Liberia Vanilla Lazyload
 Los templates en Bsale cargan por defecto una libreria para los navegadores que no soportan native lazyload 
  
 #### Imagen
 ```django
 <img class="lazy" src="{{ "image.png" | image_url: "T" }}" data-src="{{ "image.png" | image_url: "M" }}"  alt="…">
 ``` 
-- cargara primero la imagen T
-- cuando la imagen sea visible para el usuario cargara la imagen M
+- cargara primero la imagen **`T`**
+- cuando la imagen sea visible para el usuario cargara la imagen **`M`**
 
 #### Imagen responsiva 
 ```django
@@ -168,10 +168,12 @@ Los templates en Bsale cargan por defecto una libreria para los navegadores que 
    <img class="lazy" data-srcset="{{ "imageMobile.png" | image_url: "M" }}" loading="lazy" alt="…">
 </picture>
 ```
+más información sobre la libreria en: [vanilla-lazyload](https://github.com/verlok/vanilla-lazyload)
 
-<img alt="A lazy image" class="lazy" src="lazy-lowQuality.jpg" data-src="lazy.jpg" />
+### Slider
+Los slider tiene su propio sistema de lazyload que ya esta estructurado en los componente.
+- [[Slider Carrusel]]
 
- 
 
 
    
