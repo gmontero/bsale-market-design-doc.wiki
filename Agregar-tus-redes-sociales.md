@@ -12,7 +12,7 @@ Iconos soportados
 | linkedin | `<i class="fab fa-linkedin"></i>`|
 
 
-## Componente Redes Sociales 
+## Componente `redes sociales > empresa`
 
 ```django
 {% for rrss in site.social_networks %}
