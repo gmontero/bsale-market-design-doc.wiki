@@ -19,20 +19,41 @@ Iconos soportados
    {% assign social_network = element[1] %}
    {% assign rs_title = rrss.title | downcase %}
    {% if rs_title == 'whatsapp' %}
-      <!-- si es whatsapp carga este boton -->
-      <a class="btn"
-               data-bs="chat.whatsapp"
-               href="https://api.whatsapp.com/send?phone={{ rrss.value | replace: " ", "" | replace: "+",""}}"
-               rel="nofollow noopener noreferrer"  
-               target="_blank" 
-               title="Mandanos un Whatsapp"
-               >
+      <!-- si es whatsapp carga este botón -->
+      <a class="btn" data-bs="chat.whatsapp" title="Mandanos un Whatsapp"
+         href="https://api.whatsapp.com/send?phone={{ rrss.value | replace: " ", "" | replace: "+",""}}"
+         rel="nofollow noopener noreferrer"  target="_blank" >
                 <i class="fab fa-whatsapp"></i>
-            </a>
+      </a>
    {%else%}
       <!-- si no es whatsapp dibuja la red social --> 
-      <a class="btn" href="{{ rrss.value }}"  target="_blank" title="visitanos en {{rrss.title}}" rel="me nofollow">
-         <i class="fab fa-{{ rs_title }} fa-2x" aria-hidden="true"></i>
+      <a class="btn" title="visitanos en {{rrss.title}}"
+         href="{{ rrss.value }}"
+         rel="nofollow noopener noreferrer"  target="_blank" >
+         <i class="fab fa-{{ rs_title }}" aria-hidden="true"></i>
+      </a>
+   {%endif%}
+{% endfor %}
+```
+
+## Para omitir whatsapp
+
+Sólo borrar el contenido dentro de `{% if rs_title == 'whatsapp' %}`
+
+
+```django
+{% for rrss in site.social_networks %}
+   {% assign social_network = element[1] %}
+   {% assign rs_title = rrss.title | downcase %}
+   {% if rs_title == 'whatsapp' %}
+      <!-- si es whatsapp carga este botón -->
+      
+   {%else%}
+      <!-- si no es whatsapp dibuja la red social --> 
+      <a class="btn" title="visitanos en {{rrss.title}}"
+         href="{{ rrss.value }}"
+         rel="nofollow noopener noreferrer"  target="_blank" >
+         <i class="fab fa-{{ rs_title }}" aria-hidden="true"></i>
       </a>
    {%endif%}
 {% endfor %}
