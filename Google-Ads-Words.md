@@ -19,9 +19,14 @@ Copia y pega este código dentro del componente `Google Ads Words`
   </script>
 {% endif %}
 ```
-## Componente `Conversión Google Ads`
 
-Este componente debe ir en la pantalla [[Checkout Éxito]]
+Este componente debe ir dentro del componente HEAD
+
+```django
+{{ "Google Ads Words" | get_component }}
+
+```
+## Componente `Conversión Google Ads`
 
 ```django
 {% assign Google_Conversion_Tracking_ID_and_Label = "" %}<!-- Ejemplo AW-123456789/7qiwCOf0lHgQvYDv2QM -->
@@ -34,4 +39,9 @@ Este componente debe ir en la pantalla [[Checkout Éxito]]
     'transaction_id':'{{checkout.numberDocumentTax}}'
   });
 </script>
+```
+Este componente debe ir en la pantalla [[Checkout Éxito]]
+
+````django
+{{ "Conversión Google Ads" | get_component }}
 ```
