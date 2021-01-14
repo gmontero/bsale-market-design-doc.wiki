@@ -4,7 +4,7 @@
 
 ### Código del componente
 
-Copia y pega este código dentro del componente Google Ads Words
+Copia y pega este código dentro del componente `Google Ads Words`
 ```django
 {% assign GoogleAdsCode = "" %}<!-- pon acá el código ej: AW-123456789 -->
 
@@ -21,3 +21,13 @@ Copia y pega este código dentro del componente Google Ads Words
 ```
 ## Componente `Conversión Google Ads`
 
+```django
+{% assign GoogleAdsCode = "" %}<!-- pon acá el código ej: AW-123456789/7qiwCOf0lHgQvYDv2QM -->
+
+<script>
+  gtag('event', 'conversion', {'send_to': '{{GoogleAdsConvertionCode}}',
+    'value': {{checkout.total}},
+    'currency': '{{site.currency.isoCode}}'
+  });
+</script>
+```
