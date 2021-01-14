@@ -21,7 +21,7 @@ Copia y pega este código dentro del componente `Google Ads Words`
 ```
 ## Componente `Conversión Google Ads`
 
-Este componente debe ir en la pantalla de éxito 
+Este componente debe ir en la pantalla [[Checkout Éxito]]
 
 ```django
 {% assign Google_Conversion_Tracking_ID_and_Label = "" %}<!-- Ejemplo AW-123456789/7qiwCOf0lHgQvYDv2QM -->
