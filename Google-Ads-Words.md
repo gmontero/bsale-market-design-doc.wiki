@@ -20,7 +20,7 @@ Copia y pega este código dentro del componente `Google Ads Words`
 {% endif %}
 ```
 
-Este componente debe ir dentro del componente HEAD
+Este componente debe ir al final del [[Componente HEAD]]
 
 ```django
 {{ "Google Ads Words" | get_component }}
