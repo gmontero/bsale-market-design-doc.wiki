@@ -28,7 +28,7 @@ Este componente debe ir dentro del componente HEAD
 ```
 ## Componente `Conversión Google Ads`
 
-```django
+```jinja
 {% assign Google_Conversion_Tracking_ID_and_Label = "" %}<!-- Ejemplo AW-123456789/7qiwCOf0lHgQvYDv2QM -->
 
 <script>
@@ -42,6 +42,6 @@ Este componente debe ir dentro del componente HEAD
 ```
 Este componente debe ir en la pantalla [[Checkout Éxito]]
 
-````django
+```jinja
 {{ "Conversión Google Ads" | get_component }}
 ```
