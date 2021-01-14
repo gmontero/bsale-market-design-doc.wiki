@@ -8,6 +8,7 @@ Dentro del componente **head** debes llamar a los siguientes componentes
 {{ 'estilos css' | get_component }}
 {{ 'script js' | get_component }}
 {{ 'TagManager-Head' | get_component }}
+{{ 'Google Ads Words' | get_component }}
 ```
 
 Donde poner el componente **head** dentro de una [[Plantilla | Plantillas]]
