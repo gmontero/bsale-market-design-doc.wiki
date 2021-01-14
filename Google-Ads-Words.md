@@ -21,13 +21,17 @@ Copia y pega este código dentro del componente `Google Ads Words`
 ```
 ## Componente `Conversión Google Ads`
 
+Este componente debe ir en la pantalla de éxito 
+
 ```django
-{% assign GoogleAdsCode = "" %}<!-- pon acá el código ej: AW-123456789/7qiwCOf0lHgQvYDv2QM -->
+{% assign Google_Conversion_Tracking_ID_and_Label = "" %}<!-- Ejemplo AW-123456789/7qiwCOf0lHgQvYDv2QM -->
 
 <script>
-  gtag('event', 'conversion', {'send_to': '{{GoogleAdsConvertionCode}}',
+  gtag('event', 'conversion', {
+    'send_to': '{{Google_Conversion_Tracking_ID_and_Label}}',
     'value': {{checkout.total}},
-    'currency': '{{site.currency.isoCode}}'
+    'currency': '{{site.currency.isoCode}}',
+    'transaction_id':'{{checkout.numberDocumentTax}}'
   });
 </script>
 ```
