@@ -119,6 +119,11 @@ El filtro toma la dimensión más grande, ya sea el ancho o el alto, y según es
 > \* Dimensión más grande<br>
 > \** Si la imagen es de dimensiones menor al tamaño del filtro se mantiene el tamaño original 
 
+### ¿Cómo saber que una imagen tiene el tamaño adecuado? 
+
+
+
+
 ### Peso
 Una Imagen para web no debería pesar más de 4mb, si una pesa más de ello puede ser por falta de compresión o formato erróneo. Esto se puede solucionar comprimiendo la imagen en sitio como este: [Comprimir Imagen](https://www.iloveimg.com/es/comprimir-imagen)
 
