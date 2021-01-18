@@ -121,7 +121,14 @@ El filtro toma la dimensión más grande, ya sea el ancho o el alto, y según es
 
 ### ¿Cómo saber que una imagen tiene el tamaño adecuado? 
 
+1. Imagen pixelada
+![imagen poco nitida](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/imagen-pixelada.png)
 
+2.Imagen poco nítida
+![imagen poco nitida](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/imagen-poco-nitida.png)
+
+3. Imagen Correcta
+![imagen correcta](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/imagen%20correcta.png)
 
 
 ### Peso
