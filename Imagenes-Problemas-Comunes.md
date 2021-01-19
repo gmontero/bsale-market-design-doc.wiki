@@ -34,13 +34,17 @@ Para poder saber si una imagen es más pequeña que su contenedor necesitas [[ i
 
 ### _**Imagen Correcta**_
   
-   >  | tamaño del contenedor | tamaño imagen | resultado |
-   >  |---|---|---|
-   >  |  350 x 350 pixels | (intrinsic: 400 x 373 pixels)| ✔️  correcto | 
-   > El tamaño de la imagen debe ser mayor o igual al contenedor
+| tamaño del contenedor | tamaño imagen | resultado |
+|---|---|---|
+|  350 x 350 pixels | (intrinsic: 400 x 373 pixels)| ✔️  correcto | 
+El tamaño de la imagen debe ser mayor o igual al contenedor
    
 
-   > ![imagen correcta](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/imagen%20correcta.png)
-   > ![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/intrinseco_M.png)
+![imagen correcta](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/imagen%20correcta.png)![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/intrinseco_M.png)
 
 ### _**Imagen Pesada**_
+
+![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/intrinseco_L.png)
+
+Cuando la imagen es muy grande, se ve bien pero demora más tiempo en cargar 
+> Esto baja la puntuación del sitio en google page speed
