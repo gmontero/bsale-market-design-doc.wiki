@@ -6,10 +6,13 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
 <script>console.log('%cBsale:','padding:3px;color:#fff;background-color:#ff6815', '{{site.cpnId}} | {{site.name}}');</script>
 
 <meta name="theme-color" content="#c4c4c4"><!-- color de barra de chrome, por defecto gris-->
+<!--seguridad -->
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+
 <!-- meta generico -->
-    <meta charset="utf-8"/>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8"/><!-- necesario para leer caracteres especiales como acentos, ñ, etc... -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" /><!-- explicita compatibilidad -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><!-- necesario para que el sitio sea responsive -->
     <meta name="twitter:card" content="summary">
     <meta name="autor" content="Bsale" />
     <meta name="generator" content="Bsale" />
@@ -22,12 +25,12 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
             {% break %}
         {% endif %}
     {% endfor %}
-    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
-<!-- canonical -->
+    
+<!-- canonical, le entraga un url libre de filtros a los buscadores  -->
     <link rel="canonical" href="{{current_url}}"/>
     <meta property="og:url" content="{{current_url}}">
     <meta property="og:site_name" content="{{ site.name }}" />
-<!-- robots --> 
+<!-- robots: indica permitirdos por el sitio--> 
     {% if current_url contains 'bsalemarket.com' or current_url contains '/products' or product.collections.size <= 0 %}
         <meta name="robots" content="noindex, nofollow" />
     {%elsif current_url contains '/cart' or current_url contains '?search'  %}
@@ -37,7 +40,7 @@ Este componente debe ponerlo dentro del [[Componente Head]], en el están todas 
     {%endif%}
     
 <!-- end meta generico -->
-<!-- favicon-->
+<!-- favicon: icono que se muestra en la pestaña -->
 {% if site.favicon.size > 0 %}
     <!-- desktop favicon -->
     <link rel="icon" type="image/png" sizes="16x16"     href="{{site.favicon | image_url: "T"}}">
