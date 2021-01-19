@@ -25,5 +25,5 @@ Necesitas ir a [Google Merchant Center](https://www.google.com/retail/solutions/
 
 ## ¿Cómo publico productos?
 Para publicar productos deber ir a tu market google shopping en bsale 
-> <kbd>![]https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/publicar%20google%20shopping.png)</kbd>
+> <kbd>![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/publicar%20google%20shopping.png)</kbd>
 
