@@ -33,11 +33,14 @@ Para poder saber si una imagen es más pequeña que su contenedor necesitas [[ i
    > ![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/intrinseco_S.png)
 
 ### _**Imagen Correcta**_
-   >
+  
    >  | tamaño del contenedor | tamaño imagen | resultado |
    >  |---|---|---|
    >  |  350 x 350 pixels | (intrinsic: 400 x 373 pixels)| ✔️  correcto | 
+   > El tamaño de la imagen debe ser mayor o igual al contenedor
+   
 
    > ![imagen correcta](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/imagen%20correcta.png)
    > ![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/intrinseco_M.png)
 
+### _**Imagen Pesada**_
