@@ -20,10 +20,11 @@ Necesitas ir a [Google Merchant Center](https://www.google.com/retail/solutions/
 
 - El **`ID de Comerciante`** lo encontrarás en la parte superior izquierda del menú de tu merchant center 
   > <kbd>![iniciar sesion](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/merchant_center_code.png)</kbd>
+  > En el caso de imagen sería: `136144038`
 
 - Finalmente en `sucursal asociada` debes seleccionar el market `google shopping`
 
 ## ¿Cómo publico productos?
-Para publicar productos deber ir a tu market google shopping en bsale 
+Para publicar productos deber ir a tu market google shopping en bsale y seleccionar colecciones. 
 > <kbd>![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/publicar%20google%20shopping.png)</kbd>
 
