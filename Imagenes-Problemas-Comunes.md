@@ -37,9 +37,9 @@ La imagen se ve borrosa, esta imagen <ins>también está pixelada</ins> pero en 
 | tamaño del contenedor | tamaño imagen | resultado |
 |---|---|---|
 |  350 x 350 pixels | (intrinsic: 400 x 373 pixels)| ✔️  correcto | 
-El tamaño de la imagen debe ser mayor o igual al contenedor
-   
 
+✔️ El tamaño de la imagen debe ser mayor o igual al contenedor
+   
 ![imagen correcta](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/imagen%20correcta.png)![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/intrinseco_M.png)
 
 ### _**Imagen Pesada**_
