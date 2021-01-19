@@ -6,6 +6,7 @@ Para poder saber si una imagen es más pequeña que su contenedor necesitas [[ i
   > ![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/inspeccionar_elemento.png)
 
 - Al poner el mouse sobre el **`src`** de la imagen te mostrará el tamaño del contendor y el tamaño de la imagen de esta forma:
+
  | tamaño del contenedor | tamaño imagen |
  |---|---|
  |  350 x 350 pixels | (intrinsic: 400 x 373 pixels)|
@@ -14,11 +15,13 @@ Para poder saber si una imagen es más pequeña que su contenedor necesitas [[ i
 
 ### _**Imagen pixelada:**_ 
 
-Se apreciando el [pixel de la imagen](https://es.wikipedia.org/wiki/P%C3%ADxel) a simple vista. Esto ocurre cuando la imagen es más pequeña que su contenedor
+Se apreciando el [pixel de la imagen](https://es.wikipedia.org/wiki/P%C3%ADxel) a simple vista. 
 
 | tamaño del contenedor | tamaño imagen | resultado |
 |---|---|---|
 |  350 x 350 pixels | (intrinsic: 100 x 93 pixels)|:x: pixelado | 
+
+:x: Esto ocurre cuando la imagen es más pequeña que su contenedor
 
 ![imagen poco nitida](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/imagen-pixelada.png)![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/intrinseco_T.png)
 
@@ -29,6 +32,8 @@ La imagen se ve borrosa, esta imagen <ins>también está pixelada</ins> pero en 
 | tamaño del contenedor | tamaño imagen | resultado |
 |---|---|---|
 |  350 x 350 pixels | (intrinsic: 240 x 224 pixels)|:x: pixelado  | 
+
+:x: Esto ocurre cuando la imagen es más pequeña que su contenedor
 
 ![imagen poco nitida](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/imagen-poco-nitida.png)![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/intrinseco_S.png)
 
@@ -48,3 +53,7 @@ La imagen se ve borrosa, esta imagen <ins>también está pixelada</ins> pero en 
 
 Cuando la imagen es muy grande, se ve bien pero demora más tiempo en cargar 
 > Esto baja la puntuación del sitio en google page speed
+
+# ¿Cómo cambiar el tamaño de una imagen? 
+
+Para cambiar el tamaño de una imagen utiliza el [[filtro de dimensión | Imagenes#filtros-de-dimensiones-de-imagen]]
