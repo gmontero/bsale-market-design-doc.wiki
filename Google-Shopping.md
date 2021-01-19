@@ -20,6 +20,7 @@ Necesitas ir a [Google Merchant Center](https://www.google.com/retail/solutions/
 
 - El **`ID de Comerciante`** lo encontrarás en la parte superior izquierda del menú de tu merchant center 
   > <kbd>![iniciar sesion](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/merchant_center_code.png)</kbd>
+  >
   > En el caso de imagen sería: `136144038`
 
 - Finalmente en `sucursal asociada` debes seleccionar el market `google shopping`
