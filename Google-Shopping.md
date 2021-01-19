@@ -1,16 +1,23 @@
 > # Servicio de Integración de pago 
-### 1. ¿Qué necesito para crear una cuenta en google shopping? 
+## 1. ¿Qué necesito para crear una cuenta en google shopping? 
 Necesitas:
-- Tener contratada la integración
-- Crear una cuenta en [Google Merchant Center](https://www.google.com/retail/solutions/merchant-center/)
+## A. Tener contratada la integración
+Para saber si tienes activado tu market para sincronizar google Shopping entra a tienda en línea y al costado izquierdo donde se listan las tiendas en linea debe salir una instancia con el nombre Google Shopping
+> ![](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/market%20google%20shopping.png)
+## B. Crear una cuenta en [Google Merchant Center](https://www.google.com/retail/solutions/merchant-center/)
 
-### 2. ¿Cómo activo la integración? 
+## 2. ¿Cómo activo la integración? 
 - En el menú de maestros de Bsale contrarás un menu de integraciones, ahí selecciona _**`Activación Google Shopping`**_ (debes tener el servicio contratado)
 
   > <kbd>![selecciona activación google shopping](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/google-shopping_activacion.png)</kbd>
 
-- Dentro deberás iniciar sesión con la cuenta de gmail que utilizaste para crear la cuenta en Google Merchant Center
+- Dentro deberás **`iniciar sesión`** con la cuenta de gmail que utilizaste para crear la cuenta en Google Merchant Center
   > <kbd>![iniciar sesion](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/google-shopping_integracion.png)</kbd>
+
+- El **`ID de Comerciante`** lo encontrarás en la parte superior izquierda del menú de tu merchant center 
+  > <kbd>![iniciar sesion](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/merchant_center_code.png)</kbd>
+
+- Finalmente debes crear seleccionar el market que utilizaras donde c
 
 
 
