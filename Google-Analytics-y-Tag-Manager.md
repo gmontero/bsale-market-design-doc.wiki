@@ -56,3 +56,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 ```js
 {{ 'tagmanager_body' | get_component }}
 ```
+
+## Comprobar que ads words quedo bien instalado 
+
+1. Necesitas instalar google tag assistant en tu navegador google chrome o microsoft edge
+- [instalar extensión](https://chrome.google.com/webstore/detail/tag-assistant-legacy-by-g/kejbdjndbnbjgmefkgdddjlbokphdefk?hl=es)
+
+2. Revisar que las etiquetas se estén registrando, puedes ver este [tutorial](https://support.google.com/analytics/answer/1008083?hl=es)
