@@ -45,3 +45,10 @@ Este componente debe ir en la pantalla [[Checkout Éxito]]
 ```jinja
 {{ "Conversión Google Ads" | get_component }}
 ```
+
+## Comprobar que ads words quedo bien instalado 
+
+1. Necesitas instalar google tag assistant en tu navegador google chrome o microsoft edge
+- [instalar extensión](https://chrome.google.com/webstore/detail/tag-assistant-legacy-by-g/kejbdjndbnbjgmefkgdddjlbokphdefk?hl=es)
+
+2. Revisar que las etiquetas se esten registrando, puedes ver este [Tutorial en video](https://www.youtube.com/watch?v=VD1qRE1mjkY)
