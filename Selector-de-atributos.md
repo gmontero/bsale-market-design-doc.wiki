@@ -22,28 +22,34 @@ Los selectores de atributos te permite filtrar la variante de un producto median
 |--------|-------------|
 | ✔ Disponible | Existen una variante con la combinaciones de atributos seleccionados |
 | ❌ No Disponible | `opción 1` No existen variable con esta combinación de atributos | 
-| ❌ No Disponible | `opción 2` Existen más de 1 variable con esa combinación de atributos por lo que no se puede determinar cual se esta escogiendo | 
-| Sin Stock | Para que una variante tenga stock tiene que existir y por tanto se una combinación ✔ Disponible | 
+| ❌ No Disponible | `opción 2` Existen más de 1 variable con esa combinación de atributos <br> por lo que no se puede determinar cual se esta escogiendo | 
+| Sin Stock | Para que una variante tenga stock tiene que existir y por tanto es una combinación ✔ Disponible | 
 
 
-Si el usuario selecciona un atributo, el resto de los atributos son filtrados segun esa selección de esta forma si selecciona `Azul`, como no existe la combinación Azul S, esta se mostrará como <ins>no disponible<ins>
-
-| Atributo Color | Atributo Talla |
-| -------------- | ---------------|
-| ⚫ Azul <br> ⚪ Rojo <br> ⚪ Verde <br> | ⚪ S (no disponible) <br>⚪ M <br>⚪ L <br> |
-
-Si el cliente hace clic en un <ins>atributo que este marcado como no disponible</ins> se har'a un reset del resto de los selectores y se agregará el texto no disponibles a los atributos que no se puedan combinar con el atributo seleccionado. 
+### Si el usuario selecciona un atributo,
+1. El resto de los atributos son filtrados según esa selección.
+2. De esta forma si selecciona `Azul`, como no existe la combinación Azul S, esta se mostrará como <ins>no disponible<ins>
 
 | Atributo Color | Atributo Talla |
 | -------------- | ---------------|
-| ⚪ Azul (no disponible) <br> ⚪ Rojo  <br> ⚪ Verde  <br> | ⚫ S  <br> ⚪ M <br> ⚪ L |
+| ⚫ Azul <br> ⚪ Rojo <br> ⚪ Verde <br> | ⚪ _S (no disponible)_ <br>⚪ M <br>⚪ L <br> |
 
-Finalmente cuando cuando se seleccione una combinaciones disponible, se evaluará el stock de esta variante, en este caso `Rojo S` y se permitirá agregar al carro o encargar el producto si el stock fuese negativo. 
+3. Si el cliente hace clic en un <ins>atributo que este marcado como no disponible</ins> se hará un reset del resto de los selectores.
+4. Se agregará el texto _**no disponibles**_ a los atributos que no se puedan combinar con el atributo seleccionado. 
+
+| Atributo Color | Atributo Talla |
+| -------------- | ---------------|
+| ⚪ _Azul (no disponible)_ <br> ⚪ Rojo  <br> ⚪ Verde  <br> | ⚫ S  <br> ⚪ M <br> ⚪ L |
+
+5. Finalmente cuando cuando se seleccione una combinaciones disponible, se evaluará el stock de esta variante, en este caso _**`Rojo S`**_ y se permitirá agregar al carro o encargar el producto si el stock fuese negativo. 
 
 | Atributo Color | Atributo Talla |
 | -------------- | ---------------|
 | ⚪ Azul <br> ⚫ Rojo  <br> ⚪ Verde  <br> | ⚫ S  <br> ⚪ M <br> ⚪ L |
 
+La evaluación de disponibilidad de variantes es indiferente de la evaluación de stock
+
+# Errores
 ## Mensajes de error
 
 Si al seleccionar los atributos, la combinación de estos no existe como variante se desplegara el mensaje 
@@ -113,7 +119,7 @@ Si al <ins>editar el tipo de producto</ins> esto no se corrige debe ser reportad
 
 
 
-## Componente
+# Componente
 
 Si tienes problemas con los selectores y no funcionan como está descrito en este artículo lo mojer es actualizar el componente a su ultima versión.
 
