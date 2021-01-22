@@ -45,9 +45,10 @@ Finalmente cuando cuando se seleccione una combinaciones disponible, se evaluar�
 
 Si al seleccionar los atributos, la combinación de estos no existe como variante se desplegara el mensaje 
 
-> **_Opción "Atributo 1 Atributo2" No Disponible._**
->
-> _Por favor seleccione otros atributos del producto_
+> ```
+> Opción "Atributo_1 Atributo_2" No Disponible.
+> Por favor seleccione otros atributos del producto
+> ```
 
 Cuando este mensaje este desplegado se podrá ver el detalle del error en la consola del navegador. 
 
@@ -67,10 +68,12 @@ Los selectores de atributos sólo muestran atributos definidos para generar nomb
 
 Dentro del <ins>tipo de producto</ins> esto se define marcando la opción:
 
-* _¿Utilizar para generar el nombre de la variante?_ **Si**
+* _**¿Utilizar para generar el nombre de la variante?**_ 
+* **Si**
 
 En la página de producto se puede revisar si los atributos están llegando bien abriendo la consola y escribiendo 
 
+## ¿Cómo consultar los atributos de un productos en la consola del navegador? 
 ```js
 
 Bsale.products[0].attributes
@@ -87,12 +90,19 @@ Esto desplegará los atributos de producto en un objeto de javascript, todos los
 2:{name:"marca",values:Array(2), required:0}
 
 ```
-En este caso, por ejemplo sólo se deberian dibujar selectores de <ins>talla</ins> y <ins>color</ins>, marca al no ser required no se dibujará. 
+En este caso,  sólo se deberían dibujar selectores de <ins>talla</ins> y <ins>color</ins>, marca al no ser required no se dibujará. 
+
+| Atributo | required | ¿se dibuja? |
+|---|:---:|---|
+| color | `1` | Si ✔️ |
+| talla | `1` | Si ✔️ |
+| marca | `0` | No :x: |
 
 ### Importante
-Si tengo un atributo que dice 
+Si tengo un atributo que dice:
 
-_¿Utilizar para generar el nombre de la variante?_ **Si**
+* _**¿Utilizar para generar el nombre de la variante?**_ 
+* **Si**
 
 Pero que llega como `required: 0` significa que hay un error de configuración
 
