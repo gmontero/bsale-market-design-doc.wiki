@@ -12,16 +12,19 @@ Los selectores de atributos te permite filtrar la variante de un producto median
 | Verde S | Verde | S |
 
 ### Combinaciones 
-
 | | S | M | L |
 |---|---|---|---|
 |Azul|❌ |✔ |✔ |
 | Rojo |✔ |✔ | ❌| 
 | Verde |✔ |❌ |❌|
 
-✔ = variable disponible
+| Estado | Significado | 
+|--------|-------------|
+| ✔ Disponible | Existen una variante con la combinaciones de atributos seleccionados |
+| ❌ No Disponible | `opción 1` No existen variable con esta combinación de atributos | 
+| ❌ No Disponible | `opción 2` Existen más de 1 variable con esa combinación de atributos por lo que no se puede determinar cual se esta escogiendo | 
+| Sin Stock | Para que una variante tenga stock tiene que existir y por tanto se una combinación ✔ Disponible | 
 
-❌= variable NO disponible
 
 Si el usuario selecciona un atributo, el resto de los atributos son filtrados segun esa selección de esta forma si selecciona `Azul`, como no existe la combinación Azul S, esta se mostrará como <ins>no disponible<ins>
 
