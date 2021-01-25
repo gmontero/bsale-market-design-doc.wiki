@@ -16,11 +16,12 @@ En Bsale puede aplicar descuentos con decimales a los tus productos, sin embargo
 ![con decimal](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/descuento-con-decimal.png)
 
 ## ¿El monto de descuento en el template afecta el descuento real? 
-* **NO,** el monto del descuento en los templates no se usa para calcular, el calculo se hace dentro de bsale. El monto de descuento es sólo informativo y referencial. 
+* **NO,** el monto del descuento en los templates no se usa para calcular, el calculo se hace dentro de bsale. 
+* El monto de descuento es sólo informativo y referencial. 
 
 ## ¿Truncar o Aproximar el monto de descuento? 
 
-El monto de descuento se trunca para evitar que si el cliente realice un cálculo manual de los descuentos estos den un monto menor de beneficio 
+El monto de descuento se trunca para evitar que si el cliente realiza un cálculo manual de los descuentos den un monto menor de beneficio 
 
 ### Por ejemplo: 
 
@@ -59,6 +60,10 @@ Si quieres mostrar los decimales los descuento en el sitio:
 </div>
 <!-- end:descuento -->
 ```
+
+* La variable item.discount varia según la pantalla 
+
+
 3. Cambiar el filtro `floor`
 
 | Descuento | Filtro | Resultado |
