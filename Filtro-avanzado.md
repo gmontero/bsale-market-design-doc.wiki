@@ -2,13 +2,29 @@
 * Es necesario que el template tenga cargado **bsale 4.3.0**, para saber la versión de bsale debes revisar la consola de tu navegador. 
 
 ### Configuraciones
-| variable | significado | 
-| -------- | ----------- |
-| `deleteAttibutes` | entre comillas `"` debes escribir el nombre de los atributos que no quieres mostrar | 
 
 | data-bs | data-info | significado |
 | ------- | --------- | ----------- | 
 | ****collection.filter**** | ****auto**** | si data-info es `auto` cada vez que un usuario seleccione un atributo para filtrar se refrescará la página, si data no tiene valor, se necesario presionar el botón filtrar |
+
+## Ocultar Atributos 
+Escribe el nombre del atributo a borrar en la lista deleteAttributes
+```django
+{% assign deleteAttibutes = "Atributo_borrado1,Atributo_borrado2" | split: ',' %}
+```
+### Ocultar atributo color
+```django
+{% assign deleteAttibutes = "Color" | split: ',' %}
+```
+### Ocultar atributo Color y Talla
+```django
+{% assign deleteAttibutes = "Color,Talla" | split: ',' %}
+```
+### Ocultar marca de producto y atributo Talla
+```django
+{% assign deleteAttibutes = "Brands,Talla" | split: ',' %}
+```
+
 
 ## Componente "Coleccion - Buscador - Marca > filtros"
 ```django
