@@ -10,6 +10,11 @@ En Bsale puede aplicar descuentos con decimales a los tus productos, sin embargo
 - El mostrar todos los decimales puede causar deformación de las etiquetas de descuento en el sitio. 
 - Para el cliente no es una información tan útil saber cuantos decimales se aplican en el descuento.
 
+### Descuento Sin Decimal
+![sin decimal](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/descuento-sin-decimal.png)
+### Descuento Con Decimal 
+![con decimal](https://raw.githubusercontent.com/gmontero/bsale-market-design-doc/master/images/descuento-con-decimal.png)
+
 ## ¿El monto de descuento en el template afecta el descuento real? 
 * **NO,** el monto del descuento en los templates no se usa para calcular, el calculo se hace dentro de bsale. El monto de descuento es sólo informativo y referencial. 
 
