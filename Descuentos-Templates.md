@@ -37,8 +37,35 @@ Si el descuento se muestra:
 
 ## Quiero mostrar los decimales de mis descuentos 
 
+Si quieres mostrar los decimales los descuento en el sitio:
+1.  Debes editar cada componente que muestra descuentos
+    - Colección
+    - Producto > Detalle
+    - Carro > Detalle
+    - Inicio > Slider Colección
+    - Inicio > Colección
+2. Buscar un código con la etiqueta 
+```django
+<!--descuento -->
+<div class="bs-discount {{discount_format}}{% if item.discount == 0 %} d-none{% endif %}" data-bs="cart.item.discount">
+   <strong data-bs="cart.item.discount.value">
+      -{{ item.discount | floor }}%
+   </strong>
+</div>
+<!-- end:descuento -->
+```
+3. Cambiar el filtro `floor`
+
+| Descuento | Filtro | Resultado |
+|---:|---:|---:|
+| 16,7364 | `{{ item.discount \| floor }}` | 16 | 
+| 16,7364 | `{{ item.discount \| round }}` | 17 |
+| 16,7364 | `{{ item.discount \| round: 2 }}` | 16,74 |  
+| 16,7364 | `{{ item.discount }}` | 16,7364 | 
 
 
+## Estilos de Descuento 
+[Estilos](https://codepen.io/ivquinonesw/full/QWWVRae)
 
 
 
