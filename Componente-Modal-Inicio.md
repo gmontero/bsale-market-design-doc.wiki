@@ -41,3 +41,11 @@
 Las condiciones se cumplen hasta que
 1. El cliente borre las cookies del navegador
 2. El contenido del modal cambie
+
+## Implementación
+
+1. Crear un componente de nombre `Modal > Inicio`
+2. Insertar el componente dentro del componente inicio 
+> ```django
+> {{ "Modal > Inicio" | get_component }}
+>```
