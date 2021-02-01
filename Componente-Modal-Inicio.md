@@ -48,15 +48,15 @@
 |"sm"	|Pequeño|
 
 ### B. modal_title
-Cuando la configuración title este vacia no imprimirá nada, de lo contrario imprimirá su contenido 
+Cuando la configuración `modal_title` esté vacía no imprimirá nada, de lo contrario imprimirá su contenido 
 
 1. Modal sin titulo
 ```django
-{% assign title = "" %}
+{% assign modal_title = "" %}
 ```
 2. Modal con titulo
 ```django
-{% assign title = "Bienvenido" %}
+{% assign modal_title = "Bienvenido" %}
 ```
 
 ### C. modal_config
