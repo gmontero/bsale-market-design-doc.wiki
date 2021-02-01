@@ -7,6 +7,8 @@
 
 ### Lista de dominios a excluir 
 
-### Pago facil
+- bcash.bsalemarket.com
+- khipu.com
+- paypal.com
 - gw.pagofacil.cl
 - pagofacil.cl
