@@ -6,20 +6,20 @@
 ## Componente `Modal > Inicio`
 ```django
 {% assign modal_size = 'md' %}
-{% titulo = "" %} <!--texto de titulo del modal --> 
-{% capture config_modal %}
+{% assign modal_title = "" %} <!--texto de titulo del modal --> 
+{% capture modal_config %}
 
    "delay":4,
    "show":"always"
   
 {% endcapture %}
 
-<div id="modal-inicio" class="modal fade show" data-bs="modal" data-info='{ {{config_modal}} }' tabindex="-1" role="dialog">
+<div id="modal-inicio" class="modal fade show" data-bs="modal" data-info='{ {{modal_config}} }' tabindex="-1" role="dialog">
     <div class="modal-dialog modal-{{modal_size}}" role="document">
         <div class="modal-content">
-            {% if titulo.size > 0 %}
+            {% if modal_title.size > 0 %}
              <div class="modal-header">
-               <h5 class="modal-title">{{titulo}}</h5>
+               <h5 class="modal-title">{{modal_title}}</h5>
                  <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
               </div>
             {% else %}
@@ -37,6 +37,29 @@
 </div>
 ```
 ## Configuración 
+### A. modal_size
+```django
+{% assign modal_size = 'md' %}
+```
+|modal_size|	tamaño|
+|---|---|
+|"lg"	|Grande|
+|"md"	|Normal, por defecto|
+|"sm"	|Pequeño|
+
+### B. modal_title
+Cuando la configuración title este vacia no imprimirá nada, de lo contrario imprimirá su contenido 
+
+1. Modal sin titulo
+```django
+{% assign title = "" %}
+```
+2. Modal con titulo
+```django
+{% assign title = "Bienvenido" %}
+```
+
+### C. modal_config
 
 |configuración	|significado|
 |---|---|
