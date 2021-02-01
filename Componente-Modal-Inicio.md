@@ -63,7 +63,7 @@ show: "always"
 
 
 ## Implementación
-
+1. Ir a menú Diseño ⮞ plantilla y revisar que no exista un componente `Modal > Inicio`, si existe lo debes borrar, es una configuración antigua. 
 1. Crear un componente de nombre `Modal > Inicio`
 2. Insertar el componente dentro del componente inicio 
 > ```django
