@@ -1,7 +1,7 @@
 ## Menu
-- [{ componente |  #componente-modal--inicio]]
-- [{ configuración |  #componente-configuracion]]
-- [{ implementación |  #componente-implementación]]
+- [[ componente |  #componente-modal--inicio]]
+- [[ configuración |  #componente-configuracion]]
+- [[ implementación |  #componente-implementación]]
 
 ## Componente `Modal > Inicio`
 ```django
