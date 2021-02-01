@@ -1,3 +1,8 @@
+## Menu
+- [{ componente |  #componente-modal--inicio]]
+- [{ configuración |  #componente-configuracion]]
+- [{ implementación |  #componente-implementación]]
+
 ## Componente `Modal > Inicio`
 ```django
 {% assign modal_size = 'md' %}
