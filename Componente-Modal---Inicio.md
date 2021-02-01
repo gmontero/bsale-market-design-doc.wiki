@@ -9,16 +9,6 @@
   
 {% endcapture %}
 
-
-{% assign modal_size = 'md' %}
-{% assign titulo = "hola" %} <!--texto de titulo del modal --> 
-{% capture config_modal %}
-
-   "delay":4,
-   "show":"always"
-  
-{% endcapture %}
-
 <div id="modal-inicio" class="modal fade show" data-bs="modal" data-info='{ {{config_modal}} }' tabindex="-1" role="dialog">
     <div class="modal-dialog modal-{{modal_size}}" role="document">
         <div class="modal-content">
