@@ -1,4 +1,4 @@
-## Componente 
+## Componente `Modal > Inicio`
 ```django
 {% assign modal_size = 'md' %}
 {% titulo = "" %} <!--texto de titulo del modal --> 
