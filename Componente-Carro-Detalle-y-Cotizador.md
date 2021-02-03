@@ -238,7 +238,7 @@ Copia y pega este código para tener la ultima versión del carro en tu template
 
 ## Imprimir carro 
 
-Para agregar un botón que te permita imprimir esta pantalla desde pegar el siguiente código
+Para agregar un botón que te permita imprimir esta pantalla debes pegar el siguiente código
 
 ```html
 <button onclick="window.print()" class="btn btn-light">
