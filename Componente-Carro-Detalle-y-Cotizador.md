@@ -193,6 +193,7 @@ Copia y pega este código para tener la ultima versión del carro en tu template
                   Seguir comprando
                 </button>
             </div>
+            <!-- botones --> 
             <div class="col-12 col-sm">
                 {% if cotizador %}
                 
@@ -233,4 +234,22 @@ Copia y pega este código para tener la ultima versión del carro en tu template
         </div>
     </div>
 {% endif %}
+```
+
+## Imprimir carro 
+
+Para agregar un botón que te permita imprimir esta pantalla desde pegar el siguiente código
+
+```html
+<button onclick="window.print()" class="btn btn-light">
+	Imprimir
+</button>
+```
+
+### Botón con icono
+Puedes utilizar la libreria [font awesome](https://fontawesome.com/icons?d=gallery&q=print) para agregar un icono.
+```html
+<button onclick="window.print()" class="btn btn-light">
+	<i class="fas fa-print"></i> Imprimir
+</button>
 ```
